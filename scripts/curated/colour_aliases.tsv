@@ -1,0 +1,201 @@
+# pet-generator colour labels read by hand (Milestone 3, 2026-11-28): every colour label of Stadt Zürich's dog register (200 spellings at 2025-12-31) mapped to the library's vocabulary (petgen_data.py COLOURS). German: braun brown, rot red, gelb yellow, beige fawn, gestromt brindle, zobel sable, schimmel roan (counted with the white combinations), loh tan. Two colours with black first and tan or brown second are black and tan; three colours are tricolour. unknown: not recorded, left out of the shares.
+species	label	colour
+dog	unbestimmt	unknown
+dog	schwarz	black
+dog	weiss	white
+dog	braun	brown
+dog	tricolor	tricolour
+dog	schwarz/weiss	black_white
+dog	beige	fawn
+dog	schwarz/braun	black_tan
+dog	weiss/braun	brown_white
+dog	braun/weiss	brown_white
+dog	rot	red
+dog	apricot	apricot
+dog	black/tan	black_tan
+dog	hellbraun	fawn
+dog	weiss/schwarz	black_white
+dog	creme	cream
+dog	golden	golden
+dog	braun/schwarz	black_tan
+dog	grau	grey
+dog	blondfarben	yellow
+dog	rot/weiss	red_white
+dog	orange	red
+dog	gelb	yellow
+dog	schwarz/braun/weiss	tricolour
+dog	weiss/beige	brown_white
+dog	gestromt	brindle
+dog	blue/merle	merle
+dog	schwarz/rot	black_tan
+dog	fawn	fawn
+dog	rot/braun	red
+dog	beige/weiss	brown_white
+dog	schoko	brown
+dog	saufarben	sable
+dog	blue/tan	black_tan
+dog	sable	sable
+dog	weiss/braun/schwarz	tricolour
+dog	hellbraun/weiss	brown_white
+dog	caramel	fawn
+dog	choco	brown
+dog	grau/weiss	grey_white
+dog	brindle	brindle
+dog	schwarz/beige	black_tan
+dog	weiss/rot	red_white
+dog	beige/schwarz	fawn
+dog	braun gestromt	brindle
+dog	schwarz/weiss/braun	tricolour
+dog	weiss/creme	white
+dog	dunkelbraun	brown
+dog	silber	grey
+dog	blau	grey
+dog	fauve	fawn
+dog	beige/braun	brown
+dog	braun/beige	brown
+dog	chocolate	brown
+dog	dunkel gestromt	brindle
+dog	zobel	sable
+dog	braun/schwarz/weiss	tricolour
+dog	red merle	merle
+dog	schwarz gestromt	brindle
+dog	blue	grey
+dog	schwarz/silber	grey
+dog	lilac	grey
+dog	weiss/orange	red_white
+dog	weiss/schwarz/braun	tricolour
+dog	weiss/grau	grey_white
+dog	bicolor	black_tan
+dog	grau/schwarz	grey
+dog	merle	merle
+dog	schwarz/grau	grey
+dog	blenheim	red_white
+dog	grau/braun	brown
+dog	sandfarbig	fawn
+dog	braun/grau	brown
+dog	marrone	brown
+dog	rehbraun	fawn
+dog	braun schimmel	brown_white
+dog	falb	fawn
+dog	rotbraun	red
+dog	weiss gestromt	brindle
+dog	pfeffer/salz	grey
+dog	schwarz/weiss/beige	tricolour
+dog	weizen	cream
+dog	gold/weiss	red_white
+dog	rot/schwarz	sable
+dog	rotweizen	cream
+dog	ruby	red
+dog	fox/red	red
+dog	red-wheaten	cream
+dog	wildfarbig	sable
+dog	zimt	red
+dog	blau/weiss	grey_white
+dog	braun/rot	red
+dog	goldbraun	golden
+dog	semmelgelb	golden
+dog	blauschimmel	grey_white
+dog	braun/weiss/schwarz	tricolour
+dog	red grizzle	red
+dog	red-tri	tricolour
+dog	weiss/apricot	red_white
+dog	beige/creme	cream
+dog	gelb/weiss	red_white
+dog	isabella	fawn
+dog	orangeschimmel	red_white
+dog	schwarz lohfarbig	black_tan
+dog	braun/weiss/beige	tricolour
+dog	caramel/weiss	brown_white
+dog	champaigne	cream
+dog	dreifarbig	tricolour
+dog	foxred	red
+dog	honigfarben	golden
+dog	rot/beige	red
+dog	rot/braun/weiss	tricolour
+dog	rotblond	red
+dog	rotbraun/weiss	red_white
+dog	steelblue/tan	black_tan
+dog	beige/braun/schwarz	tricolour
+dog	blue merle/weiss	merle
+dog	grau/beige	grey
+dog	grau/braun/weiss	tricolour
+dog	grau/weiss/braun	tricolour
+dog	grau/weiss/schwarz	tricolour
+dog	sand/weiss	brown_white
+dog	schwarz/braun/beige	tricolour
+dog	schwarz/braun/grau	tricolour
+dog	schwarz/gold	black_tan
+dog	schwarz/grau/weiss	tricolour
+dog	beige/grau	fawn
+dog	beige/rot	fawn
+dog	blau/grau	grey
+dog	blue fawn	fawn
+dog	blue-brindle	brindle
+dog	grau/braun/schwarz	tricolour
+dog	grizzle	black_tan
+dog	hell-/dunkelbraun	brown
+dog	hellfarben	cream
+dog	mehrfarbig	tricolour
+dog	sable/white	sable
+dog	schwarz/braun gestromt	brindle
+dog	vierfarbig	tricolour
+dog	weiss/blau	grey_white
+dog	zobel/weiss	sable
+dog	harlekin	black_white
+dog	beige/weiss/braun	tricolour
+dog	blond/weiss	red_white
+dog	braun schwarz gestromt	brindle
+dog	creme/schwarz	fawn
+dog	gemischt	unknown
+dog	grau meliert	grey
+dog	hirschrot	fawn
+dog	liver	brown
+dog	mahagoni	red
+dog	marronschimmel	brown_white
+dog	red-fawn	fawn
+dog	schwarz marken	black_tan
+dog	schwarz/braun/rot	tricolour
+dog	schwarz/weiss/grau	tricolour
+dog	silber/weiss	grey_white
+dog	weiss/gelb	red_white
+dog	blue/red	merle
+dog	braun creme	brown
+dog	braun gefleckt	brown_white
+dog	chocolate/tan	brown
+dog	gelb/braun	yellow
+dog	gelb/schwarz	fawn
+dog	gold/sable	sable
+dog	grau gestromt	brindle
+dog	grau/weiss/beige	tricolour
+dog	schwarz melliert	black
+dog	schwarz/loh	black_tan
+dog	silbergrau	grey
+dog	steelblue	grey
+dog	weiss/braun gestromt	brindle
+dog	wheaton	cream
+dog	wildsaufarbig	sable
+dog	zobel beige	sable
+dog	beige gestromt	brindle
+dog	beige/grau/weiss	tricolour
+dog	bianco-aranico	red_white
+dog	blau/grau/weiss	grey_white
+dog	braun meliert	brown
+dog	braun/gold	brown
+dog	braun/rot/weiss	tricolour
+dog	chocolate/white	brown_white
+dog	dapple	merle
+dog	gold gestromt/weiss	brindle
+dog	gold/schwarz	black_tan
+dog	grau/silber	grey
+dog	hirschrot mit maske	fawn
+dog	mahagoni/weiss	red_white
+dog	pied	black_white
+dog	rotbraun / weiss / blesse	red_white
+dog	schoko pied	brown_white
+dog	schwarz schimmel	black_white
+dog	schwarz/beige/grau	tricolour
+dog	silber/braun	grey
+dog	spotted	black_white
+dog	weiss schwarz zobel	tricolour
+dog	wolkig	unknown
+dog	zobel/rot	sable

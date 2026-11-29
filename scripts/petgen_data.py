@@ -18,6 +18,14 @@ SPECIES = ("dog", "cat", "bird", "small_mammal", "fish", "reptile")
 AREAS = ("city", "town", "rural")
 DOG_SIZES = ("toy", "small", "medium", "large", "giant")
 EVIDENCE_ORDER = ("measured", "modelled", "curated")
+# The colour vocabulary (design section 5.7): every source's colour label is mapped to one of
+# these by curated/colour_aliases.tsv.
+DOG_COLOURS = ("black", "white", "brown", "red", "fawn", "yellow", "golden", "cream", "apricot",
+               "grey", "black_tan", "tricolour", "brindle", "merle", "sable", "black_white",
+               "brown_white", "red_white", "grey_white")
+CAT_COLOURS = ("black", "white", "grey", "ginger", "cream", "tabby", "silver_tabby", "black_white",
+               "grey_white", "ginger_white", "tortoiseshell", "calico", "colourpoint", "brown")
+COLOURS = {"dog": DOG_COLOURS, "cat": CAT_COLOURS}
 
 
 def read_tsv(path):
