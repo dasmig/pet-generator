@@ -1,0 +1,21 @@
+# pet-generator dog-ecology and local household survey sites, 2026-11-24 (Milestone 1). Enter the fit at weight 0.25 at their setting only (decision 15); never a country's national figure. Rows added 2026-11-28: LK, ZM, MW.
+country	place	setting	year	households	dog_households	cat_households	dogs_per_owning_household	human_dog_ratio	reference
+ET	Ambo, Gojo and Bako towns, West Shoa, Oromia	town	2019		0.651	0.392		6.0	BMC Vet Res 2020; PMC7730736
+ET	Amhara region, 6 rural and 6 urban districts	mixed	2023	907	0.059		1.3	48.5	PMC11755056
+UG	24 villages, national two-stage sample	mixed	2013	798	0.129			25	Wallace et al. 2017; PMC5452361
+TZ	Mara region household census	mixed		27400	0.47		2.2		Lancaster University census paper, eprints.lancs.ac.uk/233986
+TZ	Inland rural sites	rural			0.24		2.4		PMC2262882
+TZ	Coastal urban site	city			0.07				PMC2262882
+KE	Sites near Nairobi on a human-density gradient	town	2023		0.65		2.45	3.3	Murungi et al. 2025, ILRI, Demography of owned dogs across an East African continuum
+ZA	KwaZulu-Natal	mixed			0.38				PMC6131809
+MG	Antananarivo, six arrondissements	city	2007	1541	0.648				Ratsitorahina et al. 2009; PMC2700795 (table: 543 of 1,541 without dogs; abstract says 79.6 to 94.1%, to reconcile)
+CM	Household survey 2013-14 (site in the paper)	mixed	2014	1118	0.46				search excerpt, PNTD; site to confirm
+PH	Bulacan province	mixed			0.541				PMC8797173
+PH	Rural, semi-rural and urban barangays	mixed						3.9 rural, 4.7 semi-rural, 4.8 urban (256/214/209 dogs per 1,000)	PMC8749769
+IN	Dilshad Garden colony, East Delhi	city	2019	700	0.054				Indian J Community Med 2020 (DOAJ 599cabb3)
+TH	Rural Northern Thailand villages	rural			0.5				search excerpt; paper to confirm
+WS	Samoa, national questionnaire	mixed	2010		0.88				Farnworth et al. 2012, Animal Welfare (Cambridge)
+FJ	Tavakubu ward, Lautoka	town	2025		0.37				J Shelter Med Community Anim Health 2026, per Fiji Sun 2026-05-15
+LK	Anuradhapura district	rural	2021	532	0.41	0.17			Rathish et al. 2022, PLoS One; PMC9681089
+ZM	Nyimba district, Eastern Province	rural		300	0.853		2.56	3.0	Mulipukwa et al. 2017, PLoS NTD e0005946
+MW	Blantyre, Zomba and Chiradzulu districts	mixed	2017		0.526			23	Sanchez-Soriano et al. 2020, PLoS NTD e0008004

@@ -1,0 +1,249 @@
+# pet-generator observations, 2026-11-24 (Milestone 1): one row per published figure. area: all, urban, rural, city, town+rural, or place:<name>. quantity: households, persons (person-level survey), persons_online (online panel). weight: decision 15 (1 national statistics, 0.5 association or industry survey with a method, 0.25 online or person-level). evidence: measured (read from the source's own table, file or microdata in this survey), checked (read in a search excerpt or press report naming the source; confirm in Milestone 3). Rows added 2026-11-28: WIN 2026, GfK press figures, Costa Rica.
+country	area	target	value	year	quantity	weight	source	evidence
+AT	all	dog_households	0.15	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+AT	all	cat_households	0.29	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+BE	all	dog_households	0.28	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+BE	all	cat_households	0.32	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+BG	all	dog_households	0.24	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+BG	all	cat_households	0.25	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+CZ	all	dog_households	0.42	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+CZ	all	cat_households	0.23	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+DK	all	dog_households	0.21	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+DK	all	cat_households	0.15	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+EE	all	dog_households	0.22	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+EE	all	cat_households	0.31	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+FI	all	dog_households	0.24	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+FI	all	cat_households	0.23	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+FR	all	dog_households	0.2	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+FR	all	cat_households	0.32	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+DE	all	dog_households	0.21	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+DE	all	cat_households	0.24	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+GR	all	dog_households	0.15	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+GR	all	cat_households	0.14	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+HU	all	dog_households	0.35	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+HU	all	cat_households	0.35	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+IE	all	dog_households	0.27	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+IE	all	cat_households	0.19	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+IT	all	dog_households	0.25	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+IT	all	cat_households	0.25	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+LV	all	dog_households	0.27	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+LV	all	cat_households	0.21	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+LT	all	dog_households	0.34	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+LT	all	cat_households	0.3	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+NL	all	dog_households	0.21	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+NL	all	cat_households	0.25	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+NO	all	dog_households	0.17	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+NO	all	cat_households	0.31	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+PL	all	dog_households	0.49	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+PL	all	cat_households	0.4	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+PT	all	dog_households	0.39	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+PT	all	cat_households	0.33	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+RO	all	dog_households	0.43	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+RO	all	cat_households	0.48	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+RU	all	dog_households	0.3	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+RU	all	cat_households	0.34	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+SK	all	dog_households	0.29	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+SK	all	cat_households	0.15	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+SI	all	dog_households	0.3	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+SI	all	cat_households	0.33	2022	households	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)	measured
+ES	all	dog_households	0.27	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+ES	all	cat_households	0.17	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+SE	all	dog_households	0.15	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+SE	all	cat_households	0.2	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+CH	all	dog_households	0.12	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+CH	all	cat_households	0.31	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+TR	all	dog_households	0.05	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+TR	all	cat_households	0.15	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+UA	all	dog_households	0.19	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+UA	all	cat_households	0.3	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+GB	all	dog_households	0.34	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+GB	all	cat_households	0.28	2022	households	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9	measured
+CN	all	dog_households	0.31	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+CN	all	cat_households	0.22	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+HK	all	dog_households	0.16	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+HK	all	cat_households	0.14	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+ID	all	dog_households	0.1	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+ID	all	cat_households	0.47	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+IN	all	dog_households	0.34	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+IN	all	cat_households	0.2	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+JP	all	dog_households	0.11	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+JP	all	cat_households	0.11	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+KR	all	dog_households	0.22	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+KR	all	cat_households	0.09	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+MY	all	dog_households	0.2	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+MY	all	cat_households	0.34	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+PH	all	dog_households	0.67	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+PH	all	cat_households	0.43	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+SG	all	dog_households	0.17	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+SG	all	cat_households	0.1	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+TH	all	dog_households	0.47	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+TH	all	cat_households	0.42	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+TW	all	dog_households	0.25	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+TW	all	cat_households	0.19	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+VN	all	dog_households	0.53	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+VN	all	cat_households	0.35	2021	persons_online	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")	measured
+MX	all	dog_households	0.554	2025	households	1	INEGI ENBIARE 2025, presentacion de resultados (dwellings with pets 66.4%; of them dog-and-others 58.7, dog-cat-others 24.8, cat-and-others 11.8, only others 4.6)	measured
+MX	all	cat_households	0.243	2025	households	1	INEGI ENBIARE 2025, presentacion de resultados (dwellings with pets 66.4%; of them dog-and-others 58.7, dog-cat-others 24.8, cat-and-others 11.8, only others 4.6)	measured
+MX	all	any_pet_households	0.664	2025	households	1	INEGI ENBIARE 2025, presentacion de resultados (dwellings with pets 66.4%; of them dog-and-others 58.7, dog-cat-others 24.8, cat-and-others 11.8, only others 4.6)	measured
+MX	place:Ciudad de Mexico	any_pet_households	0.56	2025	households	1	INEGI ENBIARE 2025, presentacion de resultados (dwellings with pets 66.4%; of them dog-and-others 58.7, dog-cat-others 24.8, cat-and-others 11.8, only others 4.6); lowest entity	measured
+MX	place:Hidalgo	any_pet_households	0.73	2025	households	1	INEGI ENBIARE 2025, presentacion de resultados (dwellings with pets 66.4%; of them dog-and-others 58.7, dog-cat-others 24.8, cat-and-others 11.8, only others 4.6); highest entity	measured
+PE	all	any_pet_households	0.64	2025	households	1	INEI, Tenencia y Crianza de Mascotas 2025 (ENAHO), per El Peruano 2026-09-08	checked
+PE	urban	any_pet_households	0.618	2025	households	1	INEI, Tenencia y Crianza de Mascotas 2025 (ENAHO), per El Peruano 2026-09-08	checked
+PE	rural	any_pet_households	0.727	2025	households	1	INEI, Tenencia y Crianza de Mascotas 2025 (ENAHO), per El Peruano 2026-09-08	checked
+PE	place:Lima Metropolitana	any_pet_households	0.596	2025	households	1	INEI, Tenencia y Crianza de Mascotas 2025 (ENAHO), per El Peruano 2026-09-08	checked
+PE	all	dog_households	0.517	2024	households	1	INEI ENAPRES 2024, per La Republica / Forbes Peru 2025-06	checked
+PE	rural	dog_households	0.644	2024	households	1	INEI ENAPRES 2024, per La Republica / Forbes Peru 2025-06	checked
+PE	all	cat_households	0.33	2025	households	0.5	INEI 2025 per Andina (cats 33.0%; base households, to confirm in the informe tecnico)	checked
+EC	all	dog_households	0.514	2022	households	1	INEC Ecuador, Censo 2022 (dogs only 31.3%, cats only 6.9%, both 20.1%), per El Comercio / INEC	checked
+EC	all	cat_households	0.27	2022	households	1	INEC Ecuador, Censo 2022 (dogs only 31.3%, cats only 6.9%, both 20.1%), per El Comercio / INEC	checked
+EC	urban	dog_or_cat_households	0.523	2022	households	1	INEC Ecuador, Censo 2022 (dogs only 31.3%, cats only 6.9%, both 20.1%), per El Comercio / INEC	checked
+EC	rural	dog_or_cat_households	0.686	2022	households	1	INEC Ecuador, Censo 2022 (dogs only 31.3%, cats only 6.9%, both 20.1%), per El Comercio / INEC	checked
+EC	all	dog_or_cat_households	0.583	2022	households	1	INEC Ecuador, Censo 2022 (dogs only 31.3%, cats only 6.9%, both 20.1%), per El Comercio / INEC	checked
+UY	all	dog_households	0.6	2023	households	1	INE Uruguay, Censo 2023: Entre perros y gatos (2024-12-30): dogs only 37%, cats only 8%, both 23%	measured
+UY	all	cat_households	0.31	2023	households	1	INE Uruguay, Censo 2023: Entre perros y gatos (2024-12-30): dogs only 37%, cats only 8%, both 23%	measured
+KR	all	dog_households	0.116	2020	households	1	Statistics Korea, 2020 Population and Housing Census (sample), per DailyVet: 2,423k dog households (11.6%), 717k cat (3.4%)	checked
+KR	all	cat_households	0.034	2020	households	1	Statistics Korea, 2020 Population and Housing Census (sample), per DailyVet: 2,423k dog households (11.6%), 717k cat (3.4%)	checked
+JP	all	dog_households	0.0876	2024	households	0.5	JPFA national dog and cat survey 2024 (petfood.or.jp/pdf/data/2024/1.pdf): household rates dogs 8.76%, cats 8.61%	measured
+JP	all	cat_households	0.0861	2024	households	0.5	JPFA national dog and cat survey 2024 (petfood.or.jp/pdf/data/2024/1.pdf): household rates dogs 8.76%, cats 8.61%	measured
+TW	all	dog_households	0.138	2023	households	1	Taiwan Ministry of Agriculture 2023 dog and cat telephone survey, per Taiwan News (dog households 13.8%, cat 10.4%, any pet 28.3%)	checked
+TW	all	cat_households	0.104	2023	households	1	Taiwan Ministry of Agriculture 2023 dog and cat telephone survey, per Taiwan News (dog households 13.8%, cat 10.4%, any pet 28.3%)	checked
+AU	all	dog_households	0.49	2025	households	0.5	Animal Medicines Australia, Pets in Australia 2025 (online, Cint, n=2,450): dogs 49%, cats 34%, any 73%	checked
+AU	all	cat_households	0.34	2025	households	0.5	Animal Medicines Australia, Pets in Australia 2025 (online, Cint, n=2,450): dogs 49%, cats 34%, any 73%	checked
+NZ	all	dog_households	0.31	2024	households	0.5	Companion Animals New Zealand, NZ Pet Data Report 2024 (Insights HQ): cats 40%, dogs 31%	checked
+NZ	all	cat_households	0.4	2024	households	0.5	Companion Animals New Zealand, NZ Pet Data Report 2024 (Insights HQ): cats 40%, dogs 31%	checked
+US	all	dog_households	0.455	2024	households	0.5	AVMA Pet Ownership and Demographic Sourcebook 2024, per Petfood Industry: dogs 45.5%, cats 32.1%	checked
+US	all	cat_households	0.321	2024	households	0.5	AVMA Pet Ownership and Demographic Sourcebook 2024, per Petfood Industry: dogs 45.5%, cats 32.1%	checked
+US	all	any_pet_households	0.496	2021	households	1	US Census Bureau, American Housing Survey 2021, Household Pets (63.8M of 128.5M occupied units)	measured
+CA	all	cat_households	0.21	2023	households	1	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats")	measured
+CA	city	cat_households	0.19	2023	households	1	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats"); census metropolitan areas	measured
+CA	town+rural	cat_households	0.29	2023	households	1	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats"); outside CMAs	measured
+CA	place:Toronto	cat_households	0.14	2023	households	1	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats")	measured
+CA	place:Vancouver	cat_households	0.15	2023	households	1	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats")	measured
+CA	place:Saint John	cat_households	0.33	2023	households	1	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats")	measured
+CA	place:Sherbrooke	cat_households	0.3	2023	households	1	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats")	measured
+ZA	all	dog_households	0.21	2025	households	1	Stats SA, General Household Survey 2025 (first with pets), per Stats SA International Dog Day and FOUR PAWS	checked
+ZA	all	cat_households	0.064	2025	households	1	Stats SA, General Household Survey 2025 (first with pets), per Stats SA International Dog Day and FOUR PAWS	checked
+ZA	urban	dog_households	0.198	2025	households	1	Stats SA, General Household Survey 2025 (first with pets), per Stats SA International Dog Day and FOUR PAWS	checked
+ZA	rural	dog_households	0.239	2025	households	1	Stats SA, General Household Survey 2025 (first with pets), per Stats SA International Dog Day and FOUR PAWS	checked
+ZA	urban	cat_households	0.056	2025	households	1	Stats SA, General Household Survey 2025 (first with pets), per Stats SA International Dog Day and FOUR PAWS	checked
+ZA	rural	cat_households	0.081	2025	households	1	Stats SA, General Household Survey 2025 (first with pets), per Stats SA International Dog Day and FOUR PAWS	checked
+BR	all	dog_households	0.461	2019	households	1	IBGE PNS 2019, SIDRA tables 4930 and 4931	measured
+BR	all	cat_households	0.193	2019	households	1	IBGE PNS 2019, SIDRA tables 4930 and 4931	measured
+BR	urban	dog_households	0.433	2019	households	1	IBGE PNS 2019, SIDRA tables 4930 and 4931	measured
+BR	urban	cat_households	0.166	2019	households	1	IBGE PNS 2019, SIDRA tables 4930 and 4931	measured
+BR	rural	dog_households	0.632	2019	households	1	IBGE PNS 2019, SIDRA tables 4930 and 4931	measured
+BR	rural	cat_households	0.361	2019	households	1	IBGE PNS 2019, SIDRA tables 4930 and 4931	measured
+BR	place:state capitals	dog_households	0.368	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+BR	place:state capitals	cat_households	0.154	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+BR	place:rest of metropolitan regions	dog_households	0.465	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+BR	place:rest of metropolitan regions	cat_households	0.181	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+BR	place:rest of RIDE	dog_households	0.62	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+BR	place:rest of RIDE	cat_households	0.184	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+BR	place:rest of state	dog_households	0.496	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+BR	place:rest of state	cat_households	0.213	2019	households	1	IBGE PNS 2019 microdata (A02305, A02306; V0031 area type; weights V00281), read 2026-11-24	measured
+IL	all	dog_households	0.24	2025	persons	0.25	Israel: Royal Canin / Rushinek survey, per Jerusalem Post (24% raise a dog, 15% a cat; persons)	checked
+IL	all	cat_households	0.15	2025	persons	0.25	Israel: Royal Canin / Rushinek survey, per Jerusalem Post (24% raise a dog, 15% a cat; persons)	checked
+GB	all	dog_households	0.3	2025	persons	0.25	PDSA PAW Report 2025 mini report: 30% of UK adults have a dog (persons; FEDIAF households kept as the main figure)	checked
+AR	all	dog_households	0.7	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+AR	all	cat_households	0.44	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+MX	all	dog_households	0.7	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+MX	all	cat_households	0.42	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PY	all	dog_households	0.67	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PY	all	cat_households	0.41	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+EC	all	dog_households	0.66	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+EC	all	cat_households	0.38	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PE	all	dog_households	0.55	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PE	all	cat_households	0.36	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CL	all	dog_households	0.53	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CL	all	cat_households	0.4	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+AU	all	dog_households	0.51	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+AU	all	cat_households	0.3	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+IN	all	dog_households	0.48	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+IN	all	cat_households	0.39	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+VE	all	dog_households	0.45	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+VE	all	cat_households	0.13	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+US	all	dog_households	0.44	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+US	all	cat_households	0.36	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+BR	all	dog_households	0.42	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+BR	all	cat_households	0.29	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+IE	all	dog_households	0.41	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+IE	all	cat_households	0.26	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+GE	all	dog_households	0.41	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+GE	all	cat_households	0.29	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+SK	all	dog_households	0.39	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+SK	all	cat_households	0.25	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PL	all	dog_households	0.39	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PL	all	cat_households	0.33	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+TH	all	dog_households	0.39	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+TH	all	cat_households	0.33	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CO	all	dog_households	0.39	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CO	all	cat_households	0.24	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PH	all	dog_households	0.39	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PH	all	cat_households	0.26	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+RS	all	dog_households	0.37	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+RS	all	cat_households	0.32	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+ES	all	dog_households	0.37	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+ES	all	cat_households	0.28	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+GR	all	dog_households	0.35	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+GR	all	cat_households	0.28	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+HR	all	dog_households	0.32	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+HR	all	cat_households	0.31	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CA	all	dog_households	0.29	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CA	all	cat_households	0.27	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+SI	all	dog_households	0.25	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+SI	all	cat_households	0.3	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+IT	all	dog_households	0.25	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+IT	all	cat_households	0.31	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+DE	all	dog_households	0.24	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+DE	all	cat_households	0.24	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+FR	all	dog_households	0.23	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+FR	all	cat_households	0.27	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CN	urban	dog_households	0.23	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CN	urban	cat_households	0.2	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+NL	all	dog_households	0.22	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+NL	all	cat_households	0.25	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+LV	all	dog_households	0.22	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+LV	all	cat_households	0.42	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+HK	all	dog_households	0.22	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+HK	all	cat_households	0.21	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+DK	all	dog_households	0.21	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+DK	all	cat_households	0.17	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CI	all	dog_households	0.19	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+CI	all	cat_households	0.26	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+SE	all	dog_households	0.18	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+SE	all	cat_households	0.24	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+FI	all	dog_households	0.18	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+FI	all	cat_households	0.14	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+NO	all	dog_households	0.15	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+NO	all	cat_households	0.18	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+KR	all	dog_households	0.15	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+KR	all	cat_households	0.09	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+VN	urban	dog_households	0.14	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+VN	urban	cat_households	0.06	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+JP	all	dog_households	0.13	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+JP	all	cat_households	0.14	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+MY	all	dog_households	0.1	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+MY	all	cat_households	0.46	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+MA	all	dog_households	0.1	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+MA	all	cat_households	0.47	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+TR	urban	dog_households	0.09	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+TR	urban	cat_households	0.17	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+ID	all	dog_households	0.06	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+ID	all	cat_households	0.51	2026	persons_online	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PK	all	dog_households	0.06	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+PK	all	cat_households	0.09	2026	persons	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02	measured
+AR	all	dog_households	0.66	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+AR	all	cat_households	0.32	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+MX	all	dog_households	0.64	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+BR	all	dog_households	0.58	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+RU	all	dog_households	0.29	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+RU	all	cat_households	0.57	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+FR	all	cat_households	0.41	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+US	all	dog_households	0.5	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+US	all	cat_households	0.39	2015	persons_online	0.25	GfK 22-country online survey, persons aged 15+, fieldwork 2015-06, per GfK press release on newswire.ca (2016-05-24)	checked
+CR	all	dog_households	0.535	2024	households	1	INEC Costa Rica, ENAHO 2024 pet module, per Observador CR, Estrategia y Negocios and La Teja (inec.cr refused the fetch)	checked
+CR	all	cat_households	0.257	2024	households	1	INEC Costa Rica, ENAHO 2024 pet module, per Observador CR, Estrategia y Negocios and La Teja (inec.cr refused the fetch)	checked
+CR	all	dog_or_cat_households	0.622	2024	households	1	INEC Costa Rica, ENAHO 2024 pet module, per Observador CR, Estrategia y Negocios and La Teja (inec.cr refused the fetch)	checked
+CR	urban	dog_or_cat_households	0.593	2024	households	1	INEC Costa Rica, ENAHO 2024 pet module, per Observador CR, Estrategia y Negocios and La Teja (inec.cr refused the fetch)	checked
+CR	rural	dog_or_cat_households	0.697	2024	households	1	INEC Costa Rica, ENAHO 2024 pet module, per Observador CR, Estrategia y Negocios and La Teja (inec.cr refused the fetch)	checked
+CR	all	dog_households	0.765	2020	persons_online	0.25	Flockhart et al. 2022, Front Vet Sci 9:946603 (PMC9751483): national online and mobile panel, 1,349 households, 2020	measured
