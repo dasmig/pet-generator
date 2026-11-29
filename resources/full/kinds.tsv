@@ -1,0 +1,19 @@
+# pet-generator kinds within the smaller groups (curated/kinds.tsv)
+country_code	species	kind	share	lifespan	chipped
+world	small_mammal	rabbit	0.40	9	1
+world	small_mammal	guinea_pig	0.22	6	0
+world	small_mammal	hamster	0.18	2.5	0
+world	small_mammal	rat	0.06	2.5	0
+world	small_mammal	ferret	0.06	7	1
+world	small_mammal	chinchilla	0.08	15	0
+world	bird	budgerigar	0.40	8	0
+world	bird	canary	0.25	10	0
+world	bird	cockatiel	0.15	15	0
+world	bird	lovebird	0.10	12	0
+world	bird	parrot	0.10	30	0
+world	fish	freshwater_aquarium	0.90	5	0
+world	fish	marine_aquarium	0.10	5	0
+world	reptile	tortoise	0.30	50	0
+world	reptile	bearded_dragon	0.25	10	0
+world	reptile	leopard_gecko	0.20	15	0
+world	reptile	corn_snake	0.25	15	0

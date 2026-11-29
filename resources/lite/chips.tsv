@@ -1,0 +1,1399 @@
+# pet-generator microchips: prefix shares and compulsory birth years (curated/chip_rules.tsv; EU Regulation 2026/1818 from 2028); sources in the full tier
+country_code	prefix	share	kind	compulsory_dog	compulsory_cat	rate_before	rate_after	evidence
+AD	900	0.2	shared			0.4		curated
+AD	941	0.1	manufacturer			0.4		curated
+AD	956	0.1	manufacturer			0.4		curated
+AD	977	0.1	manufacturer			0.4		curated
+AD	981	0.2	manufacturer			0.4		curated
+AD	982	0.1	manufacturer			0.4		curated
+AD	985	0.2	manufacturer			0.4		curated
+AE	900	0.2	shared			0.4		curated
+AE	941	0.1	manufacturer			0.4		curated
+AE	956	0.1	manufacturer			0.4		curated
+AE	977	0.1	manufacturer			0.4		curated
+AE	981	0.2	manufacturer			0.4		curated
+AE	982	0.1	manufacturer			0.4		curated
+AE	985	0.2	manufacturer			0.4		curated
+AF	900	0.2	shared			0.02		curated
+AF	941	0.1	manufacturer			0.02		curated
+AF	956	0.1	manufacturer			0.02		curated
+AF	977	0.1	manufacturer			0.02		curated
+AF	981	0.2	manufacturer			0.02		curated
+AF	982	0.1	manufacturer			0.02		curated
+AF	985	0.2	manufacturer			0.02		curated
+AG	900	0.2	shared			0.4		curated
+AG	941	0.1	manufacturer			0.4		curated
+AG	956	0.1	manufacturer			0.4		curated
+AG	977	0.1	manufacturer			0.4		curated
+AG	981	0.2	manufacturer			0.4		curated
+AG	982	0.1	manufacturer			0.4		curated
+AG	985	0.2	manufacturer			0.4		curated
+AL	900	0.2	shared			0.15		curated
+AL	941	0.1	manufacturer			0.15		curated
+AL	956	0.1	manufacturer			0.15		curated
+AL	977	0.1	manufacturer			0.15		curated
+AL	981	0.2	manufacturer			0.15		curated
+AL	982	0.1	manufacturer			0.15		curated
+AL	985	0.2	manufacturer			0.15		curated
+AM	900	0.2	shared			0.15		curated
+AM	941	0.1	manufacturer			0.15		curated
+AM	956	0.1	manufacturer			0.15		curated
+AM	977	0.1	manufacturer			0.15		curated
+AM	981	0.2	manufacturer			0.15		curated
+AM	982	0.1	manufacturer			0.15		curated
+AM	985	0.2	manufacturer			0.15		curated
+AO	900	0.2	shared			0.05		curated
+AO	941	0.1	manufacturer			0.05		curated
+AO	956	0.1	manufacturer			0.05		curated
+AO	977	0.1	manufacturer			0.05		curated
+AO	981	0.2	manufacturer			0.05		curated
+AO	982	0.1	manufacturer			0.05		curated
+AO	985	0.2	manufacturer			0.05		curated
+AR	900	0.2	shared			0.15		curated
+AR	941	0.1	manufacturer			0.15		curated
+AR	956	0.1	manufacturer			0.15		curated
+AR	977	0.1	manufacturer			0.15		curated
+AR	981	0.2	manufacturer			0.15		curated
+AR	982	0.1	manufacturer			0.15		curated
+AR	985	0.2	manufacturer			0.15		curated
+AT	040	0.9	country	2010	2028	0.4	0.9	curated
+AT	900	0.02	shared	2010	2028	0.4	0.9	curated
+AT	941	0.01	manufacturer	2010	2028	0.4	0.9	curated
+AT	956	0.01	manufacturer	2010	2028	0.4	0.9	curated
+AT	977	0.01	manufacturer	2010	2028	0.4	0.9	curated
+AT	981	0.02	manufacturer	2010	2028	0.4	0.9	curated
+AT	982	0.01	manufacturer	2010	2028	0.4	0.9	curated
+AT	985	0.02	manufacturer	2010	2028	0.4	0.9	curated
+AU	900	0.2	shared	0	0	0.4	0.95	curated
+AU	941	0.1	manufacturer	0	0	0.4	0.95	curated
+AU	956	0.1	manufacturer	0	0	0.4	0.95	curated
+AU	977	0.1	manufacturer	0	0	0.4	0.95	curated
+AU	981	0.2	manufacturer	0	0	0.4	0.95	curated
+AU	982	0.1	manufacturer	0	0	0.4	0.95	curated
+AU	985	0.2	manufacturer	0	0	0.4	0.95	curated
+AZ	900	0.2	shared			0.15		curated
+AZ	941	0.1	manufacturer			0.15		curated
+AZ	956	0.1	manufacturer			0.15		curated
+AZ	977	0.1	manufacturer			0.15		curated
+AZ	981	0.2	manufacturer			0.15		curated
+AZ	982	0.1	manufacturer			0.15		curated
+AZ	985	0.2	manufacturer			0.15		curated
+BA	900	0.2	shared			0.15		curated
+BA	941	0.1	manufacturer			0.15		curated
+BA	956	0.1	manufacturer			0.15		curated
+BA	977	0.1	manufacturer			0.15		curated
+BA	981	0.2	manufacturer			0.15		curated
+BA	982	0.1	manufacturer			0.15		curated
+BA	985	0.2	manufacturer			0.15		curated
+BB	900	0.2	shared			0.4		curated
+BB	941	0.1	manufacturer			0.4		curated
+BB	956	0.1	manufacturer			0.4		curated
+BB	977	0.1	manufacturer			0.4		curated
+BB	981	0.2	manufacturer			0.4		curated
+BB	982	0.1	manufacturer			0.4		curated
+BB	985	0.2	manufacturer			0.4		curated
+BD	900	0.2	shared			0.05		curated
+BD	941	0.1	manufacturer			0.05		curated
+BD	956	0.1	manufacturer			0.05		curated
+BD	977	0.1	manufacturer			0.05		curated
+BD	981	0.2	manufacturer			0.05		curated
+BD	982	0.1	manufacturer			0.05		curated
+BD	985	0.2	manufacturer			0.05		curated
+BE	900	0.2	shared	1998	2017	0.4	0.9	curated
+BE	941	0.1	manufacturer	1998	2017	0.4	0.9	curated
+BE	956	0.1	manufacturer	1998	2017	0.4	0.9	curated
+BE	977	0.1	manufacturer	1998	2017	0.4	0.9	curated
+BE	981	0.2	manufacturer	1998	2017	0.4	0.9	curated
+BE	982	0.1	manufacturer	1998	2017	0.4	0.9	curated
+BE	985	0.2	manufacturer	1998	2017	0.4	0.9	curated
+BF	900	0.2	shared			0.02		curated
+BF	941	0.1	manufacturer			0.02		curated
+BF	956	0.1	manufacturer			0.02		curated
+BF	977	0.1	manufacturer			0.02		curated
+BF	981	0.2	manufacturer			0.02		curated
+BF	982	0.1	manufacturer			0.02		curated
+BF	985	0.2	manufacturer			0.02		curated
+BG	100	0.9	country	0	2028	0.4	0.9	curated
+BG	900	0.02	shared	0	2028	0.4	0.9	curated
+BG	941	0.01	manufacturer	0	2028	0.4	0.9	curated
+BG	956	0.01	manufacturer	0	2028	0.4	0.9	curated
+BG	977	0.01	manufacturer	0	2028	0.4	0.9	curated
+BG	981	0.02	manufacturer	0	2028	0.4	0.9	curated
+BG	982	0.01	manufacturer	0	2028	0.4	0.9	curated
+BG	985	0.02	manufacturer	0	2028	0.4	0.9	curated
+BH	900	0.2	shared			0.4		curated
+BH	941	0.1	manufacturer			0.4		curated
+BH	956	0.1	manufacturer			0.4		curated
+BH	977	0.1	manufacturer			0.4		curated
+BH	981	0.2	manufacturer			0.4		curated
+BH	982	0.1	manufacturer			0.4		curated
+BH	985	0.2	manufacturer			0.4		curated
+BI	900	0.2	shared			0.02		curated
+BI	941	0.1	manufacturer			0.02		curated
+BI	956	0.1	manufacturer			0.02		curated
+BI	977	0.1	manufacturer			0.02		curated
+BI	981	0.2	manufacturer			0.02		curated
+BI	982	0.1	manufacturer			0.02		curated
+BI	985	0.2	manufacturer			0.02		curated
+BJ	900	0.2	shared			0.05		curated
+BJ	941	0.1	manufacturer			0.05		curated
+BJ	956	0.1	manufacturer			0.05		curated
+BJ	977	0.1	manufacturer			0.05		curated
+BJ	981	0.2	manufacturer			0.05		curated
+BJ	982	0.1	manufacturer			0.05		curated
+BJ	985	0.2	manufacturer			0.05		curated
+BN	900	0.2	shared			0.4		curated
+BN	941	0.1	manufacturer			0.4		curated
+BN	956	0.1	manufacturer			0.4		curated
+BN	977	0.1	manufacturer			0.4		curated
+BN	981	0.2	manufacturer			0.4		curated
+BN	982	0.1	manufacturer			0.4		curated
+BN	985	0.2	manufacturer			0.4		curated
+BO	900	0.2	shared			0.05		curated
+BO	941	0.1	manufacturer			0.05		curated
+BO	956	0.1	manufacturer			0.05		curated
+BO	977	0.1	manufacturer			0.05		curated
+BO	981	0.2	manufacturer			0.05		curated
+BO	982	0.1	manufacturer			0.05		curated
+BO	985	0.2	manufacturer			0.05		curated
+BR	900	0.2	shared			0.15		curated
+BR	941	0.1	manufacturer			0.15		curated
+BR	956	0.1	manufacturer			0.15		curated
+BR	977	0.1	manufacturer			0.15		curated
+BR	981	0.2	manufacturer			0.15		curated
+BR	982	0.1	manufacturer			0.15		curated
+BR	985	0.2	manufacturer			0.15		curated
+BS	900	0.2	shared			0.4		curated
+BS	941	0.1	manufacturer			0.4		curated
+BS	956	0.1	manufacturer			0.4		curated
+BS	977	0.1	manufacturer			0.4		curated
+BS	981	0.2	manufacturer			0.4		curated
+BS	982	0.1	manufacturer			0.4		curated
+BS	985	0.2	manufacturer			0.4		curated
+BT	900	0.2	shared			0.05		curated
+BT	941	0.1	manufacturer			0.05		curated
+BT	956	0.1	manufacturer			0.05		curated
+BT	977	0.1	manufacturer			0.05		curated
+BT	981	0.2	manufacturer			0.05		curated
+BT	982	0.1	manufacturer			0.05		curated
+BT	985	0.2	manufacturer			0.05		curated
+BW	900	0.2	shared			0.15		curated
+BW	941	0.1	manufacturer			0.15		curated
+BW	956	0.1	manufacturer			0.15		curated
+BW	977	0.1	manufacturer			0.15		curated
+BW	981	0.2	manufacturer			0.15		curated
+BW	982	0.1	manufacturer			0.15		curated
+BW	985	0.2	manufacturer			0.15		curated
+BY	900	0.2	shared			0.15		curated
+BY	941	0.1	manufacturer			0.15		curated
+BY	956	0.1	manufacturer			0.15		curated
+BY	977	0.1	manufacturer			0.15		curated
+BY	981	0.2	manufacturer			0.15		curated
+BY	982	0.1	manufacturer			0.15		curated
+BY	985	0.2	manufacturer			0.15		curated
+BZ	900	0.2	shared			0.15		curated
+BZ	941	0.1	manufacturer			0.15		curated
+BZ	956	0.1	manufacturer			0.15		curated
+BZ	977	0.1	manufacturer			0.15		curated
+BZ	981	0.2	manufacturer			0.15		curated
+BZ	982	0.1	manufacturer			0.15		curated
+BZ	985	0.2	manufacturer			0.15		curated
+CA	900	0.2	shared			0.4		curated
+CA	981	0.3	manufacturer			0.4		curated
+CA	982	0.1	manufacturer			0.4		curated
+CA	985	0.4	manufacturer			0.4		curated
+CD	900	0.2	shared			0.02		curated
+CD	941	0.1	manufacturer			0.02		curated
+CD	956	0.1	manufacturer			0.02		curated
+CD	977	0.1	manufacturer			0.02		curated
+CD	981	0.2	manufacturer			0.02		curated
+CD	982	0.1	manufacturer			0.02		curated
+CD	985	0.2	manufacturer			0.02		curated
+CF	900	0.2	shared			0.02		curated
+CF	941	0.1	manufacturer			0.02		curated
+CF	956	0.1	manufacturer			0.02		curated
+CF	977	0.1	manufacturer			0.02		curated
+CF	981	0.2	manufacturer			0.02		curated
+CF	982	0.1	manufacturer			0.02		curated
+CF	985	0.2	manufacturer			0.02		curated
+CG	900	0.2	shared			0.05		curated
+CG	941	0.1	manufacturer			0.05		curated
+CG	956	0.1	manufacturer			0.05		curated
+CG	977	0.1	manufacturer			0.05		curated
+CG	981	0.2	manufacturer			0.05		curated
+CG	982	0.1	manufacturer			0.05		curated
+CG	985	0.2	manufacturer			0.05		curated
+CH	756	0.9	country	0		0.4	0.9	curated
+CH	900	0.02	shared	0		0.4	0.9	curated
+CH	941	0.01	manufacturer	0		0.4	0.9	curated
+CH	956	0.01	manufacturer	0		0.4	0.9	curated
+CH	977	0.01	manufacturer	0		0.4	0.9	curated
+CH	981	0.02	manufacturer	0		0.4	0.9	curated
+CH	982	0.01	manufacturer	0		0.4	0.9	curated
+CH	985	0.02	manufacturer	0		0.4	0.9	curated
+CI	900	0.2	shared			0.05		curated
+CI	941	0.1	manufacturer			0.05		curated
+CI	956	0.1	manufacturer			0.05		curated
+CI	977	0.1	manufacturer			0.05		curated
+CI	981	0.2	manufacturer			0.05		curated
+CI	982	0.1	manufacturer			0.05		curated
+CI	985	0.2	manufacturer			0.05		curated
+CL	900	0.2	shared			0.4		curated
+CL	941	0.1	manufacturer			0.4		curated
+CL	956	0.1	manufacturer			0.4		curated
+CL	977	0.1	manufacturer			0.4		curated
+CL	981	0.2	manufacturer			0.4		curated
+CL	982	0.1	manufacturer			0.4		curated
+CL	985	0.2	manufacturer			0.4		curated
+CM	900	0.2	shared			0.05		curated
+CM	941	0.1	manufacturer			0.05		curated
+CM	956	0.1	manufacturer			0.05		curated
+CM	977	0.1	manufacturer			0.05		curated
+CM	981	0.2	manufacturer			0.05		curated
+CM	982	0.1	manufacturer			0.05		curated
+CM	985	0.2	manufacturer			0.05		curated
+CN	900	0.2	shared			0.15		curated
+CN	941	0.1	manufacturer			0.15		curated
+CN	956	0.1	manufacturer			0.15		curated
+CN	977	0.1	manufacturer			0.15		curated
+CN	981	0.2	manufacturer			0.15		curated
+CN	982	0.1	manufacturer			0.15		curated
+CN	985	0.2	manufacturer			0.15		curated
+CO	900	0.2	shared			0.15		curated
+CO	941	0.1	manufacturer			0.15		curated
+CO	956	0.1	manufacturer			0.15		curated
+CO	977	0.1	manufacturer			0.15		curated
+CO	981	0.2	manufacturer			0.15		curated
+CO	982	0.1	manufacturer			0.15		curated
+CO	985	0.2	manufacturer			0.15		curated
+CR	900	0.2	shared			0.4		curated
+CR	941	0.1	manufacturer			0.4		curated
+CR	956	0.1	manufacturer			0.4		curated
+CR	977	0.1	manufacturer			0.4		curated
+CR	981	0.2	manufacturer			0.4		curated
+CR	982	0.1	manufacturer			0.4		curated
+CR	985	0.2	manufacturer			0.4		curated
+CU	900	0.2	shared			0.15		curated
+CU	941	0.1	manufacturer			0.15		curated
+CU	956	0.1	manufacturer			0.15		curated
+CU	977	0.1	manufacturer			0.15		curated
+CU	981	0.2	manufacturer			0.15		curated
+CU	982	0.1	manufacturer			0.15		curated
+CU	985	0.2	manufacturer			0.15		curated
+CV	900	0.2	shared			0.15		curated
+CV	941	0.1	manufacturer			0.15		curated
+CV	956	0.1	manufacturer			0.15		curated
+CV	977	0.1	manufacturer			0.15		curated
+CV	981	0.2	manufacturer			0.15		curated
+CV	982	0.1	manufacturer			0.15		curated
+CV	985	0.2	manufacturer			0.15		curated
+CY	900	0.2	shared	0	2028	0.4	0.9	curated
+CY	941	0.1	manufacturer	0	2028	0.4	0.9	curated
+CY	956	0.1	manufacturer	0	2028	0.4	0.9	curated
+CY	977	0.1	manufacturer	0	2028	0.4	0.9	curated
+CY	981	0.2	manufacturer	0	2028	0.4	0.9	curated
+CY	982	0.1	manufacturer	0	2028	0.4	0.9	curated
+CY	985	0.2	manufacturer	0	2028	0.4	0.9	curated
+CZ	900	0.2	shared	2020	2028	0.4	0.9	curated
+CZ	941	0.1	manufacturer	2020	2028	0.4	0.9	curated
+CZ	956	0.1	manufacturer	2020	2028	0.4	0.9	curated
+CZ	977	0.1	manufacturer	2020	2028	0.4	0.9	curated
+CZ	981	0.2	manufacturer	2020	2028	0.4	0.9	curated
+CZ	982	0.1	manufacturer	2020	2028	0.4	0.9	curated
+CZ	985	0.2	manufacturer	2020	2028	0.4	0.9	curated
+DE	900	0.2	shared	2028	2028	0.4	0.9	curated
+DE	941	0.1	manufacturer	2028	2028	0.4	0.9	curated
+DE	956	0.1	manufacturer	2028	2028	0.4	0.9	curated
+DE	977	0.1	manufacturer	2028	2028	0.4	0.9	curated
+DE	981	0.2	manufacturer	2028	2028	0.4	0.9	curated
+DE	982	0.1	manufacturer	2028	2028	0.4	0.9	curated
+DE	985	0.2	manufacturer	2028	2028	0.4	0.9	curated
+DJ	900	0.2	shared			0.05		curated
+DJ	941	0.1	manufacturer			0.05		curated
+DJ	956	0.1	manufacturer			0.05		curated
+DJ	977	0.1	manufacturer			0.05		curated
+DJ	981	0.2	manufacturer			0.05		curated
+DJ	982	0.1	manufacturer			0.05		curated
+DJ	985	0.2	manufacturer			0.05		curated
+DK	208	0.9	country	0	2028	0.4	0.9	curated
+DK	900	0.02	shared	0	2028	0.4	0.9	curated
+DK	941	0.01	manufacturer	0	2028	0.4	0.9	curated
+DK	956	0.01	manufacturer	0	2028	0.4	0.9	curated
+DK	977	0.01	manufacturer	0	2028	0.4	0.9	curated
+DK	981	0.02	manufacturer	0	2028	0.4	0.9	curated
+DK	982	0.01	manufacturer	0	2028	0.4	0.9	curated
+DK	985	0.02	manufacturer	0	2028	0.4	0.9	curated
+DM	900	0.2	shared			0.15		curated
+DM	941	0.1	manufacturer			0.15		curated
+DM	956	0.1	manufacturer			0.15		curated
+DM	977	0.1	manufacturer			0.15		curated
+DM	981	0.2	manufacturer			0.15		curated
+DM	982	0.1	manufacturer			0.15		curated
+DM	985	0.2	manufacturer			0.15		curated
+DO	900	0.2	shared			0.15		curated
+DO	941	0.1	manufacturer			0.15		curated
+DO	956	0.1	manufacturer			0.15		curated
+DO	977	0.1	manufacturer			0.15		curated
+DO	981	0.2	manufacturer			0.15		curated
+DO	982	0.1	manufacturer			0.15		curated
+DO	985	0.2	manufacturer			0.15		curated
+DZ	900	0.2	shared			0.15		curated
+DZ	941	0.1	manufacturer			0.15		curated
+DZ	956	0.1	manufacturer			0.15		curated
+DZ	977	0.1	manufacturer			0.15		curated
+DZ	981	0.2	manufacturer			0.15		curated
+DZ	982	0.1	manufacturer			0.15		curated
+DZ	985	0.2	manufacturer			0.15		curated
+EC	900	0.2	shared			0.15		curated
+EC	941	0.1	manufacturer			0.15		curated
+EC	956	0.1	manufacturer			0.15		curated
+EC	977	0.1	manufacturer			0.15		curated
+EC	981	0.2	manufacturer			0.15		curated
+EC	982	0.1	manufacturer			0.15		curated
+EC	985	0.2	manufacturer			0.15		curated
+EE	900	0.2	shared	2028	2028	0.4	0.9	curated
+EE	941	0.1	manufacturer	2028	2028	0.4	0.9	curated
+EE	956	0.1	manufacturer	2028	2028	0.4	0.9	curated
+EE	977	0.1	manufacturer	2028	2028	0.4	0.9	curated
+EE	981	0.2	manufacturer	2028	2028	0.4	0.9	curated
+EE	982	0.1	manufacturer	2028	2028	0.4	0.9	curated
+EE	985	0.2	manufacturer	2028	2028	0.4	0.9	curated
+EG	900	0.2	shared			0.05		curated
+EG	941	0.1	manufacturer			0.05		curated
+EG	956	0.1	manufacturer			0.05		curated
+EG	977	0.1	manufacturer			0.05		curated
+EG	981	0.2	manufacturer			0.05		curated
+EG	982	0.1	manufacturer			0.05		curated
+EG	985	0.2	manufacturer			0.05		curated
+ER	900	0.2	shared			0.02		curated
+ER	941	0.1	manufacturer			0.02		curated
+ER	956	0.1	manufacturer			0.02		curated
+ER	977	0.1	manufacturer			0.02		curated
+ER	981	0.2	manufacturer			0.02		curated
+ER	982	0.1	manufacturer			0.02		curated
+ER	985	0.2	manufacturer			0.02		curated
+ES	900	0.2	shared	0	0	0.4	0.9	curated
+ES	941	0.1	manufacturer	0	0	0.4	0.9	curated
+ES	956	0.1	manufacturer	0	0	0.4	0.9	curated
+ES	977	0.1	manufacturer	0	0	0.4	0.9	curated
+ES	981	0.2	manufacturer	0	0	0.4	0.9	curated
+ES	982	0.1	manufacturer	0	0	0.4	0.9	curated
+ES	985	0.2	manufacturer	0	0	0.4	0.9	curated
+ET	900	0.2	shared			0.05		curated
+ET	941	0.1	manufacturer			0.05		curated
+ET	956	0.1	manufacturer			0.05		curated
+ET	977	0.1	manufacturer			0.05		curated
+ET	981	0.2	manufacturer			0.05		curated
+ET	982	0.1	manufacturer			0.05		curated
+ET	985	0.2	manufacturer			0.05		curated
+FI	900	0.2	shared	2023	2028	0.4	0.9	curated
+FI	941	0.1	manufacturer	2023	2028	0.4	0.9	curated
+FI	956	0.1	manufacturer	2023	2028	0.4	0.9	curated
+FI	977	0.1	manufacturer	2023	2028	0.4	0.9	curated
+FI	981	0.2	manufacturer	2023	2028	0.4	0.9	curated
+FI	982	0.1	manufacturer	2023	2028	0.4	0.9	curated
+FI	985	0.2	manufacturer	2023	2028	0.4	0.9	curated
+FJ	900	0.2	shared			0.15		curated
+FJ	941	0.1	manufacturer			0.15		curated
+FJ	956	0.1	manufacturer			0.15		curated
+FJ	977	0.1	manufacturer			0.15		curated
+FJ	981	0.2	manufacturer			0.15		curated
+FJ	982	0.1	manufacturer			0.15		curated
+FJ	985	0.2	manufacturer			0.15		curated
+FM	900	0.2	shared			0.05		curated
+FM	941	0.1	manufacturer			0.05		curated
+FM	956	0.1	manufacturer			0.05		curated
+FM	977	0.1	manufacturer			0.05		curated
+FM	981	0.2	manufacturer			0.05		curated
+FM	982	0.1	manufacturer			0.05		curated
+FM	985	0.2	manufacturer			0.05		curated
+FR	250	0.9	country	0	0	0.4	0.9	curated
+FR	900	0.02	shared	0	0	0.4	0.9	curated
+FR	941	0.01	manufacturer	0	0	0.4	0.9	curated
+FR	956	0.01	manufacturer	0	0	0.4	0.9	curated
+FR	977	0.01	manufacturer	0	0	0.4	0.9	curated
+FR	981	0.02	manufacturer	0	0	0.4	0.9	curated
+FR	982	0.01	manufacturer	0	0	0.4	0.9	curated
+FR	985	0.02	manufacturer	0	0	0.4	0.9	curated
+GA	900	0.2	shared			0.15		curated
+GA	941	0.1	manufacturer			0.15		curated
+GA	956	0.1	manufacturer			0.15		curated
+GA	977	0.1	manufacturer			0.15		curated
+GA	981	0.2	manufacturer			0.15		curated
+GA	982	0.1	manufacturer			0.15		curated
+GA	985	0.2	manufacturer			0.15		curated
+GB	900	0.2	shared	2016	2024	0.4	0.9	curated
+GB	941	0.1	manufacturer	2016	2024	0.4	0.9	curated
+GB	956	0.1	manufacturer	2016	2024	0.4	0.9	curated
+GB	977	0.1	manufacturer	2016	2024	0.4	0.9	curated
+GB	981	0.2	manufacturer	2016	2024	0.4	0.9	curated
+GB	982	0.1	manufacturer	2016	2024	0.4	0.9	curated
+GB	985	0.2	manufacturer	2016	2024	0.4	0.9	curated
+GD	900	0.2	shared			0.15		curated
+GD	941	0.1	manufacturer			0.15		curated
+GD	956	0.1	manufacturer			0.15		curated
+GD	977	0.1	manufacturer			0.15		curated
+GD	981	0.2	manufacturer			0.15		curated
+GD	982	0.1	manufacturer			0.15		curated
+GD	985	0.2	manufacturer			0.15		curated
+GE	900	0.2	shared			0.15		curated
+GE	941	0.1	manufacturer			0.15		curated
+GE	956	0.1	manufacturer			0.15		curated
+GE	977	0.1	manufacturer			0.15		curated
+GE	981	0.2	manufacturer			0.15		curated
+GE	982	0.1	manufacturer			0.15		curated
+GE	985	0.2	manufacturer			0.15		curated
+GH	900	0.2	shared			0.05		curated
+GH	941	0.1	manufacturer			0.05		curated
+GH	956	0.1	manufacturer			0.05		curated
+GH	977	0.1	manufacturer			0.05		curated
+GH	981	0.2	manufacturer			0.05		curated
+GH	982	0.1	manufacturer			0.05		curated
+GH	985	0.2	manufacturer			0.05		curated
+GM	900	0.2	shared			0.02		curated
+GM	941	0.1	manufacturer			0.02		curated
+GM	956	0.1	manufacturer			0.02		curated
+GM	977	0.1	manufacturer			0.02		curated
+GM	981	0.2	manufacturer			0.02		curated
+GM	982	0.1	manufacturer			0.02		curated
+GM	985	0.2	manufacturer			0.02		curated
+GN	900	0.2	shared			0.05		curated
+GN	941	0.1	manufacturer			0.05		curated
+GN	956	0.1	manufacturer			0.05		curated
+GN	977	0.1	manufacturer			0.05		curated
+GN	981	0.2	manufacturer			0.05		curated
+GN	982	0.1	manufacturer			0.05		curated
+GN	985	0.2	manufacturer			0.05		curated
+GQ	900	0.2	shared			0.15		curated
+GQ	941	0.1	manufacturer			0.15		curated
+GQ	956	0.1	manufacturer			0.15		curated
+GQ	977	0.1	manufacturer			0.15		curated
+GQ	981	0.2	manufacturer			0.15		curated
+GQ	982	0.1	manufacturer			0.15		curated
+GQ	985	0.2	manufacturer			0.15		curated
+GR	900	0.2	shared	0	0	0.4	0.9	curated
+GR	941	0.1	manufacturer	0	0	0.4	0.9	curated
+GR	956	0.1	manufacturer	0	0	0.4	0.9	curated
+GR	977	0.1	manufacturer	0	0	0.4	0.9	curated
+GR	981	0.2	manufacturer	0	0	0.4	0.9	curated
+GR	982	0.1	manufacturer	0	0	0.4	0.9	curated
+GR	985	0.2	manufacturer	0	0	0.4	0.9	curated
+GT	900	0.2	shared			0.15		curated
+GT	941	0.1	manufacturer			0.15		curated
+GT	956	0.1	manufacturer			0.15		curated
+GT	977	0.1	manufacturer			0.15		curated
+GT	981	0.2	manufacturer			0.15		curated
+GT	982	0.1	manufacturer			0.15		curated
+GT	985	0.2	manufacturer			0.15		curated
+GW	900	0.2	shared			0.02		curated
+GW	941	0.1	manufacturer			0.02		curated
+GW	956	0.1	manufacturer			0.02		curated
+GW	977	0.1	manufacturer			0.02		curated
+GW	981	0.2	manufacturer			0.02		curated
+GW	982	0.1	manufacturer			0.02		curated
+GW	985	0.2	manufacturer			0.02		curated
+GY	900	0.2	shared			0.4		curated
+GY	941	0.1	manufacturer			0.4		curated
+GY	956	0.1	manufacturer			0.4		curated
+GY	977	0.1	manufacturer			0.4		curated
+GY	981	0.2	manufacturer			0.4		curated
+GY	982	0.1	manufacturer			0.4		curated
+GY	985	0.2	manufacturer			0.4		curated
+HK	900	0.2	shared			0.4		curated
+HK	941	0.1	manufacturer			0.4		curated
+HK	956	0.1	manufacturer			0.4		curated
+HK	977	0.1	manufacturer			0.4		curated
+HK	981	0.2	manufacturer			0.4		curated
+HK	982	0.1	manufacturer			0.4		curated
+HK	985	0.2	manufacturer			0.4		curated
+HN	900	0.2	shared			0.05		curated
+HN	941	0.1	manufacturer			0.05		curated
+HN	956	0.1	manufacturer			0.05		curated
+HN	977	0.1	manufacturer			0.05		curated
+HN	981	0.2	manufacturer			0.05		curated
+HN	982	0.1	manufacturer			0.05		curated
+HN	985	0.2	manufacturer			0.05		curated
+HR	191	0.9	country	0	2028	0.4	0.9	curated
+HR	900	0.02	shared	0	2028	0.4	0.9	curated
+HR	941	0.01	manufacturer	0	2028	0.4	0.9	curated
+HR	956	0.01	manufacturer	0	2028	0.4	0.9	curated
+HR	977	0.01	manufacturer	0	2028	0.4	0.9	curated
+HR	981	0.02	manufacturer	0	2028	0.4	0.9	curated
+HR	982	0.01	manufacturer	0	2028	0.4	0.9	curated
+HR	985	0.02	manufacturer	0	2028	0.4	0.9	curated
+HT	900	0.2	shared			0.05		curated
+HT	941	0.1	manufacturer			0.05		curated
+HT	956	0.1	manufacturer			0.05		curated
+HT	977	0.1	manufacturer			0.05		curated
+HT	981	0.2	manufacturer			0.05		curated
+HT	982	0.1	manufacturer			0.05		curated
+HT	985	0.2	manufacturer			0.05		curated
+HU	900	0.2	shared	2013	2028	0.4	0.9	curated
+HU	941	0.1	manufacturer	2013	2028	0.4	0.9	curated
+HU	956	0.1	manufacturer	2013	2028	0.4	0.9	curated
+HU	977	0.1	manufacturer	2013	2028	0.4	0.9	curated
+HU	981	0.2	manufacturer	2013	2028	0.4	0.9	curated
+HU	982	0.1	manufacturer	2013	2028	0.4	0.9	curated
+HU	985	0.2	manufacturer	2013	2028	0.4	0.9	curated
+ID	900	0.2	shared			0.15		curated
+ID	941	0.1	manufacturer			0.15		curated
+ID	956	0.1	manufacturer			0.15		curated
+ID	977	0.1	manufacturer			0.15		curated
+ID	981	0.2	manufacturer			0.15		curated
+ID	982	0.1	manufacturer			0.15		curated
+ID	985	0.2	manufacturer			0.15		curated
+IE	900	0.2	shared	2016	2028	0.4	0.9	curated
+IE	941	0.1	manufacturer	2016	2028	0.4	0.9	curated
+IE	956	0.1	manufacturer	2016	2028	0.4	0.9	curated
+IE	977	0.1	manufacturer	2016	2028	0.4	0.9	curated
+IE	981	0.2	manufacturer	2016	2028	0.4	0.9	curated
+IE	982	0.1	manufacturer	2016	2028	0.4	0.9	curated
+IE	985	0.2	manufacturer	2016	2028	0.4	0.9	curated
+IL	900	0.2	shared			0.4		curated
+IL	941	0.1	manufacturer			0.4		curated
+IL	956	0.1	manufacturer			0.4		curated
+IL	977	0.1	manufacturer			0.4		curated
+IL	981	0.2	manufacturer			0.4		curated
+IL	982	0.1	manufacturer			0.4		curated
+IL	985	0.2	manufacturer			0.4		curated
+IN	900	0.2	shared			0.05		curated
+IN	941	0.1	manufacturer			0.05		curated
+IN	956	0.1	manufacturer			0.05		curated
+IN	977	0.1	manufacturer			0.05		curated
+IN	981	0.2	manufacturer			0.05		curated
+IN	982	0.1	manufacturer			0.05		curated
+IN	985	0.2	manufacturer			0.05		curated
+IQ	900	0.2	shared			0.15		curated
+IQ	941	0.1	manufacturer			0.15		curated
+IQ	956	0.1	manufacturer			0.15		curated
+IQ	977	0.1	manufacturer			0.15		curated
+IQ	981	0.2	manufacturer			0.15		curated
+IQ	982	0.1	manufacturer			0.15		curated
+IQ	985	0.2	manufacturer			0.15		curated
+IR	900	0.2	shared			0.15		curated
+IR	941	0.1	manufacturer			0.15		curated
+IR	956	0.1	manufacturer			0.15		curated
+IR	977	0.1	manufacturer			0.15		curated
+IR	981	0.2	manufacturer			0.15		curated
+IR	982	0.1	manufacturer			0.15		curated
+IR	985	0.2	manufacturer			0.15		curated
+IS	900	0.2	shared			0.4		curated
+IS	941	0.1	manufacturer			0.4		curated
+IS	956	0.1	manufacturer			0.4		curated
+IS	977	0.1	manufacturer			0.4		curated
+IS	981	0.2	manufacturer			0.4		curated
+IS	982	0.1	manufacturer			0.4		curated
+IS	985	0.2	manufacturer			0.4		curated
+IT	380	0.9	country	0	2028	0.4	0.9	curated
+IT	900	0.02	shared	0	2028	0.4	0.9	curated
+IT	941	0.01	manufacturer	0	2028	0.4	0.9	curated
+IT	956	0.01	manufacturer	0	2028	0.4	0.9	curated
+IT	977	0.01	manufacturer	0	2028	0.4	0.9	curated
+IT	981	0.02	manufacturer	0	2028	0.4	0.9	curated
+IT	982	0.01	manufacturer	0	2028	0.4	0.9	curated
+IT	985	0.02	manufacturer	0	2028	0.4	0.9	curated
+JM	900	0.2	shared			0.15		curated
+JM	941	0.1	manufacturer			0.15		curated
+JM	956	0.1	manufacturer			0.15		curated
+JM	977	0.1	manufacturer			0.15		curated
+JM	981	0.2	manufacturer			0.15		curated
+JM	982	0.1	manufacturer			0.15		curated
+JM	985	0.2	manufacturer			0.15		curated
+JO	900	0.2	shared			0.05		curated
+JO	941	0.1	manufacturer			0.05		curated
+JO	956	0.1	manufacturer			0.05		curated
+JO	977	0.1	manufacturer			0.05		curated
+JO	981	0.2	manufacturer			0.05		curated
+JO	982	0.1	manufacturer			0.05		curated
+JO	985	0.2	manufacturer			0.05		curated
+JP	900	0.2	shared	2022	2022	0.4	0.5	curated
+JP	941	0.1	manufacturer	2022	2022	0.4	0.5	curated
+JP	956	0.1	manufacturer	2022	2022	0.4	0.5	curated
+JP	977	0.1	manufacturer	2022	2022	0.4	0.5	curated
+JP	981	0.2	manufacturer	2022	2022	0.4	0.5	curated
+JP	982	0.1	manufacturer	2022	2022	0.4	0.5	curated
+JP	985	0.2	manufacturer	2022	2022	0.4	0.5	curated
+KE	900	0.2	shared			0.05		curated
+KE	941	0.1	manufacturer			0.05		curated
+KE	956	0.1	manufacturer			0.05		curated
+KE	977	0.1	manufacturer			0.05		curated
+KE	981	0.2	manufacturer			0.05		curated
+KE	982	0.1	manufacturer			0.05		curated
+KE	985	0.2	manufacturer			0.05		curated
+KG	900	0.2	shared			0.05		curated
+KG	941	0.1	manufacturer			0.05		curated
+KG	956	0.1	manufacturer			0.05		curated
+KG	977	0.1	manufacturer			0.05		curated
+KG	981	0.2	manufacturer			0.05		curated
+KG	982	0.1	manufacturer			0.05		curated
+KG	985	0.2	manufacturer			0.05		curated
+KH	900	0.2	shared			0.05		curated
+KH	941	0.1	manufacturer			0.05		curated
+KH	956	0.1	manufacturer			0.05		curated
+KH	977	0.1	manufacturer			0.05		curated
+KH	981	0.2	manufacturer			0.05		curated
+KH	982	0.1	manufacturer			0.05		curated
+KH	985	0.2	manufacturer			0.05		curated
+KI	900	0.2	shared			0.05		curated
+KI	941	0.1	manufacturer			0.05		curated
+KI	956	0.1	manufacturer			0.05		curated
+KI	977	0.1	manufacturer			0.05		curated
+KI	981	0.2	manufacturer			0.05		curated
+KI	982	0.1	manufacturer			0.05		curated
+KI	985	0.2	manufacturer			0.05		curated
+KM	900	0.2	shared			0.05		curated
+KM	941	0.1	manufacturer			0.05		curated
+KM	956	0.1	manufacturer			0.05		curated
+KM	977	0.1	manufacturer			0.05		curated
+KM	981	0.2	manufacturer			0.05		curated
+KM	982	0.1	manufacturer			0.05		curated
+KM	985	0.2	manufacturer			0.05		curated
+KN	900	0.2	shared			0.4		curated
+KN	941	0.1	manufacturer			0.4		curated
+KN	956	0.1	manufacturer			0.4		curated
+KN	977	0.1	manufacturer			0.4		curated
+KN	981	0.2	manufacturer			0.4		curated
+KN	982	0.1	manufacturer			0.4		curated
+KN	985	0.2	manufacturer			0.4		curated
+KP	900	0.2	shared			0.02		curated
+KP	941	0.1	manufacturer			0.02		curated
+KP	956	0.1	manufacturer			0.02		curated
+KP	977	0.1	manufacturer			0.02		curated
+KP	981	0.2	manufacturer			0.02		curated
+KP	982	0.1	manufacturer			0.02		curated
+KP	985	0.2	manufacturer			0.02		curated
+KR	900	0.2	shared	2014		0.4	0.5	curated
+KR	941	0.1	manufacturer	2014		0.4	0.5	curated
+KR	956	0.1	manufacturer	2014		0.4	0.5	curated
+KR	977	0.1	manufacturer	2014		0.4	0.5	curated
+KR	981	0.2	manufacturer	2014		0.4	0.5	curated
+KR	982	0.1	manufacturer	2014		0.4	0.5	curated
+KR	985	0.2	manufacturer	2014		0.4	0.5	curated
+KW	900	0.2	shared			0.4		curated
+KW	941	0.1	manufacturer			0.4		curated
+KW	956	0.1	manufacturer			0.4		curated
+KW	977	0.1	manufacturer			0.4		curated
+KW	981	0.2	manufacturer			0.4		curated
+KW	982	0.1	manufacturer			0.4		curated
+KW	985	0.2	manufacturer			0.4		curated
+KZ	900	0.2	shared			0.15		curated
+KZ	941	0.1	manufacturer			0.15		curated
+KZ	956	0.1	manufacturer			0.15		curated
+KZ	977	0.1	manufacturer			0.15		curated
+KZ	981	0.2	manufacturer			0.15		curated
+KZ	982	0.1	manufacturer			0.15		curated
+KZ	985	0.2	manufacturer			0.15		curated
+LA	900	0.2	shared			0.05		curated
+LA	941	0.1	manufacturer			0.05		curated
+LA	956	0.1	manufacturer			0.05		curated
+LA	977	0.1	manufacturer			0.05		curated
+LA	981	0.2	manufacturer			0.05		curated
+LA	982	0.1	manufacturer			0.05		curated
+LA	985	0.2	manufacturer			0.05		curated
+LB	900	0.2	shared			0.05		curated
+LB	941	0.1	manufacturer			0.05		curated
+LB	956	0.1	manufacturer			0.05		curated
+LB	977	0.1	manufacturer			0.05		curated
+LB	981	0.2	manufacturer			0.05		curated
+LB	982	0.1	manufacturer			0.05		curated
+LB	985	0.2	manufacturer			0.05		curated
+LC	900	0.2	shared			0.15		curated
+LC	941	0.1	manufacturer			0.15		curated
+LC	956	0.1	manufacturer			0.15		curated
+LC	977	0.1	manufacturer			0.15		curated
+LC	981	0.2	manufacturer			0.15		curated
+LC	982	0.1	manufacturer			0.15		curated
+LC	985	0.2	manufacturer			0.15		curated
+LI	900	0.2	shared			0.4		curated
+LI	941	0.1	manufacturer			0.4		curated
+LI	956	0.1	manufacturer			0.4		curated
+LI	977	0.1	manufacturer			0.4		curated
+LI	981	0.2	manufacturer			0.4		curated
+LI	982	0.1	manufacturer			0.4		curated
+LI	985	0.2	manufacturer			0.4		curated
+LK	900	0.2	shared			0.05		curated
+LK	941	0.1	manufacturer			0.05		curated
+LK	956	0.1	manufacturer			0.05		curated
+LK	977	0.1	manufacturer			0.05		curated
+LK	981	0.2	manufacturer			0.05		curated
+LK	982	0.1	manufacturer			0.05		curated
+LK	985	0.2	manufacturer			0.05		curated
+LR	900	0.2	shared			0.02		curated
+LR	941	0.1	manufacturer			0.02		curated
+LR	956	0.1	manufacturer			0.02		curated
+LR	977	0.1	manufacturer			0.02		curated
+LR	981	0.2	manufacturer			0.02		curated
+LR	982	0.1	manufacturer			0.02		curated
+LR	985	0.2	manufacturer			0.02		curated
+LS	900	0.2	shared			0.05		curated
+LS	941	0.1	manufacturer			0.05		curated
+LS	956	0.1	manufacturer			0.05		curated
+LS	977	0.1	manufacturer			0.05		curated
+LS	981	0.2	manufacturer			0.05		curated
+LS	982	0.1	manufacturer			0.05		curated
+LS	985	0.2	manufacturer			0.05		curated
+LT	900	0.2	shared	2024	2024	0.4	0.9	curated
+LT	941	0.1	manufacturer	2024	2024	0.4	0.9	curated
+LT	956	0.1	manufacturer	2024	2024	0.4	0.9	curated
+LT	977	0.1	manufacturer	2024	2024	0.4	0.9	curated
+LT	981	0.2	manufacturer	2024	2024	0.4	0.9	curated
+LT	982	0.1	manufacturer	2024	2024	0.4	0.9	curated
+LT	985	0.2	manufacturer	2024	2024	0.4	0.9	curated
+LU	900	0.2	shared	2028	2028	0.4	0.9	curated
+LU	941	0.1	manufacturer	2028	2028	0.4	0.9	curated
+LU	956	0.1	manufacturer	2028	2028	0.4	0.9	curated
+LU	977	0.1	manufacturer	2028	2028	0.4	0.9	curated
+LU	981	0.2	manufacturer	2028	2028	0.4	0.9	curated
+LU	982	0.1	manufacturer	2028	2028	0.4	0.9	curated
+LU	985	0.2	manufacturer	2028	2028	0.4	0.9	curated
+LV	900	0.2	shared	0	2028	0.4	0.9	curated
+LV	941	0.1	manufacturer	0	2028	0.4	0.9	curated
+LV	956	0.1	manufacturer	0	2028	0.4	0.9	curated
+LV	977	0.1	manufacturer	0	2028	0.4	0.9	curated
+LV	981	0.2	manufacturer	0	2028	0.4	0.9	curated
+LV	982	0.1	manufacturer	0	2028	0.4	0.9	curated
+LV	985	0.2	manufacturer	0	2028	0.4	0.9	curated
+LY	900	0.2	shared			0.15		curated
+LY	941	0.1	manufacturer			0.15		curated
+LY	956	0.1	manufacturer			0.15		curated
+LY	977	0.1	manufacturer			0.15		curated
+LY	981	0.2	manufacturer			0.15		curated
+LY	982	0.1	manufacturer			0.15		curated
+LY	985	0.2	manufacturer			0.15		curated
+MA	900	0.2	shared			0.05		curated
+MA	941	0.1	manufacturer			0.05		curated
+MA	956	0.1	manufacturer			0.05		curated
+MA	977	0.1	manufacturer			0.05		curated
+MA	981	0.2	manufacturer			0.05		curated
+MA	982	0.1	manufacturer			0.05		curated
+MA	985	0.2	manufacturer			0.05		curated
+MC	900	0.2	shared			0.4		curated
+MC	941	0.1	manufacturer			0.4		curated
+MC	956	0.1	manufacturer			0.4		curated
+MC	977	0.1	manufacturer			0.4		curated
+MC	981	0.2	manufacturer			0.4		curated
+MC	982	0.1	manufacturer			0.4		curated
+MC	985	0.2	manufacturer			0.4		curated
+MD	900	0.2	shared			0.15		curated
+MD	941	0.1	manufacturer			0.15		curated
+MD	956	0.1	manufacturer			0.15		curated
+MD	977	0.1	manufacturer			0.15		curated
+MD	981	0.2	manufacturer			0.15		curated
+MD	982	0.1	manufacturer			0.15		curated
+MD	985	0.2	manufacturer			0.15		curated
+ME	900	0.2	shared			0.15		curated
+ME	941	0.1	manufacturer			0.15		curated
+ME	956	0.1	manufacturer			0.15		curated
+ME	977	0.1	manufacturer			0.15		curated
+ME	981	0.2	manufacturer			0.15		curated
+ME	982	0.1	manufacturer			0.15		curated
+ME	985	0.2	manufacturer			0.15		curated
+MG	900	0.2	shared			0.02		curated
+MG	941	0.1	manufacturer			0.02		curated
+MG	956	0.1	manufacturer			0.02		curated
+MG	977	0.1	manufacturer			0.02		curated
+MG	981	0.2	manufacturer			0.02		curated
+MG	982	0.1	manufacturer			0.02		curated
+MG	985	0.2	manufacturer			0.02		curated
+MH	900	0.2	shared			0.15		curated
+MH	941	0.1	manufacturer			0.15		curated
+MH	956	0.1	manufacturer			0.15		curated
+MH	977	0.1	manufacturer			0.15		curated
+MH	981	0.2	manufacturer			0.15		curated
+MH	982	0.1	manufacturer			0.15		curated
+MH	985	0.2	manufacturer			0.15		curated
+MK	900	0.2	shared			0.15		curated
+MK	941	0.1	manufacturer			0.15		curated
+MK	956	0.1	manufacturer			0.15		curated
+MK	977	0.1	manufacturer			0.15		curated
+MK	981	0.2	manufacturer			0.15		curated
+MK	982	0.1	manufacturer			0.15		curated
+MK	985	0.2	manufacturer			0.15		curated
+ML	900	0.2	shared			0.02		curated
+ML	941	0.1	manufacturer			0.02		curated
+ML	956	0.1	manufacturer			0.02		curated
+ML	977	0.1	manufacturer			0.02		curated
+ML	981	0.2	manufacturer			0.02		curated
+ML	982	0.1	manufacturer			0.02		curated
+ML	985	0.2	manufacturer			0.02		curated
+MM	900	0.2	shared			0.05		curated
+MM	941	0.1	manufacturer			0.05		curated
+MM	956	0.1	manufacturer			0.05		curated
+MM	977	0.1	manufacturer			0.05		curated
+MM	981	0.2	manufacturer			0.05		curated
+MM	982	0.1	manufacturer			0.05		curated
+MM	985	0.2	manufacturer			0.05		curated
+MN	900	0.2	shared			0.15		curated
+MN	941	0.1	manufacturer			0.15		curated
+MN	956	0.1	manufacturer			0.15		curated
+MN	977	0.1	manufacturer			0.15		curated
+MN	981	0.2	manufacturer			0.15		curated
+MN	982	0.1	manufacturer			0.15		curated
+MN	985	0.2	manufacturer			0.15		curated
+MO	900	0.2	shared			0.4		curated
+MO	941	0.1	manufacturer			0.4		curated
+MO	956	0.1	manufacturer			0.4		curated
+MO	977	0.1	manufacturer			0.4		curated
+MO	981	0.2	manufacturer			0.4		curated
+MO	982	0.1	manufacturer			0.4		curated
+MO	985	0.2	manufacturer			0.4		curated
+MR	900	0.2	shared			0.05		curated
+MR	941	0.1	manufacturer			0.05		curated
+MR	956	0.1	manufacturer			0.05		curated
+MR	977	0.1	manufacturer			0.05		curated
+MR	981	0.2	manufacturer			0.05		curated
+MR	982	0.1	manufacturer			0.05		curated
+MR	985	0.2	manufacturer			0.05		curated
+MT	900	0.2	shared	2011	2028	0.4	0.9	curated
+MT	941	0.1	manufacturer	2011	2028	0.4	0.9	curated
+MT	956	0.1	manufacturer	2011	2028	0.4	0.9	curated
+MT	977	0.1	manufacturer	2011	2028	0.4	0.9	curated
+MT	981	0.2	manufacturer	2011	2028	0.4	0.9	curated
+MT	982	0.1	manufacturer	2011	2028	0.4	0.9	curated
+MT	985	0.2	manufacturer	2011	2028	0.4	0.9	curated
+MU	900	0.2	shared			0.15		curated
+MU	941	0.1	manufacturer			0.15		curated
+MU	956	0.1	manufacturer			0.15		curated
+MU	977	0.1	manufacturer			0.15		curated
+MU	981	0.2	manufacturer			0.15		curated
+MU	982	0.1	manufacturer			0.15		curated
+MU	985	0.2	manufacturer			0.15		curated
+MV	900	0.2	shared			0.15		curated
+MV	941	0.1	manufacturer			0.15		curated
+MV	956	0.1	manufacturer			0.15		curated
+MV	977	0.1	manufacturer			0.15		curated
+MV	981	0.2	manufacturer			0.15		curated
+MV	982	0.1	manufacturer			0.15		curated
+MV	985	0.2	manufacturer			0.15		curated
+MW	900	0.2	shared			0.02		curated
+MW	941	0.1	manufacturer			0.02		curated
+MW	956	0.1	manufacturer			0.02		curated
+MW	977	0.1	manufacturer			0.02		curated
+MW	981	0.2	manufacturer			0.02		curated
+MW	982	0.1	manufacturer			0.02		curated
+MW	985	0.2	manufacturer			0.02		curated
+MX	900	0.2	shared			0.15		curated
+MX	941	0.1	manufacturer			0.15		curated
+MX	956	0.1	manufacturer			0.15		curated
+MX	977	0.1	manufacturer			0.15		curated
+MX	981	0.2	manufacturer			0.15		curated
+MX	982	0.1	manufacturer			0.15		curated
+MX	985	0.2	manufacturer			0.15		curated
+MY	900	0.2	shared			0.15		curated
+MY	941	0.1	manufacturer			0.15		curated
+MY	956	0.1	manufacturer			0.15		curated
+MY	977	0.1	manufacturer			0.15		curated
+MY	981	0.2	manufacturer			0.15		curated
+MY	982	0.1	manufacturer			0.15		curated
+MY	985	0.2	manufacturer			0.15		curated
+MZ	900	0.2	shared			0.02		curated
+MZ	941	0.1	manufacturer			0.02		curated
+MZ	956	0.1	manufacturer			0.02		curated
+MZ	977	0.1	manufacturer			0.02		curated
+MZ	981	0.2	manufacturer			0.02		curated
+MZ	982	0.1	manufacturer			0.02		curated
+MZ	985	0.2	manufacturer			0.02		curated
+NA	900	0.2	shared			0.05		curated
+NA	941	0.1	manufacturer			0.05		curated
+NA	956	0.1	manufacturer			0.05		curated
+NA	977	0.1	manufacturer			0.05		curated
+NA	981	0.2	manufacturer			0.05		curated
+NA	982	0.1	manufacturer			0.05		curated
+NA	985	0.2	manufacturer			0.05		curated
+NE	900	0.2	shared			0.02		curated
+NE	941	0.1	manufacturer			0.02		curated
+NE	956	0.1	manufacturer			0.02		curated
+NE	977	0.1	manufacturer			0.02		curated
+NE	981	0.2	manufacturer			0.02		curated
+NE	982	0.1	manufacturer			0.02		curated
+NE	985	0.2	manufacturer			0.02		curated
+NG	900	0.2	shared			0.05		curated
+NG	941	0.1	manufacturer			0.05		curated
+NG	956	0.1	manufacturer			0.05		curated
+NG	977	0.1	manufacturer			0.05		curated
+NG	981	0.2	manufacturer			0.05		curated
+NG	982	0.1	manufacturer			0.05		curated
+NG	985	0.2	manufacturer			0.05		curated
+NI	900	0.2	shared			0.05		curated
+NI	941	0.1	manufacturer			0.05		curated
+NI	956	0.1	manufacturer			0.05		curated
+NI	977	0.1	manufacturer			0.05		curated
+NI	981	0.2	manufacturer			0.05		curated
+NI	982	0.1	manufacturer			0.05		curated
+NI	985	0.2	manufacturer			0.05		curated
+NL	528	0.9	country	2013	2028	0.4	0.9	curated
+NL	900	0.02	shared	2013	2028	0.4	0.9	curated
+NL	941	0.01	manufacturer	2013	2028	0.4	0.9	curated
+NL	956	0.01	manufacturer	2013	2028	0.4	0.9	curated
+NL	977	0.01	manufacturer	2013	2028	0.4	0.9	curated
+NL	981	0.02	manufacturer	2013	2028	0.4	0.9	curated
+NL	982	0.01	manufacturer	2013	2028	0.4	0.9	curated
+NL	985	0.02	manufacturer	2013	2028	0.4	0.9	curated
+NO	900	0.2	shared			0.4		curated
+NO	941	0.1	manufacturer			0.4		curated
+NO	956	0.1	manufacturer			0.4		curated
+NO	977	0.1	manufacturer			0.4		curated
+NO	981	0.2	manufacturer			0.4		curated
+NO	982	0.1	manufacturer			0.4		curated
+NO	985	0.2	manufacturer			0.4		curated
+NP	900	0.2	shared			0.05		curated
+NP	941	0.1	manufacturer			0.05		curated
+NP	956	0.1	manufacturer			0.05		curated
+NP	977	0.1	manufacturer			0.05		curated
+NP	981	0.2	manufacturer			0.05		curated
+NP	982	0.1	manufacturer			0.05		curated
+NP	985	0.2	manufacturer			0.05		curated
+NR	900	0.2	shared			0.4		curated
+NR	941	0.1	manufacturer			0.4		curated
+NR	956	0.1	manufacturer			0.4		curated
+NR	977	0.1	manufacturer			0.4		curated
+NR	981	0.2	manufacturer			0.4		curated
+NR	982	0.1	manufacturer			0.4		curated
+NR	985	0.2	manufacturer			0.4		curated
+NZ	900	0.2	shared	2006		0.4	0.9	curated
+NZ	941	0.1	manufacturer	2006		0.4	0.9	curated
+NZ	956	0.1	manufacturer	2006		0.4	0.9	curated
+NZ	977	0.1	manufacturer	2006		0.4	0.9	curated
+NZ	981	0.2	manufacturer	2006		0.4	0.9	curated
+NZ	982	0.1	manufacturer	2006		0.4	0.9	curated
+NZ	985	0.2	manufacturer	2006		0.4	0.9	curated
+OM	900	0.2	shared			0.4		curated
+OM	941	0.1	manufacturer			0.4		curated
+OM	956	0.1	manufacturer			0.4		curated
+OM	977	0.1	manufacturer			0.4		curated
+OM	981	0.2	manufacturer			0.4		curated
+OM	982	0.1	manufacturer			0.4		curated
+OM	985	0.2	manufacturer			0.4		curated
+PA	900	0.2	shared			0.4		curated
+PA	941	0.1	manufacturer			0.4		curated
+PA	956	0.1	manufacturer			0.4		curated
+PA	977	0.1	manufacturer			0.4		curated
+PA	981	0.2	manufacturer			0.4		curated
+PA	982	0.1	manufacturer			0.4		curated
+PA	985	0.2	manufacturer			0.4		curated
+PE	900	0.2	shared			0.15		curated
+PE	941	0.1	manufacturer			0.15		curated
+PE	956	0.1	manufacturer			0.15		curated
+PE	977	0.1	manufacturer			0.15		curated
+PE	981	0.2	manufacturer			0.15		curated
+PE	982	0.1	manufacturer			0.15		curated
+PE	985	0.2	manufacturer			0.15		curated
+PG	900	0.2	shared			0.05		curated
+PG	941	0.1	manufacturer			0.05		curated
+PG	956	0.1	manufacturer			0.05		curated
+PG	977	0.1	manufacturer			0.05		curated
+PG	981	0.2	manufacturer			0.05		curated
+PG	982	0.1	manufacturer			0.05		curated
+PG	985	0.2	manufacturer			0.05		curated
+PH	900	0.2	shared			0.05		curated
+PH	941	0.1	manufacturer			0.05		curated
+PH	956	0.1	manufacturer			0.05		curated
+PH	977	0.1	manufacturer			0.05		curated
+PH	981	0.2	manufacturer			0.05		curated
+PH	982	0.1	manufacturer			0.05		curated
+PH	985	0.2	manufacturer			0.05		curated
+PK	900	0.2	shared			0.05		curated
+PK	941	0.1	manufacturer			0.05		curated
+PK	956	0.1	manufacturer			0.05		curated
+PK	977	0.1	manufacturer			0.05		curated
+PK	981	0.2	manufacturer			0.05		curated
+PK	982	0.1	manufacturer			0.05		curated
+PK	985	0.2	manufacturer			0.05		curated
+PL	900	0.2	shared	2028	2028	0.4	0.9	curated
+PL	941	0.1	manufacturer	2028	2028	0.4	0.9	curated
+PL	956	0.1	manufacturer	2028	2028	0.4	0.9	curated
+PL	977	0.1	manufacturer	2028	2028	0.4	0.9	curated
+PL	981	0.2	manufacturer	2028	2028	0.4	0.9	curated
+PL	982	0.1	manufacturer	2028	2028	0.4	0.9	curated
+PL	985	0.2	manufacturer	2028	2028	0.4	0.9	curated
+PS	900	0.2	shared			0.05		curated
+PS	941	0.1	manufacturer			0.05		curated
+PS	956	0.1	manufacturer			0.05		curated
+PS	977	0.1	manufacturer			0.05		curated
+PS	981	0.2	manufacturer			0.05		curated
+PS	982	0.1	manufacturer			0.05		curated
+PS	985	0.2	manufacturer			0.05		curated
+PT	900	0.2	shared	2019	2019	0.4	0.9	curated
+PT	941	0.1	manufacturer	2019	2019	0.4	0.9	curated
+PT	956	0.1	manufacturer	2019	2019	0.4	0.9	curated
+PT	977	0.1	manufacturer	2019	2019	0.4	0.9	curated
+PT	981	0.2	manufacturer	2019	2019	0.4	0.9	curated
+PT	982	0.1	manufacturer	2019	2019	0.4	0.9	curated
+PT	985	0.2	manufacturer	2019	2019	0.4	0.9	curated
+PW	900	0.2	shared			0.4		curated
+PW	941	0.1	manufacturer			0.4		curated
+PW	956	0.1	manufacturer			0.4		curated
+PW	977	0.1	manufacturer			0.4		curated
+PW	981	0.2	manufacturer			0.4		curated
+PW	982	0.1	manufacturer			0.4		curated
+PW	985	0.2	manufacturer			0.4		curated
+PY	900	0.2	shared			0.15		curated
+PY	941	0.1	manufacturer			0.15		curated
+PY	956	0.1	manufacturer			0.15		curated
+PY	977	0.1	manufacturer			0.15		curated
+PY	981	0.2	manufacturer			0.15		curated
+PY	982	0.1	manufacturer			0.15		curated
+PY	985	0.2	manufacturer			0.15		curated
+QA	900	0.2	shared			0.4		curated
+QA	941	0.1	manufacturer			0.4		curated
+QA	956	0.1	manufacturer			0.4		curated
+QA	977	0.1	manufacturer			0.4		curated
+QA	981	0.2	manufacturer			0.4		curated
+QA	982	0.1	manufacturer			0.4		curated
+QA	985	0.2	manufacturer			0.4		curated
+RO	642	0.9	country	0	2028	0.4	0.9	curated
+RO	900	0.02	shared	0	2028	0.4	0.9	curated
+RO	941	0.01	manufacturer	0	2028	0.4	0.9	curated
+RO	956	0.01	manufacturer	0	2028	0.4	0.9	curated
+RO	977	0.01	manufacturer	0	2028	0.4	0.9	curated
+RO	981	0.02	manufacturer	0	2028	0.4	0.9	curated
+RO	982	0.01	manufacturer	0	2028	0.4	0.9	curated
+RO	985	0.02	manufacturer	0	2028	0.4	0.9	curated
+RS	900	0.2	shared			0.15		curated
+RS	941	0.1	manufacturer			0.15		curated
+RS	956	0.1	manufacturer			0.15		curated
+RS	977	0.1	manufacturer			0.15		curated
+RS	981	0.2	manufacturer			0.15		curated
+RS	982	0.1	manufacturer			0.15		curated
+RS	985	0.2	manufacturer			0.15		curated
+RU	900	0.2	shared			0.4		curated
+RU	941	0.1	manufacturer			0.4		curated
+RU	956	0.1	manufacturer			0.4		curated
+RU	977	0.1	manufacturer			0.4		curated
+RU	981	0.2	manufacturer			0.4		curated
+RU	982	0.1	manufacturer			0.4		curated
+RU	985	0.2	manufacturer			0.4		curated
+RW	900	0.2	shared			0.02		curated
+RW	941	0.1	manufacturer			0.02		curated
+RW	956	0.1	manufacturer			0.02		curated
+RW	977	0.1	manufacturer			0.02		curated
+RW	981	0.2	manufacturer			0.02		curated
+RW	982	0.1	manufacturer			0.02		curated
+RW	985	0.2	manufacturer			0.02		curated
+SA	900	0.2	shared			0.4		curated
+SA	941	0.1	manufacturer			0.4		curated
+SA	956	0.1	manufacturer			0.4		curated
+SA	977	0.1	manufacturer			0.4		curated
+SA	981	0.2	manufacturer			0.4		curated
+SA	982	0.1	manufacturer			0.4		curated
+SA	985	0.2	manufacturer			0.4		curated
+SB	900	0.2	shared			0.05		curated
+SB	941	0.1	manufacturer			0.05		curated
+SB	956	0.1	manufacturer			0.05		curated
+SB	977	0.1	manufacturer			0.05		curated
+SB	981	0.2	manufacturer			0.05		curated
+SB	982	0.1	manufacturer			0.05		curated
+SB	985	0.2	manufacturer			0.05		curated
+SC	900	0.2	shared			0.4		curated
+SC	941	0.1	manufacturer			0.4		curated
+SC	956	0.1	manufacturer			0.4		curated
+SC	977	0.1	manufacturer			0.4		curated
+SC	981	0.2	manufacturer			0.4		curated
+SC	982	0.1	manufacturer			0.4		curated
+SC	985	0.2	manufacturer			0.4		curated
+SD	900	0.2	shared			0.02		curated
+SD	941	0.1	manufacturer			0.02		curated
+SD	956	0.1	manufacturer			0.02		curated
+SD	977	0.1	manufacturer			0.02		curated
+SD	981	0.2	manufacturer			0.02		curated
+SD	982	0.1	manufacturer			0.02		curated
+SD	985	0.2	manufacturer			0.02		curated
+SE	900	0.2	shared	0	2022	0.4	0.9	curated
+SE	941	0.1	manufacturer	0	2022	0.4	0.9	curated
+SE	956	0.1	manufacturer	0	2022	0.4	0.9	curated
+SE	977	0.1	manufacturer	0	2022	0.4	0.9	curated
+SE	981	0.2	manufacturer	0	2022	0.4	0.9	curated
+SE	982	0.1	manufacturer	0	2022	0.4	0.9	curated
+SE	985	0.2	manufacturer	0	2022	0.4	0.9	curated
+SG	900	0.2	shared			0.4		curated
+SG	941	0.1	manufacturer			0.4		curated
+SG	956	0.1	manufacturer			0.4		curated
+SG	977	0.1	manufacturer			0.4		curated
+SG	981	0.2	manufacturer			0.4		curated
+SG	982	0.1	manufacturer			0.4		curated
+SG	985	0.2	manufacturer			0.4		curated
+SI	705	0.9	country	0	2028	0.4	0.9	curated
+SI	900	0.02	shared	0	2028	0.4	0.9	curated
+SI	941	0.01	manufacturer	0	2028	0.4	0.9	curated
+SI	956	0.01	manufacturer	0	2028	0.4	0.9	curated
+SI	977	0.01	manufacturer	0	2028	0.4	0.9	curated
+SI	981	0.02	manufacturer	0	2028	0.4	0.9	curated
+SI	982	0.01	manufacturer	0	2028	0.4	0.9	curated
+SI	985	0.02	manufacturer	0	2028	0.4	0.9	curated
+SK	900	0.2	shared	2012	2028	0.4	0.9	curated
+SK	941	0.1	manufacturer	2012	2028	0.4	0.9	curated
+SK	956	0.1	manufacturer	2012	2028	0.4	0.9	curated
+SK	977	0.1	manufacturer	2012	2028	0.4	0.9	curated
+SK	981	0.2	manufacturer	2012	2028	0.4	0.9	curated
+SK	982	0.1	manufacturer	2012	2028	0.4	0.9	curated
+SK	985	0.2	manufacturer	2012	2028	0.4	0.9	curated
+SL	900	0.2	shared			0.02		curated
+SL	941	0.1	manufacturer			0.02		curated
+SL	956	0.1	manufacturer			0.02		curated
+SL	977	0.1	manufacturer			0.02		curated
+SL	981	0.2	manufacturer			0.02		curated
+SL	982	0.1	manufacturer			0.02		curated
+SL	985	0.2	manufacturer			0.02		curated
+SM	900	0.2	shared			0.4		curated
+SM	941	0.1	manufacturer			0.4		curated
+SM	956	0.1	manufacturer			0.4		curated
+SM	977	0.1	manufacturer			0.4		curated
+SM	981	0.2	manufacturer			0.4		curated
+SM	982	0.1	manufacturer			0.4		curated
+SM	985	0.2	manufacturer			0.4		curated
+SN	900	0.2	shared			0.05		curated
+SN	941	0.1	manufacturer			0.05		curated
+SN	956	0.1	manufacturer			0.05		curated
+SN	977	0.1	manufacturer			0.05		curated
+SN	981	0.2	manufacturer			0.05		curated
+SN	982	0.1	manufacturer			0.05		curated
+SN	985	0.2	manufacturer			0.05		curated
+SO	900	0.2	shared			0.02		curated
+SO	941	0.1	manufacturer			0.02		curated
+SO	956	0.1	manufacturer			0.02		curated
+SO	977	0.1	manufacturer			0.02		curated
+SO	981	0.2	manufacturer			0.02		curated
+SO	982	0.1	manufacturer			0.02		curated
+SO	985	0.2	manufacturer			0.02		curated
+SR	900	0.2	shared			0.15		curated
+SR	941	0.1	manufacturer			0.15		curated
+SR	956	0.1	manufacturer			0.15		curated
+SR	977	0.1	manufacturer			0.15		curated
+SR	981	0.2	manufacturer			0.15		curated
+SR	982	0.1	manufacturer			0.15		curated
+SR	985	0.2	manufacturer			0.15		curated
+SS	900	0.2	shared			0.02		curated
+SS	941	0.1	manufacturer			0.02		curated
+SS	956	0.1	manufacturer			0.02		curated
+SS	977	0.1	manufacturer			0.02		curated
+SS	981	0.2	manufacturer			0.02		curated
+SS	982	0.1	manufacturer			0.02		curated
+SS	985	0.2	manufacturer			0.02		curated
+ST	900	0.2	shared			0.05		curated
+ST	941	0.1	manufacturer			0.05		curated
+ST	956	0.1	manufacturer			0.05		curated
+ST	977	0.1	manufacturer			0.05		curated
+ST	981	0.2	manufacturer			0.05		curated
+ST	982	0.1	manufacturer			0.05		curated
+ST	985	0.2	manufacturer			0.05		curated
+SV	900	0.2	shared			0.15		curated
+SV	941	0.1	manufacturer			0.15		curated
+SV	956	0.1	manufacturer			0.15		curated
+SV	977	0.1	manufacturer			0.15		curated
+SV	981	0.2	manufacturer			0.15		curated
+SV	982	0.1	manufacturer			0.15		curated
+SV	985	0.2	manufacturer			0.15		curated
+SY	900	0.2	shared			0.02		curated
+SY	941	0.1	manufacturer			0.02		curated
+SY	956	0.1	manufacturer			0.02		curated
+SY	977	0.1	manufacturer			0.02		curated
+SY	981	0.2	manufacturer			0.02		curated
+SY	982	0.1	manufacturer			0.02		curated
+SY	985	0.2	manufacturer			0.02		curated
+SZ	900	0.2	shared			0.05		curated
+SZ	941	0.1	manufacturer			0.05		curated
+SZ	956	0.1	manufacturer			0.05		curated
+SZ	977	0.1	manufacturer			0.05		curated
+SZ	981	0.2	manufacturer			0.05		curated
+SZ	982	0.1	manufacturer			0.05		curated
+SZ	985	0.2	manufacturer			0.05		curated
+TD	900	0.2	shared			0.02		curated
+TD	941	0.1	manufacturer			0.02		curated
+TD	956	0.1	manufacturer			0.02		curated
+TD	977	0.1	manufacturer			0.02		curated
+TD	981	0.2	manufacturer			0.02		curated
+TD	982	0.1	manufacturer			0.02		curated
+TD	985	0.2	manufacturer			0.02		curated
+TG	900	0.2	shared			0.02		curated
+TG	941	0.1	manufacturer			0.02		curated
+TG	956	0.1	manufacturer			0.02		curated
+TG	977	0.1	manufacturer			0.02		curated
+TG	981	0.2	manufacturer			0.02		curated
+TG	982	0.1	manufacturer			0.02		curated
+TG	985	0.2	manufacturer			0.02		curated
+TH	900	0.2	shared			0.15		curated
+TH	941	0.1	manufacturer			0.15		curated
+TH	956	0.1	manufacturer			0.15		curated
+TH	977	0.1	manufacturer			0.15		curated
+TH	981	0.2	manufacturer			0.15		curated
+TH	982	0.1	manufacturer			0.15		curated
+TH	985	0.2	manufacturer			0.15		curated
+TJ	900	0.2	shared			0.05		curated
+TJ	941	0.1	manufacturer			0.05		curated
+TJ	956	0.1	manufacturer			0.05		curated
+TJ	977	0.1	manufacturer			0.05		curated
+TJ	981	0.2	manufacturer			0.05		curated
+TJ	982	0.1	manufacturer			0.05		curated
+TJ	985	0.2	manufacturer			0.05		curated
+TL	900	0.2	shared			0.05		curated
+TL	941	0.1	manufacturer			0.05		curated
+TL	956	0.1	manufacturer			0.05		curated
+TL	977	0.1	manufacturer			0.05		curated
+TL	981	0.2	manufacturer			0.05		curated
+TL	982	0.1	manufacturer			0.05		curated
+TL	985	0.2	manufacturer			0.05		curated
+TM	900	0.2	shared			0.15		curated
+TM	941	0.1	manufacturer			0.15		curated
+TM	956	0.1	manufacturer			0.15		curated
+TM	977	0.1	manufacturer			0.15		curated
+TM	981	0.2	manufacturer			0.15		curated
+TM	982	0.1	manufacturer			0.15		curated
+TM	985	0.2	manufacturer			0.15		curated
+TN	900	0.2	shared			0.05		curated
+TN	941	0.1	manufacturer			0.05		curated
+TN	956	0.1	manufacturer			0.05		curated
+TN	977	0.1	manufacturer			0.05		curated
+TN	981	0.2	manufacturer			0.05		curated
+TN	982	0.1	manufacturer			0.05		curated
+TN	985	0.2	manufacturer			0.05		curated
+TO	900	0.2	shared			0.15		curated
+TO	941	0.1	manufacturer			0.15		curated
+TO	956	0.1	manufacturer			0.15		curated
+TO	977	0.1	manufacturer			0.15		curated
+TO	981	0.2	manufacturer			0.15		curated
+TO	982	0.1	manufacturer			0.15		curated
+TO	985	0.2	manufacturer			0.15		curated
+TR	900	0.2	shared	2021	2021	0.15	0.9	curated
+TR	941	0.1	manufacturer	2021	2021	0.15	0.9	curated
+TR	956	0.1	manufacturer	2021	2021	0.15	0.9	curated
+TR	977	0.1	manufacturer	2021	2021	0.15	0.9	curated
+TR	981	0.2	manufacturer	2021	2021	0.15	0.9	curated
+TR	982	0.1	manufacturer	2021	2021	0.15	0.9	curated
+TR	985	0.2	manufacturer	2021	2021	0.15	0.9	curated
+TT	900	0.2	shared			0.4		curated
+TT	941	0.1	manufacturer			0.4		curated
+TT	956	0.1	manufacturer			0.4		curated
+TT	977	0.1	manufacturer			0.4		curated
+TT	981	0.2	manufacturer			0.4		curated
+TT	982	0.1	manufacturer			0.4		curated
+TT	985	0.2	manufacturer			0.4		curated
+TV	900	0.2	shared			0.15		curated
+TV	941	0.1	manufacturer			0.15		curated
+TV	956	0.1	manufacturer			0.15		curated
+TV	977	0.1	manufacturer			0.15		curated
+TV	981	0.2	manufacturer			0.15		curated
+TV	982	0.1	manufacturer			0.15		curated
+TV	985	0.2	manufacturer			0.15		curated
+TW	900	0.2	shared	1999	2017	0.05	0.9	curated
+TW	941	0.1	manufacturer	1999	2017	0.05	0.9	curated
+TW	956	0.1	manufacturer	1999	2017	0.05	0.9	curated
+TW	977	0.1	manufacturer	1999	2017	0.05	0.9	curated
+TW	981	0.2	manufacturer	1999	2017	0.05	0.9	curated
+TW	982	0.1	manufacturer	1999	2017	0.05	0.9	curated
+TW	985	0.2	manufacturer	1999	2017	0.05	0.9	curated
+TZ	900	0.2	shared			0.05		curated
+TZ	941	0.1	manufacturer			0.05		curated
+TZ	956	0.1	manufacturer			0.05		curated
+TZ	977	0.1	manufacturer			0.05		curated
+TZ	981	0.2	manufacturer			0.05		curated
+TZ	982	0.1	manufacturer			0.05		curated
+TZ	985	0.2	manufacturer			0.05		curated
+UA	900	0.2	shared			0.15		curated
+UA	941	0.1	manufacturer			0.15		curated
+UA	956	0.1	manufacturer			0.15		curated
+UA	977	0.1	manufacturer			0.15		curated
+UA	981	0.2	manufacturer			0.15		curated
+UA	982	0.1	manufacturer			0.15		curated
+UA	985	0.2	manufacturer			0.15		curated
+UG	900	0.2	shared			0.02		curated
+UG	941	0.1	manufacturer			0.02		curated
+UG	956	0.1	manufacturer			0.02		curated
+UG	977	0.1	manufacturer			0.02		curated
+UG	981	0.2	manufacturer			0.02		curated
+UG	982	0.1	manufacturer			0.02		curated
+UG	985	0.2	manufacturer			0.02		curated
+US	900	0.2	shared			0.4		curated
+US	981	0.3	manufacturer			0.4		curated
+US	982	0.1	manufacturer			0.4		curated
+US	985	0.4	manufacturer			0.4		curated
+UY	900	0.2	shared			0.4		curated
+UY	941	0.1	manufacturer			0.4		curated
+UY	956	0.1	manufacturer			0.4		curated
+UY	977	0.1	manufacturer			0.4		curated
+UY	981	0.2	manufacturer			0.4		curated
+UY	982	0.1	manufacturer			0.4		curated
+UY	985	0.2	manufacturer			0.4		curated
+UZ	900	0.2	shared			0.05		curated
+UZ	941	0.1	manufacturer			0.05		curated
+UZ	956	0.1	manufacturer			0.05		curated
+UZ	977	0.1	manufacturer			0.05		curated
+UZ	981	0.2	manufacturer			0.05		curated
+UZ	982	0.1	manufacturer			0.05		curated
+UZ	985	0.2	manufacturer			0.05		curated
+VA	900	0.2	shared			0.05		curated
+VA	941	0.1	manufacturer			0.05		curated
+VA	956	0.1	manufacturer			0.05		curated
+VA	977	0.1	manufacturer			0.05		curated
+VA	981	0.2	manufacturer			0.05		curated
+VA	982	0.1	manufacturer			0.05		curated
+VA	985	0.2	manufacturer			0.05		curated
+VC	900	0.2	shared			0.15		curated
+VC	941	0.1	manufacturer			0.15		curated
+VC	956	0.1	manufacturer			0.15		curated
+VC	977	0.1	manufacturer			0.15		curated
+VC	981	0.2	manufacturer			0.15		curated
+VC	982	0.1	manufacturer			0.15		curated
+VC	985	0.2	manufacturer			0.15		curated
+VE	900	0.2	shared			0.05		curated
+VE	941	0.1	manufacturer			0.05		curated
+VE	956	0.1	manufacturer			0.05		curated
+VE	977	0.1	manufacturer			0.05		curated
+VE	981	0.2	manufacturer			0.05		curated
+VE	982	0.1	manufacturer			0.05		curated
+VE	985	0.2	manufacturer			0.05		curated
+VN	900	0.2	shared			0.05		curated
+VN	941	0.1	manufacturer			0.05		curated
+VN	956	0.1	manufacturer			0.05		curated
+VN	977	0.1	manufacturer			0.05		curated
+VN	981	0.2	manufacturer			0.05		curated
+VN	982	0.1	manufacturer			0.05		curated
+VN	985	0.2	manufacturer			0.05		curated
+VU	900	0.2	shared			0.05		curated
+VU	941	0.1	manufacturer			0.05		curated
+VU	956	0.1	manufacturer			0.05		curated
+VU	977	0.1	manufacturer			0.05		curated
+VU	981	0.2	manufacturer			0.05		curated
+VU	982	0.1	manufacturer			0.05		curated
+VU	985	0.2	manufacturer			0.05		curated
+WS	900	0.2	shared			0.15		curated
+WS	941	0.1	manufacturer			0.15		curated
+WS	956	0.1	manufacturer			0.15		curated
+WS	977	0.1	manufacturer			0.15		curated
+WS	981	0.2	manufacturer			0.15		curated
+WS	982	0.1	manufacturer			0.15		curated
+WS	985	0.2	manufacturer			0.15		curated
+XK	900	0.2	shared			0.05		curated
+XK	941	0.1	manufacturer			0.05		curated
+XK	956	0.1	manufacturer			0.05		curated
+XK	977	0.1	manufacturer			0.05		curated
+XK	981	0.2	manufacturer			0.05		curated
+XK	982	0.1	manufacturer			0.05		curated
+XK	985	0.2	manufacturer			0.05		curated
+YE	900	0.2	shared			0.02		curated
+YE	941	0.1	manufacturer			0.02		curated
+YE	956	0.1	manufacturer			0.02		curated
+YE	977	0.1	manufacturer			0.02		curated
+YE	981	0.2	manufacturer			0.02		curated
+YE	982	0.1	manufacturer			0.02		curated
+YE	985	0.2	manufacturer			0.02		curated
+ZA	900	0.2	shared			0.15		curated
+ZA	941	0.1	manufacturer			0.15		curated
+ZA	956	0.1	manufacturer			0.15		curated
+ZA	977	0.1	manufacturer			0.15		curated
+ZA	981	0.2	manufacturer			0.15		curated
+ZA	982	0.1	manufacturer			0.15		curated
+ZA	985	0.2	manufacturer			0.15		curated
+ZM	900	0.2	shared			0.05		curated
+ZM	941	0.1	manufacturer			0.05		curated
+ZM	956	0.1	manufacturer			0.05		curated
+ZM	977	0.1	manufacturer			0.05		curated
+ZM	981	0.2	manufacturer			0.05		curated
+ZM	982	0.1	manufacturer			0.05		curated
+ZM	985	0.2	manufacturer			0.05		curated
+ZW	900	0.2	shared			0.05		curated
+ZW	941	0.1	manufacturer			0.05		curated
+ZW	956	0.1	manufacturer			0.05		curated
+ZW	977	0.1	manufacturer			0.05		curated
+ZW	981	0.2	manufacturer			0.05		curated
+ZW	982	0.1	manufacturer			0.05		curated
+ZW	985	0.2	manufacturer			0.05		curated

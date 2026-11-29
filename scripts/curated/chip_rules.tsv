@@ -1,0 +1,40 @@
+# pet-generator microchip rules (Milestone 3, 2026-11-28), typed from curated/sources.tsv's chip_rule column (Milestone 1: FOUR PAWS' EU overview, measured; the rest from the survey) for prepare_tables.py's chips.tsv. compulsory_dog, compulsory_cat: the first birth year the rule covers; 0: compulsory, the year not read (every living animal treated as covered); empty: no national rule. Regulation (EU) 2026/1818 makes chipping compulsory for all dogs and cats in the EU from 2028, which prepare_tables.py adds to every member state without an earlier rule. prefix: country (the ISO 3166 numeric code) or manufacturer (ICAR codes 900 to 998). rate_after: the share chipped among animals the rule covers (SA DACO's register for Australia, measured; else 0.9); rate_before: the share before the rule or without one (empty: the income-group default in prepare_tables.py). Dates and rates are read against the laws in Milestone 5 (design section 14).
+country	compulsory_dog	compulsory_cat	prefix	rate_after	rate_before	evidence	source
+AT	2010		country				FOUR PAWS EU overview (2025-04-29); breeding cats only
+BE	1998	2017	manufacturer				FOUR PAWS EU overview (2025-04-29)
+BG	0		country				FOUR PAWS EU overview (2025-04-29)
+CY	0						FOUR PAWS EU overview (2025-04-29)
+CZ	2020						FOUR PAWS EU overview (2025-04-29)
+DK	0		country				FOUR PAWS EU overview (2025-04-29)
+EE			manufacturer				FOUR PAWS EU overview (2025-04-29); national rule planned for 2027
+ES	0	0	manufacturer				FOUR PAWS EU overview (2025-04-29)
+FI	2023						FOUR PAWS EU overview (2025-04-29)
+FR	0	0	country				FOUR PAWS EU overview (2025-04-29)
+GR	0	0					FOUR PAWS EU overview (2025-04-29)
+HR	0		country				FOUR PAWS EU overview (2025-04-29)
+HU	2013		manufacturer				FOUR PAWS EU overview (2025-04-29)
+IE	2016		manufacturer				FOUR PAWS EU overview (2025-04-29)
+IT	0		country				FOUR PAWS EU overview (2025-04-29)
+LT	2024	2024					FOUR PAWS EU overview (2025-04-29); ferrets too
+LU			manufacturer				FOUR PAWS EU overview (2025-04-29); the Belgian database
+LV	0						FOUR PAWS EU overview (2025-04-29)
+MT	2011		manufacturer				FOUR PAWS EU overview (2025-04-29)
+NL	2013		country				FOUR PAWS EU overview (2025-04-29)
+PL							FOUR PAWS EU overview (2025-04-29); KROPiK act adopted 2026
+PT	2019	2019					FOUR PAWS EU overview (2025-04-29); ferrets too
+RO	0		country				FOUR PAWS EU overview (2025-04-29)
+SE	0	2022					FOUR PAWS EU overview (2025-04-29); SJVFS 2022:34
+SI	0		country				FOUR PAWS EU overview (2025-04-29)
+SK	2012						FOUR PAWS EU overview (2025-04-29)
+DE							FOUR PAWS EU overview (2025-04-29); dogs in 6 of 16 states only
+CH	0		country				AMICUS (survey)
+GB	2016	2024					Microchipping of Dogs (England) Regulations 2015; cats in England from 2024 (survey)
+NO							voluntary DyreID (survey)
+AU	0	0	manufacturer	0.95			SA DACO register, dogs 95% and cats 97% chipped (measured); state rules from 1998 (survey)
+NZ	2006						dogs registered from 2006 (survey)
+JP	2022	2022		0.5			dogs and cats sold by breeders from 2022-06 only (survey)
+KR	2014			0.5			dog registration from 2014, by chip or tag (survey)
+TW	1999	2017					registration with a chip (survey)
+TR	2021	2021					2021 animal protection law (survey)
+US			manufacturer				no national rule (survey)
+CA			manufacturer				no national rule (survey)

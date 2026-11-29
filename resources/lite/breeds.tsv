@@ -1,0 +1,312 @@
+# pet-generator breeds: curated, with the FCI nomenclature's group and country of origin (fci.be); sources in the full tier
+breed_key	species	name	fci	size	group	colours	origin	aliases
+abyssinian	cat	Abyssinian				ginger;tabby;cream		
+american_curl	cat	American Curl				black;white;grey;ginger;tabby;black_white;tortoiseshell;calico		
+australian_mist	cat	Australian Mist				tabby;grey;cream		
+balinese	cat	Balinese				colourpoint		
+bengal	cat	Bengal				tabby;silver_tabby		
+birman	cat	Birman				colourpoint		
+bombay	cat	Bombay				black		
+british_shorthair	cat	British Shorthair				grey;black;white;cream;tabby;silver_tabby;colourpoint;black_white;tortoiseshell		British Short Hair;British Blue;English Blue
+burmese	cat	Burmese				brown;grey;cream;ginger;tortoiseshell		
+burmilla	cat	Burmilla				silver_tabby;grey		Australian Tiffanie
+cornish_rex	cat	Cornish Rex				black;white;grey;ginger;tabby;black_white;tortoiseshell;calico		
+devon_rex	cat	Devon Rex				black;white;grey;ginger;tabby;black_white;tortoiseshell;colourpoint		
+domestic_longhair	cat	Domestic Longhair				black;white;grey;ginger;cream;tabby;silver_tabby;black_white;grey_white;ginger_white;tortoiseshell;calico		Domestic Long Hair;Domestic Medium Hair;DLH;DMH
+domestic_shorthair	cat	Domestic Shorthair				black;white;grey;ginger;cream;tabby;silver_tabby;black_white;grey_white;ginger_white;tortoiseshell;calico		Domestic Short Hair;DSH;American Shorthair;European Shorthair
+egyptian_mau	cat	Egyptian Mau				silver_tabby;tabby		
+exotic_shorthair	cat	Exotic Shorthair				grey;black;white;cream;ginger;tabby;colourpoint;tortoiseshell;calico		Exotic;Exotic Longhair
+japanese_bobtail	cat	Japanese Bobtail				calico;black_white;ginger_white;white		
+laperm	cat	LaPerm				tabby;black;ginger;tortoiseshell;white		
+maine_coon	cat	Maine Coon				tabby;silver_tabby;black;white;grey;ginger;black_white;tortoiseshell		
+manx	cat	Manx				black;white;grey;ginger;tabby;black_white;tortoiseshell;calico		Cymric
+munchkin	cat	Munchkin				black;white;grey;ginger;tabby;black_white;tortoiseshell;calico		
+norwegian_forest_cat	cat	Norwegian Forest Cat				tabby;silver_tabby;black;white;black_white;grey_white;tortoiseshell		Norwegian Forest
+ocicat	cat	Ocicat				tabby;silver_tabby		
+oriental	cat	Oriental				black;white;grey;ginger;tabby;cream		Oriental Shorthair;Oriental Longhair;Oriental Long Hair;Oriental Bicolour;Foreign White
+persian	cat	Persian				white;black;grey;cream;ginger;silver_tabby;colourpoint;calico;tortoiseshell		Himalayan;Himalayan Persian;Chinchilla;Persian Longhair
+ragdoll	cat	Ragdoll				colourpoint		RagaMuffin;Moguai
+russian_blue	cat	Russian Blue				grey		Nebelung
+scottish_fold	cat	Scottish Fold				grey;white;black;cream;tabby;silver_tabby;colourpoint;black_white;tortoiseshell		Scottish Shorthair;Scottish Longhair
+selkirk_rex	cat	Selkirk Rex				black;white;grey;ginger;tabby;black_white;colourpoint		
+siamese	cat	Siamese				colourpoint		Colourpoint Shorthair
+siberian	cat	Siberian				tabby;silver_tabby;black;white;grey;colourpoint;black_white		Siberian Forest Cat
+snowshoe	cat	Snowshoe				colourpoint		
+somali	cat	Somali				ginger;tabby		
+sphynx	cat	Sphynx				black;white;grey;cream;ginger;black_white;tortoiseshell;calico		
+tonkinese	cat	Tonkinese				colourpoint;brown;grey		
+turkish_angora	cat	Turkish Angora				white;black;grey;ginger;tabby		Angora
+turkish_van	cat	Turkish Van				ginger_white;black_white;white		
+affenpinscher	dog	Affenpinscher	186	toy	2	black;grey	GERMANY	
+afghan_hound	dog	Afghan Hound	228	large	10	cream;fawn;black;golden;grey	AFGHANISTAN	
+airedale_terrier	dog	Airedale Terrier	7	medium	3	black_tan	GREAT BRITAIN	Terrier, Airedale
+akita	dog	Akita	255	large	5	red;white;brindle;fawn	JAPAN	Akita (Japanese);Japanese Akita
+alaskan_klee_kai	dog	Alaskan Klee Kai		small		grey_white;black_white;red_white;white		
+alaskan_malamute	dog	Alaskan Malamute	243	large	5	grey_white;black_white;red_white;white	UNITED STATES OF AMERICA	
+alpine_dachsbracke	dog	Alpine Dachsbracke	254	small	6	red;black_tan	AUSTRIA	
+american_akita	dog	American Akita	344	large	5	white;brindle;red;black;fawn;grey	JAPAN	
+american_bulldog	dog	American Bulldog		large		white;brindle;black_white;brown_white;red_white		Bulldog, American;Bull Dog, American;American Bull Dog
+american_bully	dog	American Bully		medium		grey;black;brindle;fawn;white;tricolour;grey_white;brown		Bully American;Bully American - Standard;Bully American - Pocket;Bully American - XL
+american_cocker_spaniel	dog	American Cocker Spaniel	167	small	8	black;golden;cream;red;brown;black_tan;black_white;tricolour	UNITED STATES OF AMERICA	Spaniel, American Cocker;Cocker Spaniel (American)
+american_english_coonhound	dog	American English Coonhound		large		tricolour;red_white		Coonhound, American English
+american_eskimo_dog	dog	American Eskimo Dog		small		white;cream		American Eskimo
+american_foxhound	dog	American Foxhound	303	large	6	tricolour;red_white	UNITED STATES OF AMERICA	Foxhound, American
+american_hairless_terrier	dog	American Hairless Terrier		small		black;brown;grey;black_white;tricolour		Terrier, American Hairless;Terrier, American Crested Sand;American Crested Sand Terrier
+american_pit_bull_terrier	dog	American Pit Bull Terrier		medium		brindle;black;grey;fawn;red;white;black_white;grey_white		Pit Bull;Pitbull;Pit Bull Terrier;Pitbull Terrier;American Pit Bull Terrier/Pit Bull;Terrier, Pit Bull
+american_staffordshire_terrier	dog	American Staffordshire Terrier	286	medium	3	grey;black;brindle;fawn;red;white;grey_white;black_white	UNITED STATES OF AMERICA	Amstaff
+anatolian_shepherd	dog	Kangal Shepherd Dog	331	giant	2	fawn;cream	TURKEY	Anatolian Shepherd;Anatolian Shepherd Dog;Kangal;Kangal Dog;Kangal Hirtenhund/Anatolischer Hirtenhund;Anotolian Shepherd
+andalusian_terrier	dog	Andalusian Terrier	371	small	3	tricolour;black_white;brown_white	SPAIN	Andalusischer Terrier;Sherry Terrier
+appenzell_cattle_dog	dog	Appenzell Cattle Dog	46	medium	2	tricolour	SWITZERLAND	
+australian_bulldog	dog	Australian Bulldog		medium		brindle;fawn;red;white		
+australian_cattle_dog	dog	Australian Cattle Dog	287	medium	1	grey;red;black_tan	AUSTRALIA	Australian Cattledog;Cattle Dog;Cattle;Blue Heeler;Red Heeler;American Blue Heeler;Aust Cattle Dog
+australian_kelpie	dog	Australian Kelpie	293	medium	1	black;black_tan;red;brown;fawn;grey	AUSTRALIA	Kelpie;Australischer Kelpie
+australian_koolie	dog	Koolie		medium		merle;black;red;tricolour		Australian Koolie;German Coolie;German Collie
+australian_shepherd	dog	Australian Shepherd	342	medium	1	merle;black;red;tricolour	UNITED STATES OF AMERICA	
+australian_silky_terrier	dog	Australian Silky Terrier	236	toy	3	black_tan;grey	AUSTRALIA	Silky Terrier;Terrier, Silky
+australian_stumpy_tail_cattle_dog	dog	Australian Stumpy Tail Cattle Dog	351	medium	1	grey;red	AUSTRALIA	Stumpy Tail Cattle Dog
+australian_terrier	dog	Australian Terrier	8	small	3	black_tan;red;grey	AUSTRALIA	Terrier, Australian;Australischer Terrier
+auvergne_pointer	dog	Auvergne Pointer	180	large	7	black_white	FRANCE	
+azawakh	dog	Azawakh	307	large	10	fawn;red;brindle	MALI	
+basenji	dog	Basenji	43	small	5	red_white;black_white;tricolour;brindle	CENTRAL AFRICA	
+basset_fauve_de_bretagne	dog	Basset Fauve de Bretagne	36	small	6	fawn;red	FRANCE	
+basset_hound	dog	Basset Hound	163	medium	6	tricolour;red_white	GREAT BRITAIN	Bassett Hound
+bavarian_mountain_scent_hound	dog	Bavarian Mountain Scent Hound	217	medium	6	red;fawn;brindle	GERMANY	
+beagle	dog	Beagle	161	small	6	tricolour;red_white	GREAT BRITAIN	
+bearded_collie	dog	Bearded Collie	271	medium	1	grey;black;brown;fawn	GREAT BRITAIN	
+beauceron	dog	Beauceron	44	large	1	black_tan;merle	FRANCE	Berger de Beauce;Berger de Beauce - Bas-Rouge/Beauceron
+bedlington_terrier	dog	Bedlington Terrier	9	small	3	grey;brown	GREAT BRITAIN	
+belgian_groenendael	dog	Belgian Shepherd Dog (Groenendael)	15	large	1	black	BELGIUM	Groenendael;Belgian Sheepdog
+belgian_laekenois	dog	Belgian Shepherd Dog (Laekenois)	15	large	1	fawn	BELGIUM	Laekenois
+belgian_malinois	dog	Belgian Shepherd Dog (Malinois)	15	large	1	fawn;red	BELGIUM	Malinois;Belgian Malinois;Belgian Shepherd;Belgian Shepherd Dog;Belgischer Schäferhund
+belgian_tervuren	dog	Belgian Shepherd Dog (Tervueren)	15	large	1	fawn;grey;red	BELGIUM	Tervueren;Tervuren;Belgian Tervuren
+bergamasco	dog	Bergamasco Shepherd Dog	194	large	1	grey;black	ITALY	
+bernese_mountain_dog	dog	Bernese Mountain Dog	45	large	2	tricolour	SWITZERLAND	Berner Sennenhund
+bichon_frise	dog	Bichon Frise	215	small	9	white	BELGIUM, FRANCE	Bichon;Bichon Frisé
+biewer_terrier	dog	Biewer Terrier		toy		tricolour		
+black_and_tan_coonhound	dog	Black and Tan Coonhound	300	large	6	black_tan	UNITED STATES OF AMERICA	Coonhound, Black and Tan
+black_mouth_cur	dog	Black Mouth Cur		large		fawn;red;golden;brindle		Cur, Black-Mouth;Black-Mouth Cur
+bloodhound	dog	Bloodhound	84	giant	6	black_tan;red;brown	BELGIUM	
+bluetick_coonhound	dog	Bluetick Coonhound		large		grey;tricolour		Coonhound, Bluetick
+boerboel	dog	Boerboel		giant		fawn;red;brindle		
+bolognese	dog	Bolognese	196	toy	9	white	ITALY	
+bolonka	dog	Bolonka		toy		white;black;brown;cream;grey;black_white		Bolonka Zwetna;Russian Bolonka;Bolonka Franzuska
+border_collie	dog	Border Collie	297	medium	1	black_white;tricolour;red_white;brown_white;merle;grey_white	GREAT BRITAIN	Collie, Border
+border_terrier	dog	Border Terrier	10	small	3	red;black_tan;grey	GREAT BRITAIN	Terrier, Border
+borzoi	dog	Borzoi	193	large	10	white;cream;fawn;red;black;brindle;grey	RUSSIAN FEDERATION	
+boston_terrier	dog	Boston Terrier	140	small	9	black_white;brindle	UNITED STATES OF AMERICA	Terrier, Boston
+bouvier_des_flandres	dog	Bouvier des Flandres	191	large	1	black;grey;brindle;fawn	BELGIUM, FRANCE	Bouvier de Flanders
+boxer	dog	Boxer	144	large	2	fawn;brindle;white	GERMANY	
+briard	dog	Briard	113	large	1	black;fawn;grey	FRANCE	Briard/Berger de Brie;Berger de Brie
+brittany	dog	Brittany	95	medium	7	red_white;brown_white;black_white;tricolour	FRANCE	Brittany Spaniel;Brittany, French;French Brittany
+bull_arab	dog	Bull Arab		large		white;red_white;brindle;black_white;grey		
+bull_terrier	dog	Bull Terrier	11	medium	3	white;brindle;red;tricolour;black	GREAT BRITAIN	Terrier, Bull
+bulldog	dog	Bulldog	149	medium	2	fawn;red;brindle;white;red_white	GREAT BRITAIN	British Bulldog;English Bulldog;Bulldog, English;Bull Dog, English
+bullmastiff	dog	Bullmastiff	157	giant	2	fawn;red;brindle	GREAT BRITAIN	Bull Mastiff
+cairn_terrier	dog	Cairn Terrier	4	small	3	cream;red;grey;brindle;fawn	GREAT BRITAIN	Terrier, Cairn
+canaan_dog	dog	Canaan Dog	273	medium	5	cream;fawn;red;brown;black;white;black_white	ISRAEL	Canaan
+canadian_eskimo_dog	dog	Canadian Eskimo Dog	211	large	5	white;black_white;grey_white;red_white	CANADA	
+canarian_warren_hound	dog	Canarian Warren Hound	329	medium	5	red_white;red	SPAIN	
+cane_corso	dog	Cane Corso	343	large	2	black;grey;fawn;brindle	ITALY	Italian Cane Corso
+carolina_dog	dog	Carolina Dog		medium		fawn;red;golden;cream		
+catahoula_leopard_dog	dog	Catahoula Leopard Dog		large		merle;brindle;black;red		Catahoula
+catalan_sheepdog	dog	Catalan Sheepdog	87	medium	1	fawn;grey;sable	SPAIN	
+cavalier_king_charles_spaniel	dog	Cavalier King Charles Spaniel	136	small	9	red_white;tricolour;black_tan;red	GREAT BRITAIN	Spaniel, Cavalier King Charles;Cavalier
+central_asian_shepherd	dog	Central Asia Shepherd Dog	335	giant	2	white;fawn;black;brindle;grey;black_white	RUSSIAN FEDERATION	
+chesapeake_bay_retriever	dog	Chesapeake Bay Retriever	263	large	8	brown;fawn;golden	UNITED STATES OF AMERICA	Retriever, Chesapeake Bay
+chihuahua	dog	Chihuahua	218	toy	9	fawn;cream;black;white;black_tan;brown;tricolour;black_white	MEXICO	Chihuahua (Smooth Coat);Chihuahua (Long Coat);Chihuahua, Short Coat;Chihuahua, Long Coat;Chihuahua Smooth Coat;Chihuahua Long Coat
+chinese_crested_dog	dog	Chinese Crested Dog	288	toy	9	black;white;grey;brown;black_white;tricolour	CHINA	Chinese Crested
+chow_chow	dog	Chow Chow	205	large	5	red;black;cream;fawn;grey	CHINA	
+cirneco_dell_etna	dog	Cirneco dell'Etna	199	small	5	fawn;red	ITALY	
+clumber_spaniel	dog	Clumber Spaniel	109	large	8	white	GREAT BRITAIN	
+collie_rough	dog	Rough Collie	156	large	1	sable;tricolour;merle	GREAT BRITAIN	Collie;Rough Collie;Collie, Rough Coat;Collie (Rough);Scotch Collie
+collie_smooth	dog	Smooth Collie	296	large	1	sable;tricolour;merle	GREAT BRITAIN	Smooth Collie
+continental_bulldog	dog	Continental Bulldog	369	medium	2	fawn;brindle;red	SWITZERLAND	
+coton_de_tulear	dog	Coton de Tulear	283	small	9	white	MADAGASCAR	Cotton De Tulear
+curly_coated_retriever	dog	Curly Coated Retriever	110	large	8	black;brown	GREAT BRITAIN	Retriever, Curly Coated
+czech_terrier	dog	Czech Terrier	246	small	3	grey	CZECH REPUBLIC	
+czechoslovakian_wolfdog	dog	Czechoslovakian Wolfdog	332	large	1	grey	CZECHOSLOVAKIA	
+dachshund_miniature	dog	Dachshund (Miniature)	148	small	4	red;black_tan;brown;merle;brindle;cream	GERMANY	
+dachshund_rabbit	dog	Dachshund (Rabbit)	148	toy	4	red;black_tan;brown;merle;brindle	GERMANY	
+dachshund_standard	dog	Dachshund (Standard)	148	small	4	red;black_tan;brown;merle;brindle;grey	GERMANY	
+dalmatian	dog	Dalmatian	153	large	6	black_white;brown_white	CROATIA	Dalmation
+danish_swedish_farmdog	dog	Danish-Swedish Farmdog	356	small	2	tricolour;brown_white;black_white	DENMARK, SWEDEN	
+deerhound	dog	Deerhound	164	giant	10	grey;brindle;fawn	GREAT BRITAIN	Scottish Deerhound
+dobermann	dog	Dobermann	143	large	2	black_tan;brown	GERMANY	Doberman;Doberman Pinscher
+dogo_argentino	dog	Dogo Argentino	292	large	2	white	ARGENTINA	
+dogue_de_bordeaux	dog	Dogue de Bordeaux	116	giant	2	fawn;red	FRANCE	French Mastiff;Bordeaux Mastiff
+dutch_shepherd	dog	Dutch Shepherd Dog	223	large	1	brindle	THE NETHERLANDS	Dutch Shepherd
+english_cocker_spaniel	dog	English Cocker Spaniel	5	small	8	black;golden;red;brown;black_white;brown_white;red_white;tricolour;grey_white	GREAT BRITAIN	Spaniel, English Cocker;Englischer Cocker Spaniel
+english_foxhound	dog	English Foxhound	159	large	6	tricolour;red_white	GREAT BRITAIN	Foxhound
+english_pointer	dog	English Pointer	1	large	7	black_white;brown_white;red_white;tricolour	GREAT BRITAIN	Pointer
+english_setter	dog	English Setter	2	large	7	black_white;brown_white;red_white;tricolour	GREAT BRITAIN	Setter, English
+english_shepherd	dog	English Shepherd		medium		tricolour;black_tan;black_white;sable		
+english_springer_spaniel	dog	English Springer Spaniel	125	medium	8	brown_white;black_white;tricolour	GREAT BRITAIN	Spaniel, English Springer;Englischer Springer Spaniel;Springer Spaniel
+english_toy_terrier	dog	English Toy Terrier	13	toy	3	black_tan	GREAT BRITAIN	Englischer Toy Terrier
+entlebuch_cattle_dog	dog	Entlebuch Cattle Dog	47	medium	2	tricolour	SWITZERLAND	Entlebucher Mountain Dog;Entlebucher
+eurasier	dog	Eurasier	291	medium	5	fawn;red;grey;black;cream	GERMANY	Eurasian
+field_spaniel	dog	Field Spaniel	123	medium	8	black;brown	GREAT BRITAIN	
+finnish_lapphund	dog	Finnish Lapphund	189	medium	5	black;black_tan;brown;cream;grey	FINLAND	Finnish Lapponian Dog
+finnish_spitz	dog	Finnish Spitz	49	small	5	red	FINLAND	
+flat_coated_retriever	dog	Flat Coated Retriever	121	large	8	black;brown	GREAT BRITAIN	Retriever, Flat-Coated
+fox_terrier_smooth	dog	Smooth Fox Terrier	12	small	3	tricolour;white;brown_white;black_white	GREAT BRITAIN	Fox Terrier;Foxterrier;Terrier, Fox, Smooth;Smooth Fox Terrier
+fox_terrier_wire	dog	Wire Fox Terrier	169	small	3	tricolour;brown_white;black_white	GREAT BRITAIN	Wire Fox Terrier;Terrier, Fox, Wire
+french_bulldog	dog	French Bulldog	101	small	9	fawn;brindle;cream;white;black_white;grey	FRANCE	Bulldog, French;Bull Dog, French
+french_water_dog	dog	Barbet	105	medium	8	black;brown;fawn;grey;white	FRANCE	Barbet
+german_hunting_terrier	dog	German Hunting Terrier	103	small	3	black_tan;brown	GERMANY	Jagdterrier
+german_pinscher	dog	German Pinscher	184	medium	2	black_tan;red	GERMANY	Pinscher, mittelgross
+german_shepherd	dog	German Shepherd Dog	166	large	1	black_tan;black;sable	GERMANY	German Shepherd;Alsatian;German Shepherd Dog (Long Stock Coat);German Shepherd, King;King Shepherd
+german_shorthaired_pointer	dog	German Shorthaired Pointer	119	large	7	brown;brown_white;black;black_white	GERMANY	Pointer, German Shorthaired;German Short-Haired Pointing Dog
+german_spaniel	dog	German Spaniel	104	medium	8	brown;brown_white	GERMANY	
+german_spitz_giant	dog	German Spitz (Giant)	97	medium	5	white;black;brown	GERMANY	Deutscher Grossspitz
+german_spitz_medium	dog	German Spitz (Medium)	97	small	5	white;black;brown;red;grey;cream	GERMANY	Deutscher Mittelspitz
+german_spitz_small	dog	German Spitz (Miniature)	97	small	5	white;black;brown;red;grey;cream	GERMANY	Deutscher Kleinspitz;German Spitz;German Spitz (Mittel & Klein)
+german_wirehaired_pointer	dog	German Wirehaired Pointer	98	large	7	brown;brown_white;black_white	GERMANY	Pointer, German Wirehaired;German Wire-Haired Pointing Dog
+giant_schnauzer	dog	Giant Schnauzer	181	large	2	black;grey	GERMANY	Schnauzer, Giant;Schnauzer (Giant);Riesenschnauzer
+golden_retriever	dog	Golden Retriever	111	large	8	golden;cream	GREAT BRITAIN	Retriever, Golden
+gordon_setter	dog	Gordon Setter	6	large	7	black_tan	GREAT BRITAIN	Setter, Gordon
+great_dane	dog	Great Dane	235	giant	2	fawn;brindle;black;grey;black_white	GERMANY	Deutsche Dogge
+greater_swiss_mountain_dog	dog	Great Swiss Mountain Dog	58	giant	2	tricolour	SWITZERLAND	Greater Swiss Mountain Dog
+greyhound	dog	Greyhound	158	large	10	black;white;red;fawn;brindle;grey;black_white	GREAT BRITAIN	
+griffon_belge	dog	Griffon Belge	81	toy	9	black;black_tan	BELGIUM	
+griffon_bruxellois	dog	Griffon Bruxellois	80	toy	9	red	BELGIUM	Brussels Griffon;Griffon, Brussels;Griffon
+harrier	dog	Harrier	295	medium	6	tricolour;red_white	GREAT BRITAIN	
+havanese	dog	Havanese	250	small	9	white;cream;fawn;black;brown;black_white	CUBA	
+hellenic_hound	dog	Hellenic Hound	214	medium	6	black_tan	GREECE	
+hokkaido	dog	Hokkaido	261	medium	5	white;red;black_tan;brindle;sable	JAPAN	Hokkaido Ken
+hovawart	dog	Hovawart	190	large	2	black_tan;black;golden	GERMANY	
+ibizan_podenco	dog	Ibizan Podenco	89	large	5	red_white;red;white	SPAIN	Ibizan Hound
+icelandic_sheepdog	dog	Icelandic Sheepdog	289	medium	5	fawn;red;tricolour;black;sable	ICELAND	
+irish_red_setter	dog	Irish Setter	120	large	7	red	IRELAND	Irish Setter;Setter, Irish;Irish Red Setter
+irish_terrier	dog	Irish Terrier	139	medium	3	red	IRELAND	Terrier, Irish
+irish_wolfhound	dog	Irish Wolfhound	160	giant	10	grey;brindle;fawn;black;white	IRELAND	
+italian_greyhound	dog	Italian Greyhound	200	toy	10	black;grey;fawn;cream	ITALY	Italian Sighthound;Italienisches Windspiel
+italian_pointing_dog	dog	Bracco Italiano	202	large	7	brown_white;red_white;white	ITALY	Bracco Italiano
+italian_spinone	dog	Spinone Italiano	165	large	7	white;brown_white;red_white	ITALY	Spinone
+italian_volpino	dog	Volpino Italiano	195	small	5	white;red	ITALY	
+jack_russell_terrier	dog	Jack Russell Terrier	345	small	3	brown_white;black_white;tricolour;white	GREAT BRITAIN	Terrier, Jack Russell;Wirehaired Jack Russell Terrier;Russell Terrier;Terrier, Russell
+japanese_chin	dog	Japanese Chin	206	toy	9	black_white;red_white	JAPAN	
+japanese_spitz	dog	Japanese Spitz	262	small	5	white	JAPAN	
+japanese_terrier	dog	Japanese Terrier	259	small	3	tricolour;black_white	JAPAN	Nihon Teria
+kai	dog	Kai	317	medium	5	brindle	JAPAN	Kai Ken
+karelian_bear_dog	dog	Karelian Bear Dog	48	medium	5	black_white	FINLAND	
+keeshond	dog	Keeshond	97	medium	5	grey	GERMANY	Deutscher Wolfsspitz/Keeshond;Wolfspitz;Wolfsspitz
+kerry_blue_terrier	dog	Kerry Blue Terrier	3	medium	3	grey	IRELAND	
+king_charles_spaniel	dog	King Charles Spaniel	128	small	9	black_tan;tricolour;red_white;red	GREAT BRITAIN	
+kishu	dog	Kishu	318	medium	5	white;red;sable	JAPAN	Kishu Ken
+kooikerhondje	dog	Nederlandse Kooikerhondje	314	small	8	red_white	THE NETHERLANDS	Kooikerhondje
+korea_jindo	dog	Korea Jindo Dog	334	medium	5	white;fawn;red;black_tan;brindle;grey	KOREA (REPUBLIC OF)	Jindo;Jindo Dog, Korea;Korean Jindo;Jindo Dog
+kromfohrlander	dog	Kromfohrländer	192	small	9	brown_white	GERMANY	
+labrador_retriever	dog	Labrador Retriever	122	large	8	black;yellow;brown	GREAT BRITAIN	Labrador;Retriever, Labrador;Lab
+lacy_dog	dog	Lacy Dog		medium		grey;red;brindle		Lacy
+lagotto_romagnolo	dog	Lagotto Romagnolo	298	medium	8	white;brown;brown_white;cream;red	ITALY	Lagotto;Romagna Water Dog;Wasserhund der Romagna
+lakeland_terrier	dog	Lakeland Terrier	70	small	3	black_tan;red;grey	GREAT BRITAIN	
+lancashire_heeler	dog	Lancashire Heeler	360	small	1	black_tan;brown	ENGLAND	
+large_munsterlander	dog	Large Munsterlander	118	large	7	black_white	GERMANY	Munsterlander;Grosser Münsterländer
+leonberger	dog	Leonberger	145	giant	2	fawn;red;sable	GERMANY	
+lhasa_apso	dog	Lhasa Apso	227	small	9	golden;cream;white;grey;black;brown;black_white	Tibet (China)	
+lowchen	dog	Löwchen	233	small	9	white;black;cream;fawn;grey;black_white	FRANCE	Lowchen;Lowchen (Little Lion Dog);Little Lion Dog
+maltese	dog	Maltese	65	toy	9	white	CENTRAL MEDITERRANEAN BASIN	Maltese Terrier;Malteser
+manchester_terrier	dog	Manchester Terrier	71	small	3	black_tan	GREAT BRITAIN	Terrier, Manchester
+maremma_sheepdog	dog	Maremma and the Abruzzes Sheepdog	201	giant	1	white	ITALY	Maremma Sheepdog;Maremma;Maremmen-Abruzzen-Schäferhund
+mastiff	dog	Mastiff	264	giant	2	fawn;brindle;apricot	GREAT BRITAIN	English Mastiff
+mcnab	dog	McNab		medium		black_white;brown_white		McNab Herding Dog
+miniature_american_shepherd	dog	Miniature American Shepherd	367	small	1	merle;black;red;tricolour	UNITED STATES OF AMERICA	Miniature Australian Shepherd;Australian Shepherd, Miniature;Miniatur Australian Shepherd;Mini Aussie
+miniature_bull_terrier	dog	Miniature Bull Terrier	359	medium	3	white;brindle;red;tricolour	GREAT BRITAIN	Bull Terrier (Miniature);Terrier, Miniature Bull
+miniature_fox_terrier	dog	Miniature Fox Terrier		toy		tricolour;black_white;brown_white		Mini Foxie;Miniture Fox Terrier Wire Hair
+miniature_pinscher	dog	Miniature Pinscher	185	small	2	black_tan;red;brown	GERMANY	Pinscher, klein;Zwergpinscher;Min Pin
+miniature_schnauzer	dog	Miniature Schnauzer	183	small	2	grey;black;white	GERMANY	Zwergschnauzer
+mountain_cur	dog	Mountain Cur		medium		black;brindle;yellow;brown		Cur, Mountain
+mudi	dog	Mudi	238	medium	1	black;white;merle;brown;grey	HUNGARY	
+neapolitan_mastiff	dog	Neapolitan Mastiff	197	giant	2	grey;black;brown;brindle;fawn	ITALY	Mastino Napoletano
+new_zealand_huntaway	dog	New Zealand Huntaway		large		black_tan;black;tricolour		Huntaway
+newfoundland	dog	Newfoundland	50	giant	2	black;brown;black_white	CANADA	
+norfolk_terrier	dog	Norfolk Terrier	272	small	3	red;black_tan;grey	GREAT BRITAIN	Terrier, Norfolk
+norwegian_elkhound	dog	Norwegian Elkhound	242	medium	5	grey	NORWAY	Norwegian Elkhound Grey
+norwich_terrier	dog	Norwich Terrier	72	small	3	red;black_tan;grey	GREAT BRITAIN	Terrier, Norwich
+nova_scotia_duck_tolling_retriever	dog	Nova Scotia Duck Tolling Retriever	312	medium	8	red;red_white	CANADA	Retriever, Nova Scotia Duck Tolling;Toller
+old_english_sheepdog	dog	Old English Sheepdog	16	large	1	grey_white	GREAT BRITAIN	Bobtail;Altenglischer Schäferhund/Bobtail
+olde_english_bulldogge	dog	Olde English Bulldogge		medium		brindle;fawn;white;black_white;red_white		Old English Bulldog
+papillon	dog	Papillon	77	toy	9	white;black_white;red_white;tricolour	BELGIUM, FRANCE	Continental Toy Spaniel;Kontinentaler Zwergspaniel (Stehohren);Kontinentaler Zwergspaniel (Hängeohren);Phalene
+parson_russell_terrier	dog	Parson Russell Terrier	339	small	3	brown_white;tricolour;black_white;white	GREAT BRITAIN	Terrier, Parson Russell
+patterdale_terrier	dog	Patterdale Terrier		small		black;brown;red		Terrier, Patterdale
+pekingese	dog	Pekingese	207	toy	9	red;fawn;cream;black;white;sable	CHINA	
+peruvian_hairless_dog	dog	Peruvian Hairless Dog	310	medium	5	black;grey;brown	PERU	Peruvian Hairless Dog (Large)
+petit_basset_griffon_vendeen	dog	Petit Basset Griffon Vendéen	67	small	6	tricolour;red_white;fawn	FRANCE	Petit Basset Griffin Vendeen;PBGV
+petit_brabancon	dog	Petit Brabançon	82	toy	9	red;black;black_tan	BELGIUM	
+pharaoh_hound	dog	Pharaoh Hound	248	medium	5	red	MALTA	
+plott_hound	dog	Plott Hound		large		brindle		Plott
+polish_lowland_sheepdog	dog	Polish Lowland Sheepdog	251	medium	1	white;grey;black;fawn;black_white;tricolour	POLAND	PON
+pomeranian	dog	Pomeranian	97	toy	5	cream;red;black;white;brown;grey	GERMANY	Deutscher Zwergspitz/Pomeranian;Zwergspitz
+poodle_medium	dog	Poodle (Medium)	172	medium	9	black;white;brown;grey;apricot;red;cream	FRANCE	Kleinpudel
+poodle_miniature	dog	Poodle (Miniature)	172	small	9	black;white;brown;grey;apricot;red;cream	FRANCE	Poodle;Zwergpudel;Miniature Poodle
+poodle_standard	dog	Poodle (Standard)	172	large	9	black;white;brown;grey;apricot;red;cream	FRANCE	Grosspudel;Königspudel;Standard Poodle
+poodle_toy	dog	Poodle (Toy)	172	toy	9	black;white;brown;grey;apricot;red;cream	FRANCE	Toypudel;Toy Poodle
+portuguese_podengo_large	dog	Portuguese Podengo (Large)	94	medium	5	fawn;red	PORTUGAL	Portugiesischer Podengo (Gross)
+portuguese_podengo_medium	dog	Portuguese Podengo (Medium)	94	medium	5	fawn;red;red_white	PORTUGAL	Portugiesischer Podengo (Mittelgross)
+portuguese_podengo_small	dog	Portuguese Podengo (Small)	94	small	5	fawn;red;red_white	PORTUGAL	Portugiesischer Podengo (Klein)
+portuguese_water_dog	dog	Portuguese Water Dog	37	medium	8	black;brown;white;black_white	PORTUGAL	
+prague_ratter	dog	Prague Ratter	363	toy	9	black_tan;brown	CZECH REPUBLIC	Prager Rattler;Prager Rattler (Prazsky Krysarik)
+presa_canario	dog	Presa Canario	346	large	2	fawn;brindle;black	SPAIN	Dogo Canario
+pudelpointer	dog	Pudelpointer	216	large	7	brown;black	GERMANY	
+pug	dog	Pug	253	small	9	fawn;black	CHINA	
+puli	dog	Puli	55	medium	1	black;grey;white;fawn	HUNGARY	
+pyrenean_mastiff	dog	Pyrenean Mastiff	92	giant	2	grey_white;white;fawn	SPAIN	
+pyrenean_mountain_dog	dog	Pyrenean Mountain Dog	137	giant	2	white	FRANCE	Great Pyrenees
+pyrenean_sheepdog	dog	Pyrenean Sheepdog	141	small	1	fawn;grey;merle;black	FRANCE	Pyrenean Shepherd
+rat_terrier	dog	Rat Terrier		small		tricolour;black_white;brown_white		Terrier, Rat
+redbone_coonhound	dog	Redbone Coonhound		large		red		Coonhound, Redbone
+rhodesian_ridgeback	dog	Rhodesian Ridgeback	146	large	6	red;fawn	SOUTH AFRICA	
+rottweiler	dog	Rottweiler	147	large	2	black_tan	GERMANY	
+russian_black_terrier	dog	Black Russian Terrier	327	giant	2	black	RUSSIAN FEDERATION	
+russian_toy	dog	Russian Toy	352	toy	9	black_tan;red;brown	RUSSIAN FEDERATION	Russian Toy (Russkiy Toy);Russkiy Toy
+saluki	dog	Saluki	269	large	10	cream;fawn;red;golden;black_tan;tricolour;white	MIDDLE EAST	
+samoyed	dog	Samoyed	212	medium	5	white;cream	NORTHERN RUSSIA, SIBERIA	
+sarplaninac	dog	Sarplaninac	41	giant	2	grey	NORTH MACEDONIA, SERBIA	Sharplanina
+schipperke	dog	Schipperke	83	small	1	black	BELGIUM	
+schnauzer	dog	Schnauzer	182	medium	2	grey;black	GERMANY	Standard Schnauzer;Schnauzer, Standard;Schnauzer (Standard);Mittelschnauzer
+scottish_terrier	dog	Scottish Terrier	73	small	3	black;brindle;cream	GREAT BRITAIN	Terrier, Scottish
+sealyham_terrier	dog	Sealyham Terrier	74	small	3	white	GREAT BRITAIN	
+segugio_maremmano	dog	Segugio Maremmano	361	medium	6	fawn;black_tan	ITALY	
+shar_pei	dog	Shar Pei	309	medium	2	fawn;red;cream;black;brown	CHINA	Chinese Shar-Pei;Shar-Pei, Chinese;Shar-Pei
+shetland_sheepdog	dog	Shetland Sheepdog	88	small	1	sable;tricolour;merle;black_white	GREAT BRITAIN	Sheltie;Shetland Sheep Dog
+shiba	dog	Shiba	257	small	5	red;black_tan;cream	JAPAN	Shiba Inu
+shih_tzu	dog	Shih Tzu	208	toy	9	white;golden;black;grey;brown;black_white;brown_white;red_white	Tibet (China)	
+shikoku	dog	Shikoku	319	medium	5	sable;red;black_tan	JAPAN	Shikoku Ken
+siberian_husky	dog	Siberian Husky	270	medium	5	grey_white;black_white;red_white;white;black	UNITED STATES OF AMERICA	Husky
+silken_windhound	dog	Silken Windhound		medium		white;black;fawn;brindle;cream		
+skye_terrier	dog	Skye Terrier	75	small	3	grey;fawn;black;cream	GREAT BRITAIN	
+small_munsterlander	dog	Small Munsterlander	102	medium	7	brown_white	GERMANY	Kleiner Münsterländer
+small_swiss_hound	dog	Small Swiss Hound	60	small	6	tricolour;black_tan;red_white	SWITZERLAND	
+smithfield	dog	Smithfield		medium		black_white;merle;grey_white		
+soft_coated_wheaten_terrier	dog	Irish Soft Coated Wheaten Terrier	40	medium	3	cream;golden	IRELAND	Soft Coated Wheaten Terrier;Wheaten Terrier;Wheaton Terrier;Terrier, Soft Coated Wheaten;Soft Coated Wheaton Terrier
+spanish_greyhound	dog	Spanish Greyhound	285	large	10	brindle;black;fawn;red;white;black_white	SPAIN	Galgo Español;Galgo
+spanish_mastiff	dog	Spanish Mastiff	91	giant	2	fawn;red;brindle;black;grey	SPAIN	
+spanish_water_dog	dog	Spanish Water Dog	336	medium	8	black;brown;white;brown_white;black_white	SPAIN	
+st_bernard	dog	St. Bernard	61	giant	2	red_white	SWITZERLAND	Saint Bernard;Bernhardiner
+staffordshire_bull_terrier	dog	Staffordshire Bull Terrier	76	medium	3	brindle;black;red;fawn;grey;white;black_white;grey_white;brown	GREAT BRITAIN	Staffy;Staffie;Terrier, Staffordshire Bull;Terrier, English Staffordshire;English Staffordshire Bull Terrier
+staghound	dog	Staghound		large		grey;black;brindle;fawn;white		American Staghound;Australian Staghound
+swedish_vallhund	dog	Swedish Vallhund	14	small	5	grey;red;sable	SWEDEN	
+taiwan_dog	dog	Taiwan Dog	348	medium	5	black;fawn;brindle;white	TAIWAN	
+tenterfield_terrier	dog	Tenterfield Terrier		small		tricolour;black_white;brown_white;black_tan		
+thai_ridgeback	dog	Thai Ridgeback Dog	338	medium	5	red;black;grey;fawn	THAILAND	
+tibetan_mastiff	dog	Tibetan Mastiff	230	giant	2	black;black_tan;brown;golden;grey	Tibet (China)	
+tibetan_spaniel	dog	Tibetan Spaniel	231	small	9	golden;cream;red;black;black_tan;white	Tibet (China)	Spaniel, Tibetan
+tibetan_terrier	dog	Tibetan Terrier	209	medium	9	white;golden;cream;grey;black;black_white;tricolour	Tibet (China)	Terrier, Tibetan
+tosa	dog	Tosa	260	giant	2	red;fawn;brindle;black	JAPAN	Tosa Inu
+toy_fox_terrier	dog	Toy Fox Terrier		toy		tricolour;black_white;brown_white		Terrier, Fox, Toy
+transmontano_mastiff	dog	Transmontano Mastiff	368	giant	2	grey;fawn;black	PORTUGAL	
+transylvanian_hound	dog	Transylvanian Hound	241	large	6	black_tan	HUNGARY	Ungarische Bracke - Transylvanischer Laufhund;Hungarian Hound - Transylvanian Scent Hound
+treeing_walker_coonhound	dog	Treeing Walker Coonhound		large		tricolour		Coonhound, Treeing Walker
+vizsla	dog	Hungarian Vizsla	57	large	7	golden;red	HUNGARY	Vizsla;Vizsla, Smooth Haired;Kurzhaariger Ungarischer Vorstehhund;Magyar Vizsla
+weimaraner	dog	Weimaraner	99	large	7	grey	GERMANY	Weimaraner (Longhair);Weimeraner
+welsh_corgi_cardigan	dog	Cardigan Welsh Corgi	38	medium	1	merle;brindle;red;sable;tricolour	GREAT BRITAIN	Welsh Corgie Cardigan;Welsh Corgi Cardigan
+welsh_corgi_pembroke	dog	Pembroke Welsh Corgi	39	small	1	red_white;sable;tricolour;fawn	GREAT BRITAIN	Welsh Corgie Pembroke;Welsh Corgi Pembroke;Corgi;Welsh Corgi
+welsh_springer_spaniel	dog	Welsh Springer Spaniel	126	medium	8	red_white	GREAT BRITAIN	Spaniel, Welsh Springer
+welsh_terrier	dog	Welsh Terrier	78	small	3	black_tan	GREAT BRITAIN	Terrier, Welsh
+west_highland_white_terrier	dog	West Highland White Terrier	85	small	3	white	GREAT BRITAIN	Westie;West High White Terrier;Terrier, West Highland White
+whippet	dog	Whippet	162	medium	10	black;white;red;fawn;brindle;grey;black_white;red_white	GREAT BRITAIN	Longhaired Whippet
+white_swiss_shepherd	dog	White Swiss Shepherd Dog	347	large	1	white	SWITZERLAND	White Swiss Shepherd;Berger Blanc Suisse;White Swiss Shepherd (Berger Blanc Suisse)
+wirehaired_pointing_griffon	dog	Wire-haired Pointing Griffon Korthals	107	large	7	grey;brown_white	FRANCE	Griffon, Wirehaired Pointing;Korthals Griffon
+wirehaired_vizsla	dog	Wire-haired Hungarian Vizsla	239	large	7	golden;red	HUNGARY	Hungarian Wirehaired Vizsla;Vizsla, Wire Haired;Hungarian Wire-Haired Pointer
+xoloitzcuintle	dog	Xoloitzcuintle	234	medium	5	black;grey;brown	MEXICO	Xoloitzcuintli;Mexican Hairless;Mexikanischer Nackthund (Standard);Xolo
+yorkshire_terrier	dog	Yorkshire Terrier	86	toy	3	black_tan;grey	GREAT BRITAIN	Terrier, Yorkshire;Yorkie

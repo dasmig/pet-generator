@@ -4,6 +4,7 @@ affenpinscher	dog	Affenpinscher	186	toy	black;grey
 afghan_hound	dog	Afghan Hound	228	large	cream;fawn;black;golden;grey	
 airedale_terrier	dog	Airedale Terrier	7	medium	black_tan	Terrier, Airedale
 akita	dog	Akita	255	large	red;white;brindle;fawn	Akita (Japanese);Japanese Akita
+alaskan_klee_kai	dog	Alaskan Klee Kai		small	grey_white;black_white;red_white;white	
 alaskan_malamute	dog	Alaskan Malamute	243	large	grey_white;black_white;red_white;white	
 alpine_dachsbracke	dog	Alpine Dachsbracke	254	small	red;black_tan	
 american_akita	dog	American Akita	344	large	white;brindle;red;black;fawn;grey	
@@ -17,8 +18,8 @@ american_hairless_terrier	dog	American Hairless Terrier		small	black;brown;grey;
 american_pit_bull_terrier	dog	American Pit Bull Terrier		medium	brindle;black;grey;fawn;red;white;black_white;grey_white	Pit Bull;Pitbull;Pit Bull Terrier;Pitbull Terrier;American Pit Bull Terrier/Pit Bull;Terrier, Pit Bull
 american_staffordshire_terrier	dog	American Staffordshire Terrier	286	medium	grey;black;brindle;fawn;red;white;grey_white;black_white	Amstaff
 anatolian_shepherd	dog	Kangal Shepherd Dog	331	giant	fawn;cream	Anatolian Shepherd;Anatolian Shepherd Dog;Kangal;Kangal Dog;Kangal Hirtenhund/Anatolischer Hirtenhund;Anotolian Shepherd
+andalusian_terrier	dog	Andalusian Terrier	371	small	tricolour;black_white;brown_white	Andalusischer Terrier;Sherry Terrier
 appenzell_cattle_dog	dog	Appenzell Cattle Dog	46	medium	tricolour	
-auvergne_pointer	dog	Auvergne Pointer	180	large	black_white	
 australian_bulldog	dog	Australian Bulldog		medium	brindle;fawn;red;white	
 australian_cattle_dog	dog	Australian Cattle Dog	287	medium	grey;red;black_tan	Australian Cattledog;Cattle Dog;Cattle;Blue Heeler;Red Heeler;American Blue Heeler;Aust Cattle Dog
 australian_kelpie	dog	Australian Kelpie	293	medium	black;black_tan;red;brown;fawn;grey	Kelpie;Australischer Kelpie
@@ -27,6 +28,7 @@ australian_shepherd	dog	Australian Shepherd	342	medium	merle;black;red;tricolour
 australian_silky_terrier	dog	Australian Silky Terrier	236	toy	black_tan;grey	Silky Terrier;Terrier, Silky
 australian_stumpy_tail_cattle_dog	dog	Australian Stumpy Tail Cattle Dog	351	medium	grey;red	Stumpy Tail Cattle Dog
 australian_terrier	dog	Australian Terrier	8	small	black_tan;red;grey	Terrier, Australian;Australischer Terrier
+auvergne_pointer	dog	Auvergne Pointer	180	large	black_white	
 azawakh	dog	Azawakh	307	large	fawn;red;brindle	
 basenji	dog	Basenji	43	small	red_white;black_white;tricolour;brindle	
 basset_fauve_de_bretagne	dog	Basset Fauve de Bretagne	36	small	fawn;red	
@@ -72,6 +74,7 @@ carolina_dog	dog	Carolina Dog		medium	fawn;red;golden;cream
 catahoula_leopard_dog	dog	Catahoula Leopard Dog		large	merle;brindle;black;red	Catahoula
 catalan_sheepdog	dog	Catalan Sheepdog	87	medium	fawn;grey;sable	
 cavalier_king_charles_spaniel	dog	Cavalier King Charles Spaniel	136	small	red_white;tricolour;black_tan;red	Spaniel, Cavalier King Charles;Cavalier
+central_asian_shepherd	dog	Central Asia Shepherd Dog	335	giant	white;fawn;black;brindle;grey;black_white	
 chesapeake_bay_retriever	dog	Chesapeake Bay Retriever	263	large	brown;fawn;golden	Retriever, Chesapeake Bay
 chihuahua	dog	Chihuahua	218	toy	fawn;cream;black;white;black_tan;brown;tricolour;black_white	Chihuahua (Smooth Coat);Chihuahua (Long Coat);Chihuahua, Short Coat;Chihuahua, Long Coat;Chihuahua Smooth Coat;Chihuahua Long Coat
 chinese_crested_dog	dog	Chinese Crested Dog	288	toy	black;white;grey;brown;black_white;tricolour	Chinese Crested
@@ -132,6 +135,7 @@ griffon_bruxellois	dog	Griffon Bruxellois	80	toy	red	Brussels Griffon;Griffon, B
 harrier	dog	Harrier	295	medium	tricolour;red_white	
 havanese	dog	Havanese	250	small	white;cream;fawn;black;brown;black_white	
 hellenic_hound	dog	Hellenic Hound	214	medium	black_tan	
+hokkaido	dog	Hokkaido	261	medium	white;red;black_tan;brindle;sable	Hokkaido Ken
 hovawart	dog	Hovawart	190	large	black_tan;black;golden	
 ibizan_podenco	dog	Ibizan Podenco	89	large	red_white;red;white	Ibizan Hound
 icelandic_sheepdog	dog	Icelandic Sheepdog	289	medium	fawn;red;tricolour;black;sable	
@@ -145,16 +149,21 @@ italian_volpino	dog	Volpino Italiano	195	small	white;red
 jack_russell_terrier	dog	Jack Russell Terrier	345	small	brown_white;black_white;tricolour;white	Terrier, Jack Russell;Wirehaired Jack Russell Terrier;Russell Terrier;Terrier, Russell
 japanese_chin	dog	Japanese Chin	206	toy	black_white;red_white	
 japanese_spitz	dog	Japanese Spitz	262	small	white	
+japanese_terrier	dog	Japanese Terrier	259	small	tricolour;black_white	Nihon Teria
+kai	dog	Kai	317	medium	brindle	Kai Ken
 karelian_bear_dog	dog	Karelian Bear Dog	48	medium	black_white	
 keeshond	dog	Keeshond	97	medium	grey	Deutscher Wolfsspitz/Keeshond;Wolfspitz;Wolfsspitz
 kerry_blue_terrier	dog	Kerry Blue Terrier	3	medium	grey	
 king_charles_spaniel	dog	King Charles Spaniel	128	small	black_tan;tricolour;red_white;red	
+kishu	dog	Kishu	318	medium	white;red;sable	Kishu Ken
 kooikerhondje	dog	Nederlandse Kooikerhondje	314	small	red_white	Kooikerhondje
 korea_jindo	dog	Korea Jindo Dog	334	medium	white;fawn;red;black_tan;brindle;grey	Jindo;Jindo Dog, Korea;Korean Jindo;Jindo Dog
 kromfohrlander	dog	Kromfohrländer	192	small	brown_white	
 labrador_retriever	dog	Labrador Retriever	122	large	black;yellow;brown	Labrador;Retriever, Labrador;Lab
+lacy_dog	dog	Lacy Dog		medium	grey;red;brindle	Lacy
 lagotto_romagnolo	dog	Lagotto Romagnolo	298	medium	white;brown;brown_white;cream;red	Lagotto;Romagna Water Dog;Wasserhund der Romagna
 lakeland_terrier	dog	Lakeland Terrier	70	small	black_tan;red;grey	
+lancashire_heeler	dog	Lancashire Heeler	360	small	black_tan;brown	
 large_munsterlander	dog	Large Munsterlander	118	large	black_white	Munsterlander;Grosser Münsterländer
 leonberger	dog	Leonberger	145	giant	fawn;red;sable	
 lhasa_apso	dog	Lhasa Apso	227	small	golden;cream;white;grey;black;brown;black_white	
@@ -189,6 +198,7 @@ petit_basset_griffon_vendeen	dog	Petit Basset Griffon Vendéen	67	small	tricolou
 petit_brabancon	dog	Petit Brabançon	82	toy	red;black;black_tan	
 pharaoh_hound	dog	Pharaoh Hound	248	medium	red	
 plott_hound	dog	Plott Hound		large	brindle	Plott
+polish_lowland_sheepdog	dog	Polish Lowland Sheepdog	251	medium	white;grey;black;fawn;black_white;tricolour	PON
 pomeranian	dog	Pomeranian	97	toy	cream;red;black;white;brown;grey	Deutscher Zwergspitz/Pomeranian;Zwergspitz
 poodle_medium	dog	Poodle (Medium)	172	medium	black;white;brown;grey;apricot;red;cream	Kleinpudel
 poodle_miniature	dog	Poodle (Miniature)	172	small	black;white;brown;grey;apricot;red;cream	Poodle;Zwergpudel;Miniature Poodle
@@ -203,6 +213,7 @@ presa_canario	dog	Presa Canario	346	large	fawn;brindle;black	Dogo Canario
 pudelpointer	dog	Pudelpointer	216	large	brown;black	
 pug	dog	Pug	253	small	fawn;black	
 puli	dog	Puli	55	medium	black;grey;white;fawn	
+pyrenean_mastiff	dog	Pyrenean Mastiff	92	giant	grey_white;white;fawn	
 pyrenean_mountain_dog	dog	Pyrenean Mountain Dog	137	giant	white	Great Pyrenees
 pyrenean_sheepdog	dog	Pyrenean Sheepdog	141	small	fawn;grey;merle;black	Pyrenean Shepherd
 rat_terrier	dog	Rat Terrier		small	tricolour;black_white;brown_white	Terrier, Rat
@@ -223,6 +234,7 @@ shar_pei	dog	Shar Pei	309	medium	fawn;red;cream;black;brown	Chinese Shar-Pei;Sha
 shetland_sheepdog	dog	Shetland Sheepdog	88	small	sable;tricolour;merle;black_white	Sheltie;Shetland Sheep Dog
 shiba	dog	Shiba	257	small	red;black_tan;cream	Shiba Inu
 shih_tzu	dog	Shih Tzu	208	toy	white;golden;black;grey;brown;black_white;brown_white;red_white	
+shikoku	dog	Shikoku	319	medium	sable;red;black_tan	Shikoku Ken
 siberian_husky	dog	Siberian Husky	270	medium	grey_white;black_white;red_white;white;black	Husky
 silken_windhound	dog	Silken Windhound		medium	white;black;fawn;brindle;cream	
 skye_terrier	dog	Skye Terrier	75	small	grey;fawn;black;cream	
@@ -231,6 +243,7 @@ small_swiss_hound	dog	Small Swiss Hound	60	small	tricolour;black_tan;red_white
 smithfield	dog	Smithfield		medium	black_white;merle;grey_white	
 soft_coated_wheaten_terrier	dog	Irish Soft Coated Wheaten Terrier	40	medium	cream;golden	Soft Coated Wheaten Terrier;Wheaten Terrier;Wheaton Terrier;Terrier, Soft Coated Wheaten;Soft Coated Wheaton Terrier
 spanish_greyhound	dog	Spanish Greyhound	285	large	brindle;black;fawn;red;white;black_white	Galgo Español;Galgo
+spanish_mastiff	dog	Spanish Mastiff	91	giant	fawn;red;brindle;black;grey	
 spanish_water_dog	dog	Spanish Water Dog	336	medium	black;brown;white;brown_white;black_white	
 st_bernard	dog	St. Bernard	61	giant	red_white	Saint Bernard;Bernhardiner
 staffordshire_bull_terrier	dog	Staffordshire Bull Terrier	76	medium	brindle;black;red;fawn;grey;white;black_white;grey_white;brown	Staffy;Staffie;Terrier, Staffordshire Bull;Terrier, English Staffordshire;English Staffordshire Bull Terrier
@@ -242,8 +255,10 @@ thai_ridgeback	dog	Thai Ridgeback Dog	338	medium	red;black;grey;fawn
 tibetan_mastiff	dog	Tibetan Mastiff	230	giant	black;black_tan;brown;golden;grey	
 tibetan_spaniel	dog	Tibetan Spaniel	231	small	golden;cream;red;black;black_tan;white	Spaniel, Tibetan
 tibetan_terrier	dog	Tibetan Terrier	209	medium	white;golden;cream;grey;black;black_white;tricolour	Terrier, Tibetan
+tosa	dog	Tosa	260	giant	red;fawn;brindle;black	Tosa Inu
 toy_fox_terrier	dog	Toy Fox Terrier		toy	tricolour;black_white;brown_white	Terrier, Fox, Toy
 transmontano_mastiff	dog	Transmontano Mastiff	368	giant	grey;fawn;black	
+transylvanian_hound	dog	Transylvanian Hound	241	large	black_tan	Ungarische Bracke - Transylvanischer Laufhund;Hungarian Hound - Transylvanian Scent Hound
 treeing_walker_coonhound	dog	Treeing Walker Coonhound		large	tricolour	Coonhound, Treeing Walker
 vizsla	dog	Hungarian Vizsla	57	large	golden;red	Vizsla;Vizsla, Smooth Haired;Kurzhaariger Ungarischer Vorstehhund;Magyar Vizsla
 weimaraner	dog	Weimaraner	99	large	grey	Weimaraner (Longhair);Weimeraner
@@ -258,10 +273,6 @@ wirehaired_pointing_griffon	dog	Wire-haired Pointing Griffon Korthals	107	large	
 wirehaired_vizsla	dog	Wire-haired Hungarian Vizsla	239	large	golden;red	Hungarian Wirehaired Vizsla;Vizsla, Wire Haired;Hungarian Wire-Haired Pointer
 xoloitzcuintle	dog	Xoloitzcuintle	234	medium	black;grey;brown	Xoloitzcuintli;Mexican Hairless;Mexikanischer Nackthund (Standard);Xolo
 yorkshire_terrier	dog	Yorkshire Terrier	86	toy	black_tan;grey	Terrier, Yorkshire;Yorkie
-alaskan_klee_kai	dog	Alaskan Klee Kai		small	grey_white;black_white;red_white;white	
-andalusian_terrier	dog	Andalusian Terrier	371	small	tricolour;black_white;brown_white	Andalusischer Terrier;Sherry Terrier
-lacy_dog	dog	Lacy Dog		medium	grey;red;brindle	Lacy
-transylvanian_hound	dog	Transylvanian Hound	241	large	black_tan	Ungarische Bracke - Transylvanischer Laufhund;Hungarian Hound - Transylvanian Scent Hound
 domestic_shorthair	cat	Domestic Shorthair			black;white;grey;ginger;cream;tabby;silver_tabby;black_white;grey_white;ginger_white;tortoiseshell;calico	Domestic Short Hair;DSH;American Shorthair;European Shorthair
 domestic_longhair	cat	Domestic Longhair			black;white;grey;ginger;cream;tabby;silver_tabby;black_white;grey_white;ginger_white;tortoiseshell;calico	Domestic Long Hair;Domestic Medium Hair;DLH;DMH
 abyssinian	cat	Abyssinian			ginger;tabby;cream	

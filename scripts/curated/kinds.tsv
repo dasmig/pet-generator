@@ -1,0 +1,19 @@
+# pet-generator kinds within the smaller groups (curated, Milestone 3, 2026-11-28): one table for the world (design 5.2). share: of the group's animals; lifespan: typical years in captivity, which gives the kind's age range (uniform survival to it, then none); chipped: 1 where a country that chips the kind (kinds' chip rule in chips.tsv) applies. Shares are typed from the UK's PDSA and UK Pet Food population figures and FEDIAF's national breakdowns as the Milestone 1 survey read them, rounded; to be read against the sources with the chip rules in Milestone 5.
+country_code	species	kind	share	lifespan	chipped	evidence	source
+world	small_mammal	rabbit	0.40	9	1	curated	UK Pet Food Pet Population 2024; FEDIAF 2022 national breakdowns
+world	small_mammal	guinea_pig	0.22	6	0	curated	UK Pet Food Pet Population 2024
+world	small_mammal	hamster	0.18	2.5	0	curated	UK Pet Food Pet Population 2024
+world	small_mammal	rat	0.06	2.5	0	curated	UK Pet Food Pet Population 2024
+world	small_mammal	ferret	0.06	7	1	curated	UK Pet Food Pet Population 2024
+world	small_mammal	chinchilla	0.08	15	0	curated	FEDIAF 2022 national breakdowns
+world	bird	budgerigar	0.40	8	0	curated	UK Pet Food Pet Population 2024; FEDIAF 2022 national breakdowns
+world	bird	canary	0.25	10	0	curated	FEDIAF 2022 national breakdowns (Italy, Spain)
+world	bird	cockatiel	0.15	15	0	curated	UK Pet Food Pet Population 2024
+world	bird	lovebird	0.10	12	0	curated	FEDIAF 2022 national breakdowns
+world	bird	parrot	0.10	30	0	curated	UK Pet Food Pet Population 2024
+world	fish	freshwater_aquarium	0.90	5	0	curated	FEDIAF counts aquaria, not fish; UK Pet Food indoor against marine tanks
+world	fish	marine_aquarium	0.10	5	0	curated	UK Pet Food Pet Population 2024
+world	reptile	tortoise	0.30	50	0	curated	UK Pet Food Pet Population 2024
+world	reptile	bearded_dragon	0.25	10	0	curated	UK Pet Food Pet Population 2024
+world	reptile	leopard_gecko	0.20	15	0	curated	UK Pet Food Pet Population 2024
+world	reptile	corn_snake	0.25	15	0	curated	UK Pet Food Pet Population 2024

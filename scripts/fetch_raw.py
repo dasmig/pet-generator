@@ -56,12 +56,20 @@ FILES = {
     "surveys/br/Dicionario_e_input_20220530.zip": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Documentacao/Dicionario_e_input_20220530.zip",
     # US, AHS 2021
     "surveys/us/ahs2021.zip": "https://www2.census.gov/programs-surveys/ahs/2021/AHS%202021%20National%20PUF%20v1.0%20CSV.zip",
+    # Life tables: VetCompass dogs (Teng et al. 2022, Sci Rep 12:6415, Table 2, CC BY) and cats
+    # (Teng et al. 2024, JFMS, the open-access ages at death on figshare, CC BY)
+    "life/teng2022_dogs.xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9050668/fullTextXML",
+    "life/vetcompass_cat_lifetable.xlsx": "https://ndownloader.figshare.com/files/44070455",
     # Covariates
     "covariates/wb_ppp.json": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.PRVT.PP?format=json&per_page=20000",
     "covariates/imf_pppex.json": "https://www.imf.org/external/datamapper/api/v1/PPPEX/TWN",
 }
 
 FCI = "https://www.fci.be/en/nomenclature/"
+# Japan Kennel Club, registrations by breed per year: the index page is the latest year, the
+# earlier years have their own pages (2024's is "2024-3").
+JKC = "https://www.jkc.or.jp/registr-statistics/"
+JKC_FIRST = 2011
 FCI_INITIALS = list("ABCDEFGHIJKLMNOPRSTVWXYZ") + ["%c3%8d", "%c3%96"]
 
 failures = []
@@ -109,10 +117,37 @@ def fetch_fci():
     print(f"fci: {len(pages)} breeds, {fetched} pages fetched")
 
 
+def fetch_jkc():
+    """The index (the latest year) and every year page it links from JKC_FIRST on."""
+    index = RAW / "kennel" / "jkc" / "index.html"
+    if not index.exists():
+        data = get(JKC)
+        if data is None:
+            failures.append("jkc index")
+            return
+        index.parent.mkdir(parents=True, exist_ok=True)
+        index.write_bytes(data)
+    links = sorted(set(re.findall(r'href="https://www\.jkc\.or\.jp/registr-statistics/((\d{4})(?:-\d+)?)/"',
+                                  index.read_text(encoding="utf-8"))))
+    for slug, year in links:
+        path = RAW / "kennel" / "jkc" / f"{year}.html"
+        if int(year) < JKC_FIRST or path.exists():
+            continue
+        data = get(f"{JKC}{slug}/")
+        if data is None:
+            failures.append(f"jkc {year}")
+            continue
+        path.write_bytes(data)
+        time.sleep(1)
+    print(f"jkc: {len(links)} year pages linked")
+
+
 def main():
     only = sys.argv[1:]
     if not only or any("fci" in o for o in only):
         fetch_fci()
+    if not only or any("jkc" in o for o in only):
+        fetch_jkc()
     for name, url in FILES.items():
         if only and not any(o in name for o in only):
             continue
