@@ -15,6 +15,8 @@ Registers
 - City of Toronto, Licensed Dog and Cat Names. Open Government Licence - Toronto.
 - City of Adelaide, Dog Registrations 2015. CC BY, as data.gov.au lists it.
 - Townsville City Council, Animal Registrations (data.gov.au). CC BY 4.0.
+- Ville de Laval, Permis pour animaux (Données Québec). CC BY 4.0. Names, sex, birth years,
+  neutering and chips; not its breeds.
 - Government of South Australia, Dogs and Cats Online (DACO) extracts (waterconnect.sa.gov.au).
   CC BY, as the portal lists it.
 
@@ -28,6 +30,24 @@ Surveys and microdata
   World Survey 2026, GfK, Rakuten Insight, PDSA, Companion Animals New Zealand, AVMA, JPFA,
   Aware, INEC Costa Rica, and the dog-ecology studies (mostly CC BY, cited per study). Only
   the figures are used, not the reports' texts or tables.
+
+Name lists (only the names and their ranks are used, typed from the press reports that carry
+them where the source page refused automated reading; scripts/curated/name_lists.tsv cites
+each row)
+- Petlove, PetCenso 2025 (Brazil): top dog and cat names. The site's terms were not read.
+- Rover, most popular dog names in Spain 2024. The site's terms were not read.
+- City of Moscow, mos.ru news items 172186073, 144723073 and 166739073: pet names in residents'
+  personal accounts and new patients of the state vet clinics. mos.ru's terms were not read.
+- Supertails, most popular dog names in India 2026 (a survey of pet parents in four cities,
+  method not stated). The site's terms were not read.
+
+Microchip rules (scripts/curated/chip_rules.tsv cites each row): FOUR PAWS' EU identification
+overview; the Microchipping of Dogs (England) Regulations 2015 and the 2023 cat regulations
+(legislation.gov.uk, Open Government Licence); Switzerland's FDFA guidance; New Zealand's DIA
+on the Dog Control (Microchip Transponder) Regulations; Japan's Act on Welfare and Management
+of Animals as municipal pages explain it; Turkey's regulation as Daily Sabah and Hürriyet
+report it; Taiwan's Ministry of Agriculture registration rates for 2025.
+Only the dates and rates are used.
 
 Breeds and life tables
 - FCI, breed nomenclature (fci.be): breed numbers, names, groups and countries of origin. The
@@ -49,6 +69,6 @@ Sibling libraries (read at build time)
 - The World Bank, PA.NUS.PRVT.PP (price level ratio). CC BY 4.0. IMF, PPPEX (Taiwan). The IMF's
   terms allow use with the source cited.
 
-Curated tables (scripts/curated/chip_rules.tsv, kinds.tsv, other_pets.tsv) are typed for this
-library from the sources they name; the chip rules and kinds are read against their sources in
-Milestone 5.
+Curated tables (scripts/curated/chip_rules.tsv, kinds.tsv, other_pets.tsv, name_lists.tsv)
+are typed for this library from the sources they name; the chip rules of the 30 most populous
+countries and the kinds were read against their sources in Milestone 5 (2026-12-05).

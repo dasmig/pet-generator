@@ -565,6 +565,41 @@ TEST_CASE("dog classes and sizes follow the country", "[stats]")
 // Evidence, conversion and JSON
 // ---------------------------------------------------------------------------
 
+TEST_CASE("a chip rule covers every animal or those born from its year", "[stats][chip]")
+{
+    const auto& gen = shared_generator();
+    using namespace std::chrono;
+    constexpr int draws = 3000;
+
+    // England's 2016 rule covers every dog: a dog born in 2014 is chipped at the
+    // rule's rate, by the end of 2016 at the latest.
+    pet_request gb = pet_in("GB");
+    gb.species = pet_species::dog;
+    gb.age = 11; // born 2013 or 2014 at the default reference date
+    int chipped = 0;
+    for (std::uint64_t s = 0; s < draws; ++s)
+    {
+        const auto p = gen.get_pet(gb, s);
+        if (!p.chip) continue;
+        ++chipped;
+        if (p.birth_date.year() < year{2016}) REQUIRE(days_of(p.chip->implanted) <= sys_days{year{2016} / 12 / 31});
+    }
+    REQUIRE(std::abs(chipped / double{draws} - 0.9) < 0.03);
+
+    // Japan's 2022 rule covers animals born from 2022: an older dog takes the
+    // earlier rate, any time in its life.
+    pet_request jp = pet_in("JP");
+    jp.species = pet_species::dog;
+    jp.age = 8;
+    chipped = 0;
+    for (std::uint64_t s = 0; s < draws; ++s) chipped += gen.get_pet(jp, s).chip ? 1 : 0;
+    REQUIRE(std::abs(chipped / double{draws} - 0.245) < 0.03);
+    jp.age = 1;
+    chipped = 0;
+    for (std::uint64_t s = 0; s < draws; ++s) chipped += gen.get_pet(jp, s).chip ? 1 : 0;
+    REQUIRE(std::abs(chipped / double{draws} - 0.5) < 0.03);
+}
+
 TEST_CASE("evidence per field and per result", "[evidence]")
 {
     const auto& gen = shared_generator();
@@ -647,15 +682,15 @@ TEST_CASE("to_json and signature", "[json]")
 // a major version.
 // ---------------------------------------------------------------------------
 
-static constexpr std::uint64_t lite_hash = 0x85900041010d9fa6ULL;
+static constexpr std::uint64_t lite_hash = 0x81b3429863d13a1bULL;
 static constexpr const char* kat_pet_1 =
-    R"({"country_code":"ES","area":"rural","species":"small_mammal","kind":"rabbit","breed":"","breed_key":"","second_breed":null,"cross_name":null,"fci":null,"size":null,"sex":"male","neutered":false,"birth_date":"2023-04-12","age":2,"colour":"","name":"Daisy","chip":null,"evidence":"modelled","signature":{"seed":"0000000000000001","data":"85900041010d9fa6"}})";
+    R"({"country_code":"ES","area":"rural","species":"small_mammal","kind":"rabbit","breed":"","breed_key":"","second_breed":null,"cross_name":null,"fci":null,"size":null,"sex":"male","neutered":false,"birth_date":"2023-04-12","age":2,"colour":"","name":"Buddy","chip":null,"evidence":"modelled","signature":{"seed":"0000000000000001","data":"81b3429863d13a1b"}})";
 static constexpr const char* kat_pet_ch_3 =
-    R"({"country_code":"CH","area":"town","species":"dog","kind":"dog","breed":"Beagle","breed_key":"beagle","second_breed":null,"cross_name":null,"fci":161,"size":"small","sex":"male","neutered":true,"birth_date":"2023-12-02","age":1,"colour":"black_tan","name":"Blacky","chip":{"code":"756161077475317","prefix":756,"prefix_kind":"country","implanted":"2024-02-18","reserved":false},"evidence":"modelled","signature":{"seed":"0000000000000003","data":"85900041010d9fa6"}})";
+    R"({"country_code":"CH","area":"town","species":"dog","kind":"dog","breed":"Beagle","breed_key":"beagle","second_breed":null,"cross_name":null,"fci":161,"size":"small","sex":"male","neutered":true,"birth_date":"2023-12-02","age":1,"colour":"black_tan","name":"Simba","chip":{"code":"756161077475317","prefix":756,"prefix_kind":"country","implanted":"2024-02-18","reserved":false},"evidence":"modelled","signature":{"seed":"0000000000000003","data":"81b3429863d13a1b"}})";
 static constexpr const char* kat_home_br_1 =
-    R"({"country_code":"BR","area":"town","pets":[{"country_code":"BR","area":"town","species":"dog","kind":"dog","breed":"Mixed breed","breed_key":"mixed","second_breed":null,"cross_name":null,"fci":null,"size":"large","sex":"male","neutered":false,"birth_date":"2013-11-14","age":11,"colour":"brown","name":"Coconut","chip":{"code":"900221138117352","prefix":900,"prefix_kind":"shared","implanted":"2015-07-13","reserved":false},"evidence":"modelled","signature":{"seed":"980ec29c74c6e691","data":"85900041010d9fa6"}}],"evidence":"modelled","signature":{"seed":"0000000000000001","data":"85900041010d9fa6"}})";
-static constexpr std::uint64_t kat_pets_10000 = 0xcdee5bc12936d09aULL;
-static constexpr std::uint64_t kat_homes_10000 = 0x42893c58d4fa8472ULL;
+    R"({"country_code":"BR","area":"town","pets":[{"country_code":"BR","area":"town","species":"dog","kind":"dog","breed":"Mixed breed","breed_key":"mixed","second_breed":null,"cross_name":null,"fci":null,"size":"large","sex":"male","neutered":false,"birth_date":"2013-11-14","age":11,"colour":"brown","name":"Lucas","chip":{"code":"900221138117352","prefix":900,"prefix_kind":"shared","implanted":"2015-07-13","reserved":false},"evidence":"modelled","signature":{"seed":"980ec29c74c6e691","data":"81b3429863d13a1b"}}],"evidence":"modelled","signature":{"seed":"0000000000000001","data":"81b3429863d13a1b"}})";
+static constexpr std::uint64_t kat_pets_10000 = 0x8eecf9c33ce08c70ULL;
+static constexpr std::uint64_t kat_homes_10000 = 0x8ee0931222dfea1cULL;
 
 static std::uint64_t fnv(std::uint64_t h, const std::string& text)
 {
@@ -728,18 +763,33 @@ TEST_CASE("extend overrides rows and reloading drops the layers", "[extend]")
     REQUIRE(labs > 150);
     REQUIRE(gen.get_pet(dogs, 7).signature().data == gen.data_hash());
 
-    // A new language of names.
+    // A new language of names whose weights name every animal.
     gen.extend_from_string(dasmig::pet_table::names,
-                           "language\tspecies\tname\tweight_female\tweight_male\nfr\tdog\tRex\t0\t1\nfr\tdog\tBelle\t1\t0\n",
-                           "fr.tsv");
-    pet_request fr = pet_in("FR");
-    fr.species = pet_species::dog;
-    fr.language = "fr";
+                           "language\tspecies\tname\tweight_female\tweight_male\nit\tdog\tRex\t0\t1\nit\tdog\tBelle\t1\t0\n",
+                           "it.tsv");
+    pet_request it = pet_in("IT");
+    it.species = pet_species::dog;
+    it.language = "it";
     for (std::uint64_t s = 0; s < 20; ++s)
     {
-        const auto p = gen.get_pet(fr, s);
+        const auto p = gen.get_pet(it, s);
         REQUIRE(p.name == (p.sex == dasmig::sex::male ? "Rex" : "Belle"));
     }
+
+    // Outside English, weights are shares of the animals: what they leave is English.
+    gen.extend_from_string(dasmig::pet_table::names,
+                           "language\tspecies\tname\tweight_female\tweight_male\nnl\tdog\tBobbie\t0.3\t0.3\n",
+                           "nl.tsv");
+    pet_request nl = pet_in("NL");
+    nl.species = pet_species::dog;
+    nl.language = "nl";
+    int bobbie = 0;
+    constexpr int draws = 4000;
+    for (std::uint64_t s = 0; s < draws; ++s) bobbie += gen.get_pet(nl, s).name == "Bobbie" ? 1 : 0;
+    REQUIRE(std::abs(bobbie / double{draws} - 0.3) < 0.03);
+    // A language with dog names only names its cats in English.
+    nl.species = pet_species::cat;
+    for (std::uint64_t s = 0; s < 50; ++s) REQUIRE(gen.get_pet(nl, s).name != "Bobbie");
 
     // Reloading the base drops every layer.
     REQUIRE(gen.load(dasmig::dataset::lite));
@@ -893,5 +943,5 @@ TEST_CASE("pet batch: known answer of 10,000 items", "[batch][kat]")
     gen.for_each_pet(request, {.count = 10000, .threads = 4}, 1,
                      [&](std::uint64_t, const dasmig::pet& item)
                      { hash = dasmig::core::hash_combine(hash, dasmig::core::fnv1a64(item.to_json())); });
-    REQUIRE(hash == 0xbce58e446a5e54bbULL);
+    REQUIRE(hash == 0x7133ce2579f88320ULL);
 }

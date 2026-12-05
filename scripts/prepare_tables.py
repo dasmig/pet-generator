@@ -56,8 +56,14 @@ BREED_REGISTERS = {"CH": ("zurich",), "US": ("nyc", "seattle"), "AU": ("sa_daco"
 # give a country's named-breed mix where no register does; its classes stay modelled.
 KENNEL = {"JP": "jkc"}
 KENNEL_YEARS = 15
-NAME_REGISTERS = {"de": ("zurich",), "en": ("nyc", "seattle", "toronto", "adelaide", "sa_daco")}
-NAME_CULTURE = {"de": "german", "en": "american"}
+NAME_REGISTERS = {"de": ("zurich",), "en": ("nyc", "seattle", "toronto", "adelaide", "sa_daco"), "fr": ("laval",)}
+NAME_CULTURE = {"de": "german", "en": "american", "fr": "french", "pt": "brazilian", "es": "spanish",
+                "ru": "russian", "hi": "indian"}
+# The registers whose ranked names give a published list's rank shape: sexed, single-year
+# stocks (Zürich's names are pooled over years, Toronto's are a top 100, the Australian
+# councils' are small or top-only).
+RANK_REGISTERS = {"dog": ("laval", "nyc"), "cat": ("laval", "seattle")}
+RANK_DEPTH = 20
 # Cat crosses: a "Ragdoll Cross" is a domestic cat of the parent's coat.
 LONGHAIR_CATS = {"ragdoll", "persian", "maine_coon", "norwegian_forest_cat", "birman", "siberian",
                  "turkish_angora", "balinese", "somali", "domestic_longhair"}
@@ -314,7 +320,7 @@ def build_countries(inp, counts):
             "dogs": round(dogs), "cats": round(cats),
             "birds": round((dogs + cats) * ratio["bird"]), "small_mammals": round((dogs + cats) * ratio["small_mammal"]),
             "fish": round((dogs + cats) * ratio["fish"]), "reptiles": round((dogs + cats) * ratio["reptile"]),
-            "name_language": lang if lang in NAME_REGISTERS else "en",
+            "name_language": lang if lang in name_languages() else "en",
             "name_culture": inp.company[code]["culture"] if code in inp.company else "american",
             "subregion": inp.cov[code]["subregion"],
             "dog_evidence": evidence(p["dog_evidence"]), "cat_evidence": evidence(p["cat_evidence"]),
@@ -839,12 +845,15 @@ def build_neuter(inp, life):
 
 # ----------------------------------------------------------------------------------- names
 
+# What registers write where an owner gave no name.
+NAME_PLACEHOLDERS = {"unknown", "unknowed", "unknow", "none", "name", "not", "tbd", "no name", "noname",
+                     "na", "nn", "dog", "cat", "puppy", "kitten", "test", "inconnu", "aucun"}
 NAME_OK = re.compile(r"^[^\W\d_]+(?:[ '\-][^\W\d_]+)?$")
 
 
 def clean_name(name):
     name = unicodedata.normalize("NFC", name).strip().strip("'\".")
-    if not NAME_OK.match(name) or not 2 <= len(name) <= 15:
+    if not NAME_OK.match(name) or not 2 <= len(name) <= 15 or name.lower() in NAME_PLACEHOLDERS:
         return None
     if name.isupper() or name.islower():
         name = "-".join(p.capitalize() for p in name.split("-"))
@@ -863,46 +872,147 @@ def given_names(culture):
     return out
 
 
-def build_names(inp, tier):
-    rows = []
-    for lang, regs in NAME_REGISTERS.items():
-        human = given_names(NAME_CULTURE[lang])
-        for sp in ("dog", "cat"):
-            sexed = defaultdict(lambda: [0, 0])
-            unsexed = Counter()
-            sources = set()
-            for reg in regs:
-                e = inp.registers[reg]["species"].get(sp)
-                if not e or "names" not in e:
-                    continue
-                sources.add(reg)
-                for sex, names in e["names"].items():
+def name_languages():
+    return set(NAME_REGISTERS) | {r["language"] for r in read_tsv(CURATED / "name_lists.tsv")}
+
+
+def register_names(inp, reg, species, sex=None):
+    """A register's names for a species, cleaned: all sexes, or one."""
+    out = Counter()
+    for s, names in inp.registers[reg]["species"].get(species, {}).get("names", {}).items():
+        if sex is None or s == sex:
+            for raw, n in names.items():
+                name = clean_name(raw)
+                if name:
+                    out[name] += n
+    return out
+
+
+def rank_shape(inp, species, sex=None):
+    """The share of animals the r-th commonest name holds (r = 1 to RANK_DEPTH), averaged over
+    RANK_REGISTERS; over both sexes, or within one."""
+    shapes = []
+    for reg in RANK_REGISTERS[species]:
+        c = register_names(inp, reg, species, sex)
+        total = sum(c.values())
+        if sex is not None and not any(s == sex for s in inp.registers[reg]["species"][species]["names"]):
+            continue
+        if total:
+            shapes.append([n / total for _, n in c.most_common(RANK_DEPTH)])
+    return [sum(s[r] for s in shapes) / len(shapes) for r in range(RANK_DEPTH)]
+
+
+def sex_ratios(inp):
+    """Each name's female share over every register's sexed counts, all species: for splitting a
+    register's unsexed counts (Seattle's, Toronto's) where the species' own counts are missing."""
+    counts = defaultdict(lambda: [0, 0])
+    for r in inp.registers.values():
+        for e in r["species"].values():
+            for sex, names in e.get("names", {}).items():
+                if sex in ("female", "male"):
                     for raw, n in names.items():
                         name = clean_name(raw)
-                        if not name:
-                            continue
-                        if sex == "female":
-                            sexed[name][0] += n
-                        elif sex == "male":
-                            sexed[name][1] += n
-                        else:
-                            unsexed[name] += n
-            # an unsexed count is split by the name's own sex ratio, else evenly
-            totals = {}
-            for name in set(sexed) | set(unsexed):
-                f, m = sexed.get(name, [0, 0])
-                share = f / (f + m) if f + m else 0.5
-                u = unsexed.get(name, 0)
-                totals[name] = (f + u * share, m + u * (1 - share))
-            # only names held by enough animals ship; their weights are normalised among them
-            totals = {k: v for k, v in totals.items() if v[0] + v[1] >= NAME_MIN[tier]}
-            sf = sum(f for f, _ in totals.values())
-            sm = sum(m for _, m in totals.values())
-            for name, (f, m) in sorted(totals.items()):
-                rows.append({"language": lang, "species": sp, "name": name,
-                             "weight_female": f / sf if sf else 0, "weight_male": m / sm if sm else 0,
-                             "human": name.lower() in human,
-                             "source": ", ".join(sorted(sources))})
+                        if name:
+                            counts[name][sex == "male"] += n
+    return {k: f / (f + m) for k, (f, m) in counts.items() if f + m}
+
+
+def register_totals(inp, regs, sp, ratios):
+    """A language's registers' animals per name, (female, male): an unsexed count split by the
+    name's sex ratio in these registers, else over every register (sex_ratios), else evenly."""
+    sexed = defaultdict(lambda: [0, 0])
+    unsexed = Counter()
+    for reg in regs:
+        e = inp.registers[reg]["species"].get(sp)
+        for sex, names in (e or {}).get("names", {}).items():
+            for raw, n in names.items():
+                name = clean_name(raw)
+                if not name:
+                    continue
+                if sex in ("female", "male"):
+                    sexed[name][sex == "male"] += n
+                else:
+                    unsexed[name] += n
+    totals = {}
+    for name in set(sexed) | set(unsexed):
+        f, m = sexed.get(name, [0, 0])
+        share = f / (f + m) if f + m else ratios.get(name, 0.5)
+        u = unsexed.get(name, 0)
+        totals[name] = (f + u * share, m + u * (1 - share))
+    return totals
+
+
+def list_shares(inp, entries, sp, english):
+    """A published list's names as shares of each sex's animals (design 5.8, point 2): the r-th
+    name takes the share the r-th commonest name holds in the registers (rank_shape)."""
+    own = defaultdict(lambda: [0.0, 0.0])
+    shape = {None: rank_shape(inp, sp), "female": rank_shape(inp, sp, "female"),
+             "male": rank_shape(inp, sp, "male")}
+    for r in entries:
+        rank = int(r["rank"]) - 1
+        if rank >= RANK_DEPTH:
+            raise SystemExit(f"name_lists.tsv: {r['language']} {sp} {r['name']}: rank past {RANK_DEPTH}")
+        if r["scope"] == "overall":
+            w = shape[None][rank]
+            if r["sex"] == "any":
+                f, m = english.get(r["name"], (1.0, 1.0))
+                female = f / (f + m) if f + m else 0.5
+            else:
+                female = 1.0 if r["sex"] == "female" else 0.0
+            # a share of all animals; each sex is half of them
+            own[r["name"]][0] += 2 * w * female
+            own[r["name"]][1] += 2 * w * (1 - female)
+        else:
+            own[r["name"]][0 if r["scope"] == "female" else 1] += shape[r["scope"]][rank]
+    return own
+
+
+def build_names(inp, tier):
+    """English: the English registers' names held by NAME_MIN animals, normalised among them.
+    Every other language: its own names as shares of each sex's animals (a register's names held
+    by NAME_MIN animals, or a published list's); the runtime names the rest of each sex from the
+    English rows, as the registers of other languages show: most of Zürich's and Laval's animals
+    carry names the English registers also hold (design 5.8)."""
+    ratios = sex_ratios(inp)
+    english = {}
+    rows = []
+    src_en = ", ".join(sorted(NAME_REGISTERS["en"]))
+    human = given_names(NAME_CULTURE["en"])
+    for sp in ("dog", "cat"):
+        totals = {k: v for k, v in register_totals(inp, NAME_REGISTERS["en"], sp, ratios).items()
+                  if v[0] + v[1] >= NAME_MIN[tier]}
+        sf = sum(f for f, _ in totals.values())
+        sm = sum(m for _, m in totals.values())
+        english[sp] = {k: (f / sf, m / sm) for k, (f, m) in totals.items()}
+        for name, (f, m) in sorted(english[sp].items()):
+            rows.append({"language": "en", "species": sp, "name": name, "weight_female": f,
+                         "weight_male": m, "human": name.lower() in human, "source": src_en})
+
+    lists = defaultdict(list)
+    for r in read_tsv(CURATED / "name_lists.tsv"):
+        lists[(r["language"], r["species"])].append(r)
+    languages = sorted((set(NAME_REGISTERS) - {"en"}) | {k[0] for k in lists})
+    for lang in languages:
+        human = given_names(NAME_CULTURE[lang])
+        for sp in ("dog", "cat"):
+            if lang in NAME_REGISTERS:
+                totals = register_totals(inp, NAME_REGISTERS[lang], sp, ratios)
+                if not totals:
+                    continue
+                tf = sum(f for f, _ in totals.values())
+                tm = sum(m for _, m in totals.values())
+                own = {k: [f / tf, m / tm] for k, (f, m) in totals.items() if f + m >= NAME_MIN[tier]}
+                src = ", ".join(r for r in NAME_REGISTERS[lang]
+                                if inp.registers[r]["species"].get(sp, {}).get("names"))
+            else:
+                entries = lists.get((lang, sp), [])
+                own = list_shares(inp, entries, sp, english[sp])
+                src = "; ".join(sorted({r["source"].split(",")[0].split(":")[0] for r in entries}))
+            # the weights are shares of each sex's animals; the runtime names the rest from
+            # the English rows
+            for name, (f, m) in sorted(own.items()):
+                rows.append({"language": lang, "species": sp, "name": name, "weight_female": f,
+                             "weight_male": m, "human": name.lower() in human, "source": src})
     return rows
 
 
@@ -929,7 +1039,9 @@ def build_chips(inp):
         for prefix, share in sorted(mix.items()):
             kind = "country" if int(prefix) < 900 else "shared" if prefix == "900" else "manufacturer"
             rows.append({"country_code": code, "prefix": prefix, "share": share, "kind": kind,
-                         "compulsory_dog": dog, "compulsory_cat": cat, "rate_before": before,
+                         "compulsory_dog": dog, "compulsory_cat": cat,
+                         "scope": r.get("scope", "") if (dog or cat) and r.get("compulsory_dog", "") + r.get("compulsory_cat", "") else "",
+                         "rate_before": before,
                          "rate_after": after, "evidence": ev})
     return rows
 
@@ -1012,13 +1124,13 @@ def main():
                     "pet-generator neutering by age band (0: under 6 months, 0.5, 1, 2: years); measured figures, else logit-linear in log income",
                     ("country_code", "species", "sex", "age_band", "share", "evidence"), neuter)
     name_cols = ("language", "species", "name", "weight_female", "weight_male", "human", "source")
-    write_table("full", "names.tsv", f"pet-generator names: register names held by at least {NAME_MIN['full']} animals; human: in name-generator's given names",
+    write_table("full", "names.tsv", f"pet-generator names: register names held by at least {NAME_MIN['full']} animals (de: Zürich; en: New York, Seattle, Toronto, Adelaide, SA DACO; fr: Laval); es, hi, pt, ru: published lists (curated/name_lists.tsv); outside English the weights are shares of each sex's animals and the rest is named from the English rows; human: in name-generator's given names",
                 name_cols, build_names(inp, "full"), 7)
-    write_table("lite", "names.tsv", f"pet-generator names: register names held by at least {NAME_MIN['lite']} animals; human: in name-generator's given names",
+    write_table("lite", "names.tsv", f"pet-generator names: register names held by at least {NAME_MIN['lite']} animals (de: Zürich; en: New York, Seattle, Toronto, Adelaide, SA DACO; fr: Laval); es, hi, pt, ru: published lists (curated/name_lists.tsv); outside English the weights are shares of each sex's animals and the rest is named from the English rows; human: in name-generator's given names",
                 [c for c in name_cols if c != "source"], build_names(inp, "lite"), 6)
     write_all_tiers("chips.tsv",
-                    "pet-generator microchips: prefix shares and compulsory birth years (curated/chip_rules.tsv; EU Regulation 2026/1818 from 2028)",
-                    ("country_code", "prefix", "share", "kind", "compulsory_dog", "compulsory_cat",
+                    "pet-generator microchips: prefix shares and compulsory years (curated/chip_rules.tsv; EU Regulation 2026/1818 from 2028); scope: born (animals born from the year) or all (every animal from the year), empty born",
+                    ("country_code", "prefix", "share", "kind", "compulsory_dog", "compulsory_cat", "scope",
                      "rate_before", "rate_after", "evidence"), build_chips(inp))
     write_all_tiers("kinds.tsv", "pet-generator kinds within the smaller groups (curated/kinds.tsv)",
                     ("country_code", "species", "kind", "share", "lifespan", "chipped"), build_kinds())

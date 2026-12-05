@@ -1,0 +1,114 @@
+# pet-generator published name lists (Milestone 5, 2026-12-05), read by hand from each source as cited; for languages without an open register (design 5.8, point 2). scope: overall (one ranking over both sexes; sex gives each name's sex, any where it is both) or the sex the ranking is for. Borrowed names are written in their original spelling (Jessie, Richard), Russian names transliterated as name-generator does (BGN/PCGN: Bonya, Musya). prepare_tables.py turns ranks into weights by the registers' rank shape and gives the rest of the mass to the English registers' names.
+language	species	scope	rank	name	sex	source
+pt	dog	overall	1	Mel	female	Petlove PetCenso 2025 (1.8 million pets in Petlove's customer base), top 10 dogs as reported by UAI and Band, 2025-07
+pt	dog	overall	2	Luna	female	Petlove PetCenso 2025
+pt	dog	overall	3	Amora	female	Petlove PetCenso 2025
+pt	dog	overall	4	Thor	male	Petlove PetCenso 2025
+pt	dog	overall	5	Luke	male	Petlove PetCenso 2025
+pt	dog	overall	6	Nina	female	Petlove PetCenso 2025
+pt	dog	overall	7	Maia	female	Petlove PetCenso 2025
+pt	dog	overall	8	Meggie	female	Petlove PetCenso 2025
+pt	dog	overall	9	Pandora	female	Petlove PetCenso 2025
+pt	dog	overall	10	Theo	male	Petlove PetCenso 2025
+pt	dog	overall	11	Bob	male	Petlove PetCenso 2025: fourth male name, after Thor, Luke and Theo
+pt	dog	overall	12	Apolo	male	Petlove PetCenso 2025: fifth male name
+pt	cat	overall	1	Luna	female	Petlove PetCenso 2025, top 10 cats as reported by UAI and Band, 2025-07
+pt	cat	overall	2	Nina	female	Petlove PetCenso 2025
+pt	cat	overall	3	Mia	female	Petlove PetCenso 2025
+pt	cat	overall	4	Mel	female	Petlove PetCenso 2025
+pt	cat	overall	5	Lua	female	Petlove PetCenso 2025
+pt	cat	overall	6	Tom	male	Petlove PetCenso 2025
+pt	cat	overall	7	Amora	female	Petlove PetCenso 2025
+pt	cat	overall	8	Simba	male	Petlove PetCenso 2025
+pt	cat	overall	9	Pandora	female	Petlove PetCenso 2025
+pt	cat	overall	10	Chico	male	Petlove PetCenso 2025
+pt	cat	overall	11	Frajola	male	Petlove PetCenso 2025: fourth male name, after Tom, Simba and Chico
+pt	cat	overall	12	Theo	male	Petlove PetCenso 2025: fifth male name
+es	dog	overall	1	Coco	any	Rover, most popular dog names in Spain 2024 (Rover's database), top 20 as reported by Sopitas, 2024-11
+es	dog	overall	2	Luna	female	Rover Spain 2024
+es	dog	overall	3	Nala	female	Rover Spain 2024
+es	dog	overall	4	Kira	female	Rover Spain 2024
+es	dog	overall	5	Lola	female	Rover Spain 2024
+es	dog	overall	6	Thor	male	Rover Spain 2024
+es	dog	overall	7	Max	male	Rover Spain 2024
+es	dog	overall	8	Bimba	female	Rover Spain 2024
+es	dog	overall	9	Zeus	male	Rover Spain 2024
+es	dog	overall	10	Rocky	male	Rover Spain 2024
+es	dog	overall	11	Simba	male	Rover Spain 2024
+es	dog	overall	12	Leo	male	Rover Spain 2024
+es	dog	overall	13	Mia	female	Rover Spain 2024
+es	dog	overall	14	Bruno	male	Rover Spain 2024
+es	dog	overall	15	Toby	male	Rover Spain 2024
+es	dog	overall	16	Noa	female	Rover Spain 2024
+es	dog	overall	17	Mila	female	Rover Spain 2024
+es	dog	overall	18	Otto	male	Rover Spain 2024
+es	dog	overall	19	Bella	female	Rover Spain 2024
+es	dog	overall	20	Ares	male	Rover Spain 2024
+ru	dog	overall	1	Bonya	any	mos.ru, pets in Moscow residents' personal accounts (275,000 dogs of 577,000 pets): Bonya the most popular, then the names with over 1,000 mentions in the order printed (news item 172186073)
+ru	dog	overall	2	Archie	male	mos.ru 172186073 (Арчи)
+ru	dog	overall	3	Jessie	female	mos.ru 172186073 (Джесси)
+ru	dog	overall	4	Busya	female	mos.ru 172186073 (Буся)
+ru	dog	overall	5	Richard	male	mos.ru 172186073 (Ричард)
+ru	dog	overall	6	Mickey	male	mos.ru 172186073 (Микки)
+ru	dog	overall	7	Jack	male	mos.ru 172186073 (Джек)
+ru	dog	overall	8	Eva	female	mos.ru 172186073 (Ева)
+ru	dog	overall	9	Charlie	any	mos.ru 172186073 (Чарли)
+ru	dog	overall	10	Luna	female	mos.ru 172186073 (Луна)
+ru	dog	overall	11	Richie	male	mos.ru 172186073 (Ричи)
+ru	dog	overall	12	Molly	female	mos.ru 172186073 (Молли)
+ru	dog	overall	13	Nika	female	mos.ru 172186073 (Ника)
+ru	dog	overall	14	Lucky	any	mos.ru 172186073 (Лаки)
+ru	dog	overall	15	Barney	male	mos.ru 172186073 (Барни)
+ru	dog	overall	16	Max	male	mos.ru 172186073 (Макс)
+ru	dog	overall	17	Businka	female	mos.ru 172186073 (Бусинка)
+ru	dog	overall	18	Mia	female	mos.ru 172186073 (Мия)
+ru	dog	overall	19	Marcel	male	mos.ru 172186073 (Марсель)
+ru	dog	overall	20	Tyson	male	mos.ru 172186073 (Тайсон)
+ru	cat	overall	1	Musya	female	mos.ru, new cat patients of Moscow's state vet clinics in 2026: Musya 51, Vasya 41, Kuzya 30, Barsik 28, Busya 28 (news item 166739073)
+ru	cat	overall	2	Vasya	any	mos.ru 166739073 (Вася, counted with Василий and Василиса)
+ru	cat	overall	3	Kuzya	male	mos.ru 166739073 (Кузя)
+ru	cat	overall	4	Barsik	male	mos.ru 166739073 (Барсик)
+ru	cat	overall	5	Busya	female	mos.ru 166739073 (Буся)
+ru	cat	overall	6	Simba	male	mos.ru 144723073, frequent cat names in personal accounts, 2024 (Симба)
+ru	cat	overall	7	Sonya	female	mos.ru 144723073 (Соня)
+ru	cat	overall	8	Alisa	female	mos.ru 144723073 (Алиса)
+hi	dog	male	1	Bruno	male	Supertails, Top 20 male dog names (India, 2026), from its survey of pet parents in Bengaluru, Mumbai, Delhi and Hyderabad; sample and period not stated
+hi	dog	male	2	Simba	male	Supertails 2026
+hi	dog	male	3	Charlie	male	Supertails 2026
+hi	dog	male	4	Rocky	male	Supertails 2026
+hi	dog	male	5	Max	male	Supertails 2026
+hi	dog	male	6	Buddy	male	Supertails 2026
+hi	dog	male	7	Leo	male	Supertails 2026
+hi	dog	male	8	Arjun	male	Supertails 2026
+hi	dog	male	9	Milo	male	Supertails 2026
+hi	dog	male	10	Oscar	male	Supertails 2026
+hi	dog	male	11	Zeus	male	Supertails 2026
+hi	dog	male	12	Tiger	male	Supertails 2026
+hi	dog	male	13	Coco	male	Supertails 2026
+hi	dog	male	14	Shadow	male	Supertails 2026
+hi	dog	male	15	Moti	male	Supertails 2026
+hi	dog	male	16	Bholu	male	Supertails 2026
+hi	dog	male	17	Kalu	male	Supertails 2026
+hi	dog	male	18	Tommy	male	Supertails 2026
+hi	dog	male	19	Duke	male	Supertails 2026
+hi	dog	male	20	Casper	male	Supertails 2026
+hi	dog	female	1	Bella	female	Supertails, Top 20 female dog names (India, 2026); as above
+hi	dog	female	2	Luna	female	Supertails 2026
+hi	dog	female	3	Daisy	female	Supertails 2026
+hi	dog	female	4	Coco	female	Supertails 2026
+hi	dog	female	5	Nala	female	Supertails 2026
+hi	dog	female	6	Lily	female	Supertails 2026
+hi	dog	female	7	Ruby	female	Supertails 2026
+hi	dog	female	8	Rani	female	Supertails 2026
+hi	dog	female	9	Sona	female	Supertails 2026
+hi	dog	female	10	Mia	female	Supertails 2026
+hi	dog	female	11	Sophie	female	Supertails 2026
+hi	dog	female	12	Rosie	female	Supertails 2026
+hi	dog	female	13	Zara	female	Supertails 2026
+hi	dog	female	14	Gigi	female	Supertails 2026
+hi	dog	female	15	Mishka	female	Supertails 2026
+hi	dog	female	16	Cleo	female	Supertails 2026
+hi	dog	female	17	Penny	female	Supertails 2026
+hi	dog	female	18	Tara	female	Supertails 2026
+hi	dog	female	19	Lola	female	Supertails 2026
+hi	dog	female	20	Nisha	female	Supertails 2026

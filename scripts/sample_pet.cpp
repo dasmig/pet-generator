@@ -190,6 +190,33 @@ void sample_homes(const dasmig::ptg& g, std::uint64_t count, std::ofstream& home
 
 } // namespace
 
+// Names: per language other than English, species and sex, the drawn count of each name, over
+// ten times the count of pets (forced language, species and sex).
+void sample_names(const dasmig::ptg& g, std::uint64_t count, std::ofstream& names)
+{
+    names << "language\tspecies\tsex\tname\tcount\n";
+    for (const char* lang : {"de", "es", "fr", "hi", "pt", "ru"})
+    {
+        for (const auto sp : {pet_species::dog, pet_species::cat})
+        {
+            for (const auto sx : {dasmig::sex::female, dasmig::sex::male})
+            {
+                dasmig::pet_request r;
+                r.language = lang;
+                r.species = sp;
+                r.sex = sx;
+                std::map<std::string, double> drawn;
+                for (std::uint64_t s = 0; s < count * 10; ++s) drawn[g.get_pet(r, s).name] += 1;
+                for (const auto& [name, n] : drawn)
+                {
+                    names << lang << '\t' << dasmig::to_string(sp) << '\t'
+                          << (sx == dasmig::sex::female ? "female" : "male") << '\t' << name << '\t' << n << '\n';
+                }
+            }
+        }
+    }
+}
+
 int main(int argc, char** argv)
 {
     if (argc != 4)
@@ -211,5 +238,7 @@ int main(int argc, char** argv)
     sample_pets(g, count, pets, breeds, colours);
     std::ofstream homes{out / "homes.tsv"}, counts{out / "counts.tsv"}, joint{out / "joint.tsv"};
     sample_homes(g, count, homes, counts, joint);
+    std::ofstream names{out / "names.tsv"};
+    sample_names(g, count, names);
     return 0;
 }

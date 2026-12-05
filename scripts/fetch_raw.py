@@ -44,6 +44,7 @@ FILES = {
         "cad71142-964a-4b2d-a86c-d34b5d2a5369", "licensed-dog-and-cat-names-since-2020.csv"),
     # Adelaide, 2015: one row per registered dog (Prospect's 2016 file is on data.sa.gov.au,
     # which refuses automated downloads)
+    "registers/laval/permis-animaux.csv": "https://www.donneesquebec.ca/recherche/dataset/e302c3f1-f562-449f-975f-40eb7c9d3b01/resource/53c2d9b3-1f87-41f1-b2c6-656b12e6f631/download/permis-animaux.csv",
     "registers/adelaide/DogRegistration2015.csv": "https://s3.ap-southeast-2.amazonaws.com/dmzweb.adelaidecitycouncil.com/OpenData/Dog_Registrations/DogRegistration2015.csv",
     # Townsville: the latest extract, dogs and cats
     "registers/townsville/animal-registrations-october-2026.xlsx": GOV_AU.format(

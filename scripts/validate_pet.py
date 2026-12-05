@@ -44,7 +44,7 @@ def build_and_sample(tier, count, cxx):
                     str(ROOT / "scripts" / "sample_pet.cpp")], check=True)
     out = ROOT / "build" / f"sample_pet_{tier}"
     subprocess.run([str(exe), str(RESOURCES / tier), str(count), str(out)], check=True)
-    return {name: read_tsv(out / f"{name}.tsv") for name in ("pets", "homes", "counts", "breeds", "colours", "joint")}
+    return {name: read_tsv(out / f"{name}.tsv") for name in ("pets", "homes", "counts", "breeds", "colours", "joint", "names")}
 
 
 class Report:
@@ -191,6 +191,35 @@ def check_counts(rep, counts):
     rep.check("animals per owning household against the microdata", rows, 0.05)
 
 
+def check_names(rep, names_table, drawn):
+    """Outside English a language's weights are shares of each sex's animals and the rest is
+    named from English: each of the language's 20 commonest names, drawn with the language,
+    species and sex forced, against its share plus the English share of the rest."""
+    own = defaultdict(dict)
+    english = defaultdict(dict)
+    for r in names_table:
+        for sex in ("female", "male"):
+            w = float(r[f"weight_{sex}"])
+            (english if r["language"] == "en" else own)[(r["language"], r["species"], sex)][r["name"]] = w
+    counts = defaultdict(dict)
+    for r in drawn:
+        counts[(r["language"], r["species"], r["sex"])][r["name"]] = float(r["count"])
+    rows = []
+    for key, got in sorted(counts.items()):
+        lang, sp, sex = key
+        mine = own.get(key, {})
+        cover = min(1.0, sum(mine.values()))
+        en = english[("en", sp, sex)]
+        en_total = sum(en.values())
+        total = sum(got.values())
+        expect = {n: (w / sum(mine.values()) * cover if mine else 0.0) for n, w in mine.items()}
+        for n, w in en.items():
+            expect[n] = expect.get(n, 0.0) + (1 - cover) * w / en_total
+        for n, e in sorted(expect.items(), key=lambda x: -x[1])[:20]:
+            rows.append((f"{lang} {sp} {sex} {n}", got.get(n, 0.0) / total, e))
+    rep.check("names against names.tsv (own shares, the rest English)", rows, 0.005)
+
+
 def check_joint(rep, joint):
     """Per country and species, the slope of the drawn log-odds (each value less the dimension's
     reference) on the microdata's undamped log-odds, through the origin."""
@@ -234,7 +263,7 @@ def main():
     args = ap.parse_args()
 
     tables = {name: read_tsv(RESOURCES / args.tier / f"{name}.tsv")
-              for name in ("countries", "areas", "breed_shares", "colours")}
+              for name in ("countries", "areas", "breed_shares", "colours", "names")}
     s = build_and_sample(args.tier, args.count, args.cxx)
     pets, homes = by_country(s["pets"]), by_country(s["homes"])
     print(f"{args.tier}: {args.count:,} pets of each kind and {args.count:,} households per country, "
@@ -248,6 +277,7 @@ def main():
     check_colours(rep, tables, s["colours"], s["breeds"])
     check_counts(rep, by_country(s["counts"]))
     check_joint(rep, s["joint"])
+    check_names(rep, tables["names"], s["names"])
     if rep.failed:
         sys.exit("failed: " + "; ".join(rep.failed))
     print("validate_pet: all checks pass")

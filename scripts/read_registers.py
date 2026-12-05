@@ -244,7 +244,39 @@ def sa_daco():
     return out
 
 
-READERS = {"zurich": zurich, "nyc": nyc, "seattle": seattle, "toronto": toronto,
+def laval():
+    """Laval's active licences (Québec). Breeds are left out: the labels are French and not
+    yet in the alias table, so the register gives names, sex, birth years, neutering and chips."""
+    out = {"country": "CA", "place": "Laval", "setting": "city", "licence": "CC BY 4.0",
+           "source": "Ville de Laval, Permis pour animaux (Données Québec)"}
+    species = defaultdict(species_entry)
+    years = Counter()
+    for r in rows(REG / "laval" / "permis-animaux.csv"):
+        sp = {"Chien": "dog", "Chat": "cat"}.get(r["Animal_Type_de_permis"].strip())
+        if sp is None:
+            continue
+        sex = {"femelle": "female", "mâle": "male", "male": "male"}.get(r["Animal_Sexe"].strip().lower(), "unknown")
+        e = species[sp]
+        e["total"] += 1
+        e["sex"][sex] += 1
+        born = r["Animal_Date_de_naissance"][:4]
+        if born != "0000":
+            e["birth_years"][born] += 1
+        if sex != "unknown":
+            e["neuter"][sex][0] += r["Animal_Stérilisation"].strip() == "1"
+            e["neuter"][sex][1] += 1
+            e["chip"][sex][0] += r["Animal_Micropuce"].strip() == "1"
+            e["chip"][sex][1] += 1
+        name = r["Animal_Nom"].strip()
+        if name:
+            e["names"][sex if sex != "unknown" else "any"][name[:1].upper() + name[1:].lower()] += 1
+        years[r["Permis_Date_de_début"][:4]] += 1
+    out["year"] = int(max(years))
+    out["species"] = dict(species)
+    return out
+
+
+READERS = {"zurich": zurich, "nyc": nyc, "seattle": seattle, "toronto": toronto, "laval": laval,
            "adelaide": adelaide, "townsville": townsville, "sa_daco": sa_daco}
 
 

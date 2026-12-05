@@ -170,9 +170,23 @@ def check(tier):
             c.fail("neuter.tsv", f"{r['country_code']}: {r['share']} neutered under six months")
             break
 
-    # names: weights per language, species and sex
+    for r in t["chips.tsv"]:
+        if r.get("scope", "") not in ("", "born", "all"):
+            c.fail("chips.tsv", f"{r['country_code']}: scope {r['scope']!r} is not born or all")
+            break
+
+    # names: English weights sum to one per species and sex; another language's are shares of its
+    # animals, above 0 and at most 1, and the runtime names the rest from English
+    english = [r for r in t["names.tsv"] if r["language"] == "en"]
     for sex in ("female", "male"):
-        c.sums("names.tsv", t["names.tsv"], lambda r: (r["language"], r["species"]), f"weight_{sex}")
+        c.sums("names.tsv", english, lambda r: (r["language"], r["species"]), f"weight_{sex}")
+        totals = defaultdict(float)
+        for r in t["names.tsv"]:
+            if r["language"] != "en":
+                totals[(r["language"], r["species"])] += float(r[f"weight_{sex}"])
+        for k, total in sorted(totals.items()):
+            if not 0 < total <= 1 + TOLERANCE[c.tier]:
+                c.fail("names.tsv", f"weight_{sex} sums to {total:.4f} for {k}, outside (0, 1]")
     languages = {r["language"] for r in t["names.tsv"]}
     for r in t["countries.tsv"]:
         if r["name_language"] not in languages:

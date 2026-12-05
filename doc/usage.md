@@ -121,7 +121,7 @@ Pet *i* of a household is a pet drawn from the household seed's `split("pet").sp
 | `sex`, `neutered` | Neutered: dogs and cats, by country, sex and age band; never before eight weeks |
 | `birth_date`, `age` | Never after the reference date; uniform within the year of age |
 | `colour` | Dogs and cats, from the library's vocabulary (`black_tan`, `tabby`, `tortoiseshell`) |
-| `name` | By language, species and sex (German and English so far; other languages fall back to English) |
+| `name` | By language, species and sex: English, German, French, Portuguese, Spanish, Russian and Hindi; other languages use English |
 | `chip` | `microchip`: the 15-digit ISO 11784 `code`, its `prefix` and `prefix_kind` (`country`, `manufacturer`, `shared`, `test`), the `implanted` date and `reserved` |
 | `evidence` | The weakest evidence of the data drawn from |
 
@@ -161,17 +161,19 @@ gen.extend("mods/");
 // One table from a file named as the table.
 gen.extend("mods/names.tsv");
 
-// One table from text, for example from a WebAssembly host.
+// One table from text, for example from a WebAssembly host: Italian dog names,
+// a fifth of each sex named Bella or Rocky; the rest take English names.
 gen.extend_from_string(dasmig::pet_table::names,
                        "language\tspecies\tname\tweight_female\tweight_male\n"
-                       "fr\tdog\tRex\t0\t1\nfr\tdog\tBelle\t1\t0\n",
-                       "french-names");
+                       "it\tdog\tRocky\t0\t0.2\nit\tdog\tBella\t0.2\t0\n",
+                       "italian-names");
 
 // Remove rows: a layer needs only the key and a disabled column.
 gen.extend_from_string(dasmig::pet_table::crosses, "species\tbreed_a\tbreed_b\tdisabled\ndog\tbeagle\tpug\t1\n", "cleanup");
 ```
 
 - Every value in a layer is checked before anything changes, and so is the fit of the tables together (every country with its areas, counts, neutering, chips and breed shares; every breed share a known breed of its species). A bad row throws `dasmig::core::tsv_error` with the file, line and column; tables that no longer fit throw `std::invalid_argument`. Either way the data stays as it was.
+- In `names.tsv`, English weights are relative. Another language's are shares of each sex's animals: a sex whose weights sum to 0.2 takes English names for the other 80% of its animals, and weights summing to 1 or more name every animal from the language's own rows. A language without names for a species names that species in English.
 - `layers(table)` lists what is loaded per table.
 - `load(...)` replaces the base and drops every layer.
 

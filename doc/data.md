@@ -29,8 +29,8 @@ All TSV with a first-line `#` comment naming the source, keyed and layerable.
 | `colours.tsv` | `species`, `breed_key`, `colour` | `share`, `female_share` | Zürich's register for breeds with at least 50 dogs, else the standard's colours |
 | `life.tsv` | `species`, `size`, `age` | `survival` | VetCompass (Teng et al. 2022 for dogs, 2024 for cats) |
 | `neuter.tsv` | `country_code`, `species`, `sex`, `age_band` | `share` | ten measured countries, else logit-linear in log income |
-| `names.tsv` | `language`, `species`, `name` | `weight_female`, `weight_male`, `human` | registers; `human` where the name is in name-generator's given names |
-| `chips.tsv` | `country_code`, `prefix` | share, kind, compulsory years, compliance before and after | curated from the national rules and EU Regulation 2026/1818 |
+| `names.tsv` | `language`, `species`, `name` | `weight_female`, `weight_male`, `human` | registers (English: New York, Seattle, Toronto, Adelaide, South Australia; German: Zürich; French: Laval); published lists for Portuguese, Spanish, Russian and Hindi (`scripts/curated/name_lists.tsv`); `human` where the name is in name-generator's given names. Outside English the weights are shares of each sex's animals and the rest is named in English |
+| `chips.tsv` | `country_code`, `prefix` | share, kind, compulsory years, `scope` (`born`: animals born from the year; `all`: every animal from it), compliance before and after | curated from the national rules and EU Regulation 2026/1818 |
 | `kinds.tsv` | `country_code` (or `world`), `species`, `kind` | share, lifespan, chipped | curated |
 | `model.tsv` (`full` only) | `target`, `term` | coefficient, standard error, leave-one-out error | the country model's fit; the runtime does not read it |
 
@@ -48,9 +48,9 @@ All TSV with a first-line `#` comment naming the source, keyed and layerable.
 
 **Colour.** By breed from `colours.tsv`, weighted by the share and the sex's part of it (`female_share`), so a tortoiseshell cat is almost always female. Mixed dogs and domestic cats use the registers' mixed rows; a breed's standard colours take the sex tie from them.
 
-**Name.** By language, species and sex, falling back to names for any species and then to English. A household's pets get distinct names.
+**Name.** By language, species and sex. English names come from the English-speaking registers. Another language's names are shares of its animals: a register's names held by enough animals (Zürich for German, Laval for French), or a published top list's, each name taking the share the same rank holds in the registers. The rest of the language's animals are named from the English rows, since most animals in Zürich and Laval (69% to 78% of dogs) carry names the English registers also hold. A country uses its main language where names exist for it, else English. A household's pets get distinct names.
 
-**Microchip.** Whether a pet is chipped follows the country's rule: an animal born in or after the compulsory year (or any animal, where the rule's year is 0) is chipped at the rule's compliance rate between 8 and 16 weeks of age; the rest at the earlier rate, any time up to the reference date. The prefix is drawn from the country's shares (an ISO 3166 numeric code, a manufacturer code, or 900 and a three-digit sub-code), the 12 digits uniformly, up to the ISO 11784 maximum of 274,877,906,943.
+**Microchip.** Whether a pet is chipped follows the country's rule, once in force at the reference date: a rule for animals born from its year (Japan's of 2022, for animals sold by breeders and shops), or for every animal from its year (England's of 2016 for dogs and 2024 for cats, Turkey's of 2022, Switzerland's of 2007). A covered animal is chipped at the rule's compliance rate, at 8 to 16 weeks of age, or by the end of the rule's first year if it was born before a rule for every animal; the rest at the earlier rate, any time up to the reference date. The prefix is drawn from the country's shares (an ISO 3166 numeric code, a manufacturer code, or 900 and a three-digit sub-code), the 12 digits uniformly, up to the ISO 11784 maximum of 274,877,906,943.
 
 ## Validation
 
@@ -65,10 +65,11 @@ All TSV with a first-line `#` comment naming the source, keyed and layerable.
 | Top 20 breeds per measured country | 0.01 | 120 compared, largest 0.005 |
 | Zürich's mean dog age | 0.5 years | 5.77 against 6.13 |
 | Zürich's dogs over 10 | 0.02 | **0.147 against 0.168: fails** |
-| Female share against six registers | 0.03, a third may miss | none beyond |
+| Female share against eight registers | 0.03, a third may miss | one beyond: Laval's dogs, 0.455 against 0.494 |
 | Colours of Zürich's 20 commonest breeds and mixed dogs | 0.03 | 233 compared, none beyond |
 | Dogs and cats per owning household, BR and US microdata | 0.05 | largest 0.043 (US cats 1.79 against 1.74) |
 | Brazil's and the US's joint structure: slope of the drawn log-odds on the measured | 0.5 ± 0.2 | 0.37 to 0.47 |
+| Names: each language's 20 commonest per species and sex against its share plus English for the rest | 0.005 | 480 compared, largest gap 0.001 |
 
 ## Known Limitations
 
@@ -77,7 +78,8 @@ All TSV with a first-line `#` comment naming the source, keyed and layerable.
 - **Mexico's joint check is not run.** ENBIARE's microdata were not read, so the household odds rest on Brazil and the US only.
 - **The breed mix is borrowed for 195 countries.** Brazil comes out 87% mixed dogs. Crosses are pooled over the world.
 - **Sex is 50/50.** The registers range from 46.6% to 52.4% female and disagree on the direction.
-- **Names exist in German and English only**, with English as the fallback. The other languages are Milestone 5's.
+- **Names come from seven languages.** English, German and French from registers; Portuguese, Spanish, Russian and Hindi from published top lists (Petlove, Rover, mos.ru, Supertails, whose method is not stated), with the rest of their animals named in English. Chinese, Arabic, Indonesian, Swahili and the other languages have no register or list found, and use English names. French comes from Québec, so it lacks France's custom of naming pedigree dogs by the letter of their birth year.
+- **Human names are not drawn as such.** The registers show pets rarely carry the commonest human names (Marie, Michael and Thomas hold 0 to 1 animals each in Laval and Zürich), so name-generator's given names, weighted by how many people hold them, would give the wrong names; the `human` column only marks the overlap.
 - **A chip number may belong to a real animal** in a real country's or manufacturer's range. Use `safe` for anything shown to people.
 
 ## Rebuilding the Data

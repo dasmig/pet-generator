@@ -73,7 +73,7 @@ enum class pet_table : std::uint8_t
     colours,        ///< `colours.tsv`: colours per breed, with the female share.
     life,           ///< `life.tsv`: survival by age.
     neuter,         ///< `neuter.tsv`: neutered share by country, species, sex and age band.
-    names,          ///< `names.tsv`: names by language, species and sex.
+    names,          ///< `names.tsv`: names by language, species and sex; outside English the weights are shares of the animals and the rest take English names.
     chips,          ///< `chips.tsv`: microchip prefixes and compulsory birth years.
     kinds           ///< `kinds.tsv`: kinds within the smaller groups.
 };
@@ -139,7 +139,7 @@ struct pet_request
     std::optional<std::string> breed{};              ///< A breed key, `"mixed"` or `"cross"`; implies the species.
     std::optional<sex> sex{};                        ///< Unset: drawn.
     std::optional<std::uint8_t> age{};               ///< Whole years; must be within the species' life table.
-    std::optional<std::string> language{};           ///< Names' language (`"en"`, `"de"`); unset: the country's.
+    std::optional<std::string> language{};           ///< Names' language (`"en"`, `"de"`, `"fr"`, `"pt"`, `"es"`, `"ru"`, `"hi"`); unset: the country's, else English.
     std::chrono::year_month_day reference_date{default_reference_date}; ///< No pet is born or chipped after it.
     bool safe{false};     ///< The chip carries the test code 999, which no animal may hold.
     bool weighted{true};  ///< False: countries are drawn uniformly, the rest still by the data.
@@ -524,6 +524,8 @@ inline constexpr std::array<std::string_view, 3> children_values{"0", "1", "2+"}
 inline constexpr std::array<std::string_view, 5> age_values{"16-29", "30-44", "45-59", "60-74", "75+"};
 inline constexpr std::array<std::string_view, 2> dog_values{"0", "1"};
 inline constexpr std::array<std::string_view, 3> prefix_kinds{"country", "manufacturer", "shared"};
+// What a compulsory year covers: animals born from it, or every animal from it.
+inline constexpr std::array<std::string_view, 2> rule_scopes{"born", "all"};
 
 // Weakest last: a field typed from a report is weaker than a measured one
 // and stronger than a prediction.
@@ -677,6 +679,9 @@ struct name_pool
 {
     std::vector<name_entry> names;
     std::array<cdf, 2> by_sex; // [male, female]
+    // The share of each sex named from this pool; the rest takes English
+    // names (a language's weights are shares of its animals, section 5.8).
+    std::array<double, 2> own{1.0, 1.0};
 };
 
 struct language_names
@@ -750,7 +755,8 @@ struct country_model
     evidence_level neuter_evidence{};
 
     std::vector<chip_prefix> prefixes;
-    std::array<std::optional<int>, 2> compulsory{}; // dog, cat: first birth year covered, 0: every animal
+    std::array<std::optional<int>, 2> compulsory{}; // dog, cat: the rule's year, 0: every animal
+    bool rule_all{false};                           // the rule covers every animal from its year, not only those born from it
     double rate_before{0.0};
     std::optional<double> rate_after;
 
@@ -1435,7 +1441,7 @@ class ptg
         case table::chips:
             return {.key = {"country_code", "prefix"},
                     .required = {"share", "kind"},
-                    .optional = {"compulsory_dog", "compulsory_cat", "rate_before", "rate_after", "evidence", "source"}};
+                    .optional = {"compulsory_dog", "compulsory_cat", "scope", "rate_before", "rate_after", "evidence", "source"}};
         case table::kinds:
             return {.key = {"country_code", "species", "kind"}, .required = {"share", "lifespan"}, .optional = {"chipped", "source"}};
         }
@@ -1568,6 +1574,7 @@ class ptg
         {
             if (row.has(c) && row.get<int>(c) < 0) throw row.error(c, "must be 0 or a year");
         }
+        if (row.has("scope")) (void)key_index_(row, "scope", petgen_detail::rule_scopes);
         if (row.has("rate_before")) (void)probability_(row, "rate_before");
         if (row.has("rate_after")) (void)probability_(row, "rate_after");
         check_evidence_(row, "evidence");
@@ -1953,12 +1960,16 @@ class ptg
         }
         for (auto& [code, lang] : m.names)
         {
-            // Without rows of its own, `any` (the smaller groups) takes the dogs' and cats' names.
+            // Without rows of its own, `any` (the smaller groups) takes the dogs' and
+            // cats' names, each at half its weight: shares of dogs and cats together.
             if (!lang.any_rows)
             {
                 for (std::size_t p = 0; p < 2; ++p)
                 {
-                    for (const auto& n : lang.pools.at(p).names) lang.pools.at(2).names.push_back(n);
+                    for (const auto& n : lang.pools.at(p).names)
+                    {
+                        lang.pools.at(2).names.push_back({.name = n.name, .female = n.female / 2, .male = n.male / 2});
+                    }
                 }
             }
             for (auto& pool : lang.pools)
@@ -1967,6 +1978,13 @@ class ptg
                 {
                     pool.by_sex.at(0).add(n.male);
                     pool.by_sex.at(1).add(n.female);
+                }
+                // English is the fallback and always names every animal; another
+                // language's weights are shares, and what they leave is English.
+                for (std::size_t sx = 0; sx < 2; ++sx)
+                {
+                    const auto& c = pool.by_sex.at(sx);
+                    pool.own.at(sx) = code == "en" ? 1.0 : std::min(1.0, c.cumulative.empty() ? 0.0 : c.cumulative.back());
                 }
             }
         }
@@ -2115,6 +2133,7 @@ class ptg
             // The rule columns repeat on every prefix row; the last row read wins.
             c.compulsory = {row.has("compulsory_dog") ? std::optional<int>{row.get<int>("compulsory_dog")} : std::nullopt,
                             row.has("compulsory_cat") ? std::optional<int>{row.get<int>("compulsory_cat")} : std::nullopt};
+            c.rule_all = row.has("scope") && key_index_(row, "scope", d::rule_scopes) == 1;
             c.rate_before = row.get_or<double>("rate_before", 0.0);
             c.rate_after = row.has("rate_after") ? std::optional<double>{row.get<double>("rate_after")} : std::nullopt;
             c.chip_rules = true;
@@ -2755,16 +2774,23 @@ class ptg
             const auto it = _model.names.find(c.name_language);
             lang = &(it != _model.names.end() ? it : _model.names.find("en"))->second;
         }
-        // The species' names, else the language's names of any species, else English.
-        const d::name_pool* pool = &lang->pools.at(std::min<std::size_t>(s, 2));
-        if (pool->by_sex.at(sx).empty()) pool = &lang->pools.at(2);
-        if (pool->by_sex.at(sx).empty()) pool = &_model.names.find("en")->second.pools.at(2);
+        // The species' names (or the language's names of any species, where it has
+        // rows for them and none for the species); the share of animals they leave,
+        // and a species without names, take English names.
+        const auto& english = _model.names.find("en")->second;
+        const auto group = std::min<std::size_t>(s, 2);
+        const d::name_pool* pool = &lang->pools.at(group);
+        if (pool->by_sex.at(sx).empty() && lang->any_rows) pool = &lang->pools.at(2);
+        const d::name_pool* fallback = &english.pools.at(group);
+        if (fallback->by_sex.at(sx).empty()) fallback = &english.pools.at(2);
 
         const auto stream = call.split("name");
         for (std::uint64_t attempt = 0;; ++attempt)
         {
             auto r = attempt == 0 ? stream : stream.split(attempt);
-            const auto& name = pool->names.at(pool->by_sex.at(sx).draw(r)).name;
+            const double own = pool->by_sex.at(sx).empty() ? 0.0 : pool->own.at(sx);
+            const d::name_pool* from = own < 1.0 && core::uniform01(r) >= own ? fallback : pool;
+            const auto& name = from->names.at(from->by_sex.at(sx).draw(r)).name;
             constexpr std::uint64_t attempts = 64;
             if (std::ranges::find(used, name) == used.end() || attempt + 1 >= attempts) return name;
         }
@@ -2780,12 +2806,26 @@ class ptg
         const int birth_year = static_cast<int>(out.birth_date.year());
         const int ref_year = static_cast<int>(request.reference_date.year());
         const auto rule = s < 2 ? c.compulsory.at(s) : std::nullopt;
-        const bool covered = rule && c.rate_after && (*rule == 0 || (*rule <= birth_year && *rule <= ref_year));
+        // In force at the reference date, and covering the animal: every animal, or
+        // those born from the rule's year.
+        const bool covered = rule && c.rate_after &&
+                             (*rule == 0 || (*rule <= ref_year && (c.rule_all || *rule <= birth_year)));
         const double p = covered ? *c.rate_after : c.rate_before;
         if (!core::bernoulli(r, p) || days_old < d::min_procedure_days) return;
 
         const auto birth = std::chrono::sys_days{out.birth_date};
-        const int latest = covered ? std::min(d::compulsory_chip_days, days_old) : days_old;
+        // Covered: as a puppy or kitten (8 to 16 weeks); an animal born before a rule
+        // for every animal, by the end of the rule's first year.
+        int latest = days_old;
+        if (covered && c.rule_all && *rule > birth_year)
+        {
+            const auto rule_end = std::chrono::sys_days{std::chrono::year{*rule} / 12 / 31};
+            latest = std::min(days_old, static_cast<int>((rule_end - birth).count()));
+        }
+        else if (covered)
+        {
+            latest = std::min(d::compulsory_chip_days, days_old);
+        }
         const auto implanted = birth + days{core::uniform_int(r, d::min_procedure_days, latest)};
         const auto& prefix = c.prefixes.at(d::pick_by(r, c.prefixes.size(), [&](std::size_t i) { return c.prefixes.at(i).share; }));
         const bool shared = !request.safe && prefix.kind == 2;
