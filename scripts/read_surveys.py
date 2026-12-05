@@ -237,8 +237,23 @@ def counts(homes, species):
     return {k: out[k] / total for k in ("1", "2", "3", "4plus")}
 
 
+def shares(homes, dwellings):
+    """Each dimension's weighted share of households per value: the mix the runtime centres the
+    odds on, so a given dwelling, size, children or age moves the rate around the area's own."""
+    out = {}
+    total = sum(h["weight"] for h in homes)
+    for h in homes:
+        values = {"dwelling": h["dwelling"], "size": size_band(h["members"]),
+                  "children": children_band(h["children"]), "age": age_band(h["age"])}
+        for dim, value in values.items():
+            d = out.setdefault(dim, {})
+            d[value] = d.get(value, 0.0) + h["weight"] / total
+    out["dwelling"] = {k: out["dwelling"].get(k, 0.0) for k in dwellings}
+    return out
+
+
 def summarise(source, homes, dwellings, areas, species_list, counted):
-    result = {"households": len(homes), "species": {}}
+    result = {"households": len(homes), "shares": shares(homes, dwellings), "species": {}}
     for species in species_list:
         entry = {"rate": rates(homes, species)["all"],
                  "rate_by_area": rates(homes, species, "area"),

@@ -228,8 +228,9 @@ def mean_counts(inp):
         for sp in ("dog", "cat"):
             if code in inp.odds and sp in inp.odds[code]["species"] and "counts" in inp.odds[code]["species"][sp]:
                 e = inp.odds[code]["species"][sp]
-                out[(code, sp)] = (dist_mean(e["counts"]), e["counts"], "measured",
-                                   f"{code} household microdata")
+                dist = dict(e["counts"])
+                dist["mean_4plus"] = four_plus_mean(dist, e["mean_count"])
+                out[(code, sp)] = (dist_mean(dist), dist, "measured", f"{code} household microdata")
             elif sp == "dog" and code in site_dogs:
                 m = sum(site_dogs[code]) / len(site_dogs[code])
                 out[(code, sp)] = (m, tilt(pooled[sp], m), "modelled",
@@ -241,7 +242,14 @@ def mean_counts(inp):
 
 
 def dist_mean(d):
-    return d["1"] + 2 * d["2"] + 3 * d["3"] + FOUR_PLUS_MEAN * d["4plus"]
+    return d["1"] + 2 * d["2"] + 3 * d["3"] + d.get("mean_4plus", FOUR_PLUS_MEAN) * d["4plus"]
+
+
+def four_plus_mean(dist, mean_count):
+    """The mean count in the 4-or-more class that gives the source's mean, where it is above
+    FOUR_PLUS_MEAN; a source below it records '4 or more' as 4 (AHS), so FOUR_PLUS_MEAN stands."""
+    own = (mean_count - dist["1"] - 2 * dist["2"] - 3 * dist["3"]) / dist["4plus"] if dist["4plus"] else 0.0
+    return round(max(own, FOUR_PLUS_MEAN), 2)
 
 
 def tilt(dist, target):
@@ -608,10 +616,39 @@ def build_odds(inp):
                         collected[(dim, value)].append(sum(w * x for w, x in zip(weights, lo)) / sum(weights))
         if target == "dog":
             collected = {k: v for k, v in collected.items() if k[0] != "dog"}
+        mix = household_mix(inp, br_dwelling)
         for (dim, value), xs in sorted(collected.items()):
             rows.append({"species": target, "dimension": dim, "value": value,
-                         "log_odds": DAMPING * sum(xs) / len(xs)})
+                         "log_odds": DAMPING * sum(xs) / len(xs),
+                         "share": mix.get(dim, {}).get(value, "")})
     return rows
+
+
+def household_mix(inp, br_dwelling):
+    """The sources' household shares per dimension and value, averaged over the sources that
+    have the value and normalised per dimension; Brazil's house, flat and other are spread
+    evenly over the types they stand for. The 'dog' dimension has none: the runtime uses the
+    household's own chance of a dog."""
+    collected = defaultdict(list)
+    for src in sorted(inp.odds):
+        mix = inp.odds[src]["shares"]
+        for dim, values in mix.items():
+            if dim == "dwelling" and src == "BR":
+                for value, from_ in br_dwelling.items():
+                    n = sum(1 for f in br_dwelling.values() if f == from_)
+                    collected[(dim, value)].append(values.get(from_, 0.0) / n)
+                continue
+            for value, share in values.items():
+                collected[(dim, value)].append(share)
+    means = {k: sum(v) / len(v) for k, v in collected.items()}
+    out = defaultdict(dict)
+    for (dim, value), m in means.items():
+        out[dim][value] = m
+    for dim, values in out.items():
+        total = sum(values.values())
+        for value in values:
+            values[value] = round(values[value] / total, 4)
+    return out
 
 
 def build_counts(inp, counts):
@@ -622,7 +659,8 @@ def build_counts(inp, counts):
                 mean, dist, ev, _ = counts[(code, sp)]
                 d = dist if ev == "measured" else tilt(dist, mean)
                 rows.append({"country_code": code, "area": a, "species": sp, "n1": d["1"], "n2": d["2"],
-                             "n3": d["3"], "n4plus": d["4plus"], "evidence": ev})
+                             "n3": d["3"], "n4plus": d["4plus"],
+                             "mean_4plus": dist.get("mean_4plus", FOUR_PLUS_MEAN), "evidence": ev})
     return rows
 
 
@@ -945,11 +983,11 @@ def main():
     write_table("full", "model.tsv", "pet-generator country model (fit_model.py, decision 17); the runtime does not read it",
                 ("target", "term", "coefficient", "se", "loo_error"), build_model(inp))
     write_all_tiers("ownership_odds.tsv",
-                    f"pet-generator household odds: IBGE PNS 2019 (BR) and US Census AHS 2021 microdata, averaged, damped by {DAMPING}",
-                    ("species", "dimension", "value", "log_odds"), build_odds(inp))
+                    f"pet-generator household odds: IBGE PNS 2019 (BR) and US Census AHS 2021 microdata, averaged, damped by {DAMPING}; share: the sources' household mix the odds are centred on",
+                    ("species", "dimension", "value", "log_odds", "share"), build_odds(inp))
     write_all_tiers("counts.tsv",
-                    "pet-generator animals per owning household: PNS and AHS microdata, tilted to each country's mean",
-                    ("country_code", "area", "species", "n1", "n2", "n3", "n4plus", "evidence"),
+                    "pet-generator animals per owning household: PNS and AHS microdata, tilted to each country's mean; mean_4plus: the mean in the 4-or-more class",
+                    ("country_code", "area", "species", "n1", "n2", "n3", "n4plus", "mean_4plus", "evidence"),
                     build_counts(inp, counts))
     write_all_tiers("breeds.tsv",
                     "pet-generator breeds: curated, with the FCI nomenclature's group and country of origin (fci.be)",

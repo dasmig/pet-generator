@@ -1,1196 +1,1196 @@
-# pet-generator animals per owning household: PNS and AHS microdata, tilted to each country's mean
-country_code	area	species	n1	n2	n3	n4plus	evidence
-AD	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AD	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AD	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AD	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AD	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AD	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AF	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AF	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AF	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AF	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AF	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AF	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AL	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AL	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AL	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AL	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AL	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AL	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AU	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AU	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AU	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AU	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AU	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AU	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-AZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-AZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-AZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-AZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BB	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BB	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BB	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BB	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BB	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BB	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BD	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BD	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BD	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BD	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BD	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BD	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BF	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BF	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BF	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BF	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BF	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BF	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BH	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BH	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BH	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BH	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BH	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BH	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BI	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BI	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BI	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BI	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BI	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BI	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BJ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BJ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BJ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BJ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BJ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BJ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BR	city	dog	0.5804	0.247	0.095	0.0776	measured
-BR	city	cat	0.583	0.2141	0.0847	0.1182	measured
-BR	town	dog	0.5804	0.247	0.095	0.0776	measured
-BR	town	cat	0.583	0.2141	0.0847	0.1182	measured
-BR	rural	dog	0.5804	0.247	0.095	0.0776	measured
-BR	rural	cat	0.583	0.2141	0.0847	0.1182	measured
-BS	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BS	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BS	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BS	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BS	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BS	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-BZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-BZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-BZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-BZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CD	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CD	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CD	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CD	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CD	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CD	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CF	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CF	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CF	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CF	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CF	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CF	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CH	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CH	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CH	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CH	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CH	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CH	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CI	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CI	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CI	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CI	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CI	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CI	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CL	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CL	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CL	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CL	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CL	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CL	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CU	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CU	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CU	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CU	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CU	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CU	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CV	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CV	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CV	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CV	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CV	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CV	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-CZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-CZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-CZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-CZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-DE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-DE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-DE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DJ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-DJ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DJ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-DJ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DJ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-DJ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DK	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-DK	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DK	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-DK	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DK	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-DK	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-DM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-DM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-DM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-DO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-DO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-DO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-DZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-DZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-DZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-DZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EC	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-EC	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EC	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-EC	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EC	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-EC	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-EE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-EE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-EE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-EG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-EG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-EG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-EG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ER	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ER	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ER	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ER	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ER	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ER	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ES	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ES	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ES	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ES	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ES	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ES	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ET	city	dog	0.7618	0.1926	0.0354	0.0102	modelled
-ET	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ET	town	dog	0.7618	0.1926	0.0354	0.0102	modelled
-ET	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ET	rural	dog	0.7618	0.1926	0.0354	0.0102	modelled
-ET	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FI	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-FI	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FI	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-FI	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FI	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-FI	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FJ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-FJ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FJ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-FJ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FJ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-FJ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-FM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-FM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-FM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-FR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-FR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-FR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-FR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GB	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GB	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GB	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GB	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GB	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GB	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GD	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GD	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GD	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GD	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GD	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GD	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GH	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GH	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GH	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GH	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GH	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GH	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GQ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GQ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GQ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GQ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GQ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GQ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-GY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-GY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-GY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-GY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HK	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-HK	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HK	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-HK	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HK	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-HK	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-HN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-HN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-HN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-HR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-HR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-HR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-HT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-HT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-HT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HU	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-HU	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HU	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-HU	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-HU	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-HU	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ID	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ID	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ID	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ID	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ID	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ID	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-IE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-IE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-IE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IL	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-IL	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IL	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-IL	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IL	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-IL	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-IN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-IN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-IN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IQ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-IQ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IQ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-IQ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IQ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-IQ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-IR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-IR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-IR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IS	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-IS	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IS	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-IS	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IS	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-IS	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-IT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-IT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-IT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-IT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-JM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-JM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-JM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-JO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-JO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-JO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JP	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-JP	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JP	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-JP	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-JP	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-JP	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KE	city	dog	0.3424	0.2627	0.1464	0.2485	modelled
-KE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KE	town	dog	0.3424	0.2627	0.1464	0.2485	modelled
-KE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KE	rural	dog	0.3424	0.2627	0.1464	0.2485	modelled
-KE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KH	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KH	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KH	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KH	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KH	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KH	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KI	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KI	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KI	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KI	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KI	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KI	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KP	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KP	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KP	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KP	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KP	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KP	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-KZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-KZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-KZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-KZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LB	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LB	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LB	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LB	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LB	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LB	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LC	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LC	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LC	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LC	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LC	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LC	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LI	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LI	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LI	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LI	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LI	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LI	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LK	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LK	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LK	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LK	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LK	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LK	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LS	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LS	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LS	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LS	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LS	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LS	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LU	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LU	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LU	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LU	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LU	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LU	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LV	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LV	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LV	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LV	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LV	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LV	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-LY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-LY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-LY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-LY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MC	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MC	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MC	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MC	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MC	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MC	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MD	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MD	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MD	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MD	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MD	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MD	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ME	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ME	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ME	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ME	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ME	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ME	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MH	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MH	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MH	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MH	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MH	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MH	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MK	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MK	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MK	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MK	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MK	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MK	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ML	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ML	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ML	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ML	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ML	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ML	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MU	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MU	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MU	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MU	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MU	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MU	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MV	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MV	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MV	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MV	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MV	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MV	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MX	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MX	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MX	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MX	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MX	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MX	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-MZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-MZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-MZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-MZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NI	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NI	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NI	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NI	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NI	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NI	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NL	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NL	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NL	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NL	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NL	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NL	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NP	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NP	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NP	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NP	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NP	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NP	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-NZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-NZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-NZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-NZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-OM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-OM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-OM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-OM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-OM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-OM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PH	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PH	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PH	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PH	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PH	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PH	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PK	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PK	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PK	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PK	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PK	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PK	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PL	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PL	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PL	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PL	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PL	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PL	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PS	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PS	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PS	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PS	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PS	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PS	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-PY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-PY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-PY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-PY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-QA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-QA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-QA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-QA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-QA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-QA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-RO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-RO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-RO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RS	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-RS	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RS	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-RS	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RS	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-RS	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RU	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-RU	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RU	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-RU	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RU	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-RU	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-RW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-RW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-RW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-RW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SB	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SB	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SB	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SB	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SB	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SB	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SC	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SC	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SC	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SC	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SC	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SC	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SD	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SD	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SD	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SD	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SD	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SD	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SI	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SI	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SI	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SI	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SI	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SI	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SK	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SK	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SK	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SK	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SK	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SK	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SL	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SL	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SL	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SL	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SL	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SL	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SS	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SS	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SS	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SS	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SS	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SS	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ST	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ST	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ST	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ST	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ST	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ST	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SV	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SV	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SV	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SV	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SV	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SV	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-SZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-SZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-SZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-SZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TD	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TD	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TD	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TD	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TD	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TD	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TH	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TH	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TH	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TH	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TH	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TH	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TJ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TJ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TJ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TJ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TJ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TJ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TL	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TL	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TL	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TL	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TL	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TL	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TM	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TM	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TM	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TO	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TO	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TO	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TO	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TO	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TO	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TR	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TR	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TR	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TR	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TR	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TR	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TT	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TT	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TT	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TT	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TT	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TT	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TV	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TV	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TV	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TV	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TV	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TV	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-TW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-TW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-TW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TZ	city	dog	0.3815	0.2706	0.1393	0.2085	modelled
-TZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TZ	town	dog	0.3815	0.2706	0.1393	0.2085	modelled
-TZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-TZ	rural	dog	0.3815	0.2706	0.1393	0.2085	modelled
-TZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-UA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-UA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-UA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UG	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-UG	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UG	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-UG	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UG	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-UG	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-US	city	dog	0.6128	0.2768	0.072	0.0384	measured
-US	city	cat	0.5026	0.335	0.0791	0.0832	measured
-US	town	dog	0.6128	0.2768	0.072	0.0384	measured
-US	town	cat	0.5026	0.335	0.0791	0.0832	measured
-US	rural	dog	0.6128	0.2768	0.072	0.0384	measured
-US	rural	cat	0.5026	0.335	0.0791	0.0832	measured
-UY	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-UY	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UY	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-UY	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UY	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-UY	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UZ	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-UZ	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UZ	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-UZ	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-UZ	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-UZ	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-VA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-VA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-VA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VC	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-VC	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VC	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-VC	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VC	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-VC	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-VE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-VE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-VE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VN	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-VN	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VN	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-VN	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VN	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-VN	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VU	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-VU	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VU	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-VU	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-VU	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-VU	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-WS	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-WS	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-WS	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-WS	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-WS	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-WS	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-XK	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-XK	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-XK	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-XK	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-XK	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-XK	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-YE	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-YE	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-YE	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-YE	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-YE	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-YE	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZA	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ZA	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZA	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ZA	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZA	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ZA	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZM	city	dog	0.3153	0.2555	0.1504	0.2788	modelled
-ZM	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZM	town	dog	0.3153	0.2555	0.1504	0.2788	modelled
-ZM	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZM	rural	dog	0.3153	0.2555	0.1504	0.2788	modelled
-ZM	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZW	city	dog	0.5966	0.2619	0.0835	0.058	modelled
-ZW	city	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZW	town	dog	0.5966	0.2619	0.0835	0.058	modelled
-ZW	town	cat	0.5428	0.2745	0.0819	0.1007	modelled
-ZW	rural	dog	0.5966	0.2619	0.0835	0.058	modelled
-ZW	rural	cat	0.5428	0.2745	0.0819	0.1007	modelled
+# pet-generator animals per owning household: PNS and AHS microdata, tilted to each country's mean; mean_4plus: the mean in the 4-or-more class
+country_code	area	species	n1	n2	n3	n4plus	mean_4plus	evidence
+AD	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AD	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AD	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AD	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AD	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AD	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AF	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AF	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AF	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AF	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AF	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AF	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AL	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AL	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AL	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AL	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AL	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AL	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AU	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AU	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AU	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AU	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AU	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AU	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+AZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+AZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BB	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BB	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BB	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BB	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BB	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BB	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BD	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BD	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BD	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BD	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BD	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BD	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BF	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BF	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BF	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BF	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BF	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BF	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BH	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BH	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BH	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BH	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BH	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BH	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BI	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BI	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BI	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BI	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BI	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BI	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BJ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BJ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BJ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BJ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BJ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BJ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BR	city	dog	0.5804	0.247	0.095	0.0776	5.22	measured
+BR	city	cat	0.583	0.2141	0.0847	0.1182	6.17	measured
+BR	town	dog	0.5804	0.247	0.095	0.0776	5.22	measured
+BR	town	cat	0.583	0.2141	0.0847	0.1182	6.17	measured
+BR	rural	dog	0.5804	0.247	0.095	0.0776	5.22	measured
+BR	rural	cat	0.583	0.2141	0.0847	0.1182	6.17	measured
+BS	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BS	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BS	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BS	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BS	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BS	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+BZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+BZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CD	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CD	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CD	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CD	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CD	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CD	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CF	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CF	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CF	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CF	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CF	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CF	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CH	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CH	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CH	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CH	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CH	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CH	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CI	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CI	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CI	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CI	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CI	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CI	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CL	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CL	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CL	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CL	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CL	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CL	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CU	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CU	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CU	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CU	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CU	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CU	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CV	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CV	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CV	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CV	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CV	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CV	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+CZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+CZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DJ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DJ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DJ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DJ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DJ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DJ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DK	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DK	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DK	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DK	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DK	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DK	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+DZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+DZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EC	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EC	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EC	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EC	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EC	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EC	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+EG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+EG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ER	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ER	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ER	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ER	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ER	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ER	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ES	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ES	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ES	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ES	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ES	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ES	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ET	city	dog	0.7618	0.1926	0.0354	0.0102	4.6	modelled
+ET	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ET	town	dog	0.7618	0.1926	0.0354	0.0102	4.6	modelled
+ET	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ET	rural	dog	0.7618	0.1926	0.0354	0.0102	4.6	modelled
+ET	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FI	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FI	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FI	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FI	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FI	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FI	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FJ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FJ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FJ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FJ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FJ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FJ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+FR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+FR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GB	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GB	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GB	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GB	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GB	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GB	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GD	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GD	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GD	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GD	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GD	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GD	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GH	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GH	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GH	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GH	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GH	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GH	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GQ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GQ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GQ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GQ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GQ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GQ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+GY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+GY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HK	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HK	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HK	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HK	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HK	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HK	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HU	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HU	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HU	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HU	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+HU	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+HU	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ID	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ID	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ID	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ID	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ID	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ID	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IL	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IL	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IL	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IL	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IL	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IL	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IQ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IQ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IQ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IQ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IQ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IQ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IS	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IS	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IS	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IS	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IS	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IS	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+IT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+IT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JP	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JP	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JP	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JP	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+JP	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+JP	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KE	city	dog	0.3424	0.2627	0.1464	0.2485	4.6	modelled
+KE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KE	town	dog	0.3424	0.2627	0.1464	0.2485	4.6	modelled
+KE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KE	rural	dog	0.3424	0.2627	0.1464	0.2485	4.6	modelled
+KE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KH	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KH	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KH	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KH	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KH	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KH	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KI	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KI	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KI	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KI	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KI	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KI	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KP	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KP	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KP	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KP	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KP	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KP	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+KZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+KZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LB	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LB	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LB	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LB	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LB	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LB	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LC	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LC	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LC	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LC	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LC	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LC	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LI	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LI	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LI	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LI	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LI	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LI	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LK	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LK	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LK	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LK	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LK	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LK	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LS	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LS	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LS	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LS	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LS	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LS	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LU	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LU	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LU	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LU	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LU	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LU	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LV	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LV	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LV	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LV	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LV	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LV	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+LY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+LY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MC	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MC	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MC	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MC	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MC	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MC	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MD	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MD	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MD	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MD	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MD	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MD	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ME	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ME	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ME	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ME	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ME	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ME	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MH	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MH	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MH	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MH	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MH	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MH	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MK	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MK	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MK	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MK	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MK	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MK	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ML	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ML	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ML	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ML	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ML	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ML	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MU	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MU	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MU	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MU	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MU	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MU	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MV	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MV	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MV	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MV	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MV	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MV	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MX	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MX	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MX	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MX	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MX	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MX	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+MZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+MZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NI	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NI	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NI	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NI	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NI	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NI	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NL	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NL	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NL	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NL	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NL	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NL	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NP	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NP	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NP	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NP	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NP	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NP	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+NZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+NZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+OM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+OM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+OM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+OM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+OM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+OM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PH	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PH	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PH	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PH	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PH	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PH	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PK	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PK	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PK	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PK	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PK	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PK	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PL	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PL	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PL	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PL	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PL	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PL	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PS	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PS	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PS	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PS	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PS	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PS	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+PY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+PY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+QA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+QA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+QA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+QA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+QA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+QA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RS	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RS	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RS	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RS	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RS	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RS	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RU	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RU	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RU	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RU	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RU	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RU	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+RW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+RW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SB	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SB	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SB	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SB	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SB	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SB	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SC	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SC	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SC	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SC	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SC	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SC	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SD	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SD	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SD	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SD	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SD	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SD	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SI	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SI	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SI	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SI	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SI	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SI	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SK	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SK	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SK	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SK	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SK	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SK	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SL	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SL	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SL	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SL	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SL	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SL	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SS	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SS	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SS	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SS	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SS	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SS	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ST	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ST	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ST	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ST	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ST	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ST	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SV	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SV	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SV	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SV	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SV	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SV	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+SZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+SZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TD	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TD	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TD	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TD	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TD	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TD	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TH	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TH	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TH	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TH	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TH	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TH	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TJ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TJ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TJ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TJ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TJ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TJ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TL	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TL	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TL	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TL	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TL	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TL	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TM	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TM	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TM	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TO	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TO	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TO	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TO	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TO	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TO	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TR	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TR	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TR	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TR	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TR	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TR	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TT	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TT	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TT	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TT	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TT	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TT	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TV	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TV	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TV	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TV	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TV	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TV	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+TW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TZ	city	dog	0.3815	0.2706	0.1393	0.2085	4.6	modelled
+TZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TZ	town	dog	0.3815	0.2706	0.1393	0.2085	4.6	modelled
+TZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+TZ	rural	dog	0.3815	0.2706	0.1393	0.2085	4.6	modelled
+TZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UG	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UG	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UG	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UG	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UG	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UG	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+US	city	dog	0.6128	0.2768	0.072	0.0384	4.6	measured
+US	city	cat	0.5026	0.335	0.0791	0.0832	4.6	measured
+US	town	dog	0.6128	0.2768	0.072	0.0384	4.6	measured
+US	town	cat	0.5026	0.335	0.0791	0.0832	4.6	measured
+US	rural	dog	0.6128	0.2768	0.072	0.0384	4.6	measured
+US	rural	cat	0.5026	0.335	0.0791	0.0832	4.6	measured
+UY	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UY	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UY	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UY	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UY	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UY	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UZ	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UZ	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UZ	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UZ	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+UZ	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+UZ	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VC	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VC	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VC	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VC	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VC	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VC	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VN	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VN	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VN	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VN	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VN	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VN	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VU	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VU	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VU	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VU	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+VU	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+VU	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+WS	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+WS	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+WS	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+WS	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+WS	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+WS	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+XK	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+XK	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+XK	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+XK	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+XK	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+XK	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+YE	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+YE	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+YE	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+YE	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+YE	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+YE	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZA	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ZA	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZA	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ZA	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZA	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ZA	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZM	city	dog	0.3153	0.2555	0.1504	0.2788	4.6	modelled
+ZM	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZM	town	dog	0.3153	0.2555	0.1504	0.2788	4.6	modelled
+ZM	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZM	rural	dog	0.3153	0.2555	0.1504	0.2788	4.6	modelled
+ZM	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZW	city	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ZW	city	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZW	town	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ZW	town	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
+ZW	rural	dog	0.5966	0.2619	0.0835	0.058	4.6	modelled
+ZW	rural	cat	0.5428	0.2745	0.0819	0.1007	4.6	modelled
