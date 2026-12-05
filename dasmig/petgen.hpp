@@ -137,7 +137,7 @@ struct pet_request
     std::optional<std::string> area{};               ///< `"city"`, `"town"` or `"rural"`; unset: from place_population, else drawn.
     std::optional<std::uint64_t> place_population{}; ///< The place's population (city-generator); sets `area`.
     std::optional<std::string> breed{};              ///< A breed key, `"mixed"` or `"cross"`; implies the species.
-    std::optional<sex> sex{};                        ///< Unset: drawn.
+    std::optional<dasmig::sex> sex{};                ///< Unset: drawn.
     std::optional<std::uint8_t> age{};               ///< Whole years; must be within the species' life table.
     std::optional<std::string> language{};           ///< Names' language (`"en"`, `"de"`, `"fr"`, `"pt"`, `"es"`, `"ru"`, `"hi"`); unset: the country's, else English.
     std::chrono::year_month_day reference_date{default_reference_date}; ///< No pet is born or chipped after it.
