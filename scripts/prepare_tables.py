@@ -849,11 +849,24 @@ def build_neuter(inp, life):
 NAME_PLACEHOLDERS = {"unknown", "unknowed", "unknow", "none", "name", "not", "tbd", "no name", "noname",
                      "na", "nn", "dog", "cat", "puppy", "kitten", "test", "inconnu", "aucun"}
 NAME_OK = re.compile(r"^[^\W\d_]+(?:[ '\-][^\W\d_]+)?$")
+# Breed labels entered as names: in New York's licences (2026-12-05) at least half of the dogs
+# carrying each of these names are of the breed it names (Shihtzu 100%, Poodle and Yorkie 99%,
+# Golden 70%), and the designer crosses, which New York files under one parent or as mixed.
+# Names that are also breeds' names but are given across breeds are kept: Kai 2%, Savannah,
+# Tiffany, Napoleon, Munchkin, Lacy and Brittany 0%, Boxer 46%, Chi 34%, Collie 10%.
+# Compared with the letters only, so Shih-Tzu, Shih Tzu and Shihtzu are one.
+BREED_NAMES = {"poodle", "yorkie", "shihtzu", "havanese", "shiba", "maltese", "dachshund", "pom", "frenchie",
+               "pug", "golden", "husky", "doxie", "pomeranian", "chihuahua", "schnauzer", "bichon", "beagle",
+               "corgi", "lab", "bulldog", "terrier", "sharpei", "siberian", "rottweiler", "pitbull", "labrador",
+               "morkie", "maltipoo", "shihpoo", "cavapoo", "goldendoodle", "labradoodle", "cockapoo", "cavachon",
+               "pomsky", "puggle", "schnoodle", "yorkipoo", "yorkiepoo"}
 
 
 def clean_name(name):
     name = unicodedata.normalize("NFC", name).strip().strip("'\".")
     if not NAME_OK.match(name) or not 2 <= len(name) <= 15 or name.lower() in NAME_PLACEHOLDERS:
+        return None
+    if re.sub(r"[^a-z]", "", name.lower()) in BREED_NAMES:
         return None
     if name.isupper() or name.islower():
         name = "-".join(p.capitalize() for p in name.split("-"))
