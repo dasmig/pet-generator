@@ -682,15 +682,15 @@ TEST_CASE("to_json and signature", "[json]")
 // a major version.
 // ---------------------------------------------------------------------------
 
-static constexpr std::uint64_t lite_hash = 0x81b3429863d13a1bULL;
+static constexpr std::uint64_t lite_hash = 0x425615c8aa5e1ccbULL;
 static constexpr const char* kat_pet_1 =
-    R"({"country_code":"ES","area":"rural","species":"small_mammal","kind":"rabbit","breed":"","breed_key":"","second_breed":null,"cross_name":null,"fci":null,"size":null,"sex":"male","neutered":false,"birth_date":"2023-04-12","age":2,"colour":"","name":"Buddy","chip":null,"evidence":"modelled","signature":{"seed":"0000000000000001","data":"81b3429863d13a1b"}})";
+    R"({"country_code":"ES","area":"rural","species":"small_mammal","kind":"rabbit","breed":"","breed_key":"","second_breed":null,"cross_name":null,"fci":null,"size":null,"sex":"male","neutered":false,"birth_date":"2023-04-12","age":2,"colour":"","name":"Buddy","chip":null,"evidence":"modelled","signature":{"seed":"0000000000000001","data":"425615c8aa5e1ccb"}})";
 static constexpr const char* kat_pet_ch_3 =
-    R"({"country_code":"CH","area":"town","species":"dog","kind":"dog","breed":"Beagle","breed_key":"beagle","second_breed":null,"cross_name":null,"fci":161,"size":"small","sex":"male","neutered":true,"birth_date":"2023-12-02","age":1,"colour":"black_tan","name":"Simba","chip":{"code":"756161077475317","prefix":756,"prefix_kind":"country","implanted":"2024-02-18","reserved":false},"evidence":"modelled","signature":{"seed":"0000000000000003","data":"81b3429863d13a1b"}})";
+    R"({"country_code":"CH","area":"town","species":"dog","kind":"dog","breed":"Beagle","breed_key":"beagle","second_breed":null,"cross_name":null,"fci":161,"size":"small","sex":"male","neutered":true,"birth_date":"2023-12-02","age":1,"colour":"black_tan","name":"Simba","chip":{"code":"756161077475317","prefix":756,"prefix_kind":"country","implanted":"2024-02-18","reserved":false},"evidence":"modelled","signature":{"seed":"0000000000000003","data":"425615c8aa5e1ccb"}})";
 static constexpr const char* kat_home_br_1 =
-    R"({"country_code":"BR","area":"town","pets":[{"country_code":"BR","area":"town","species":"dog","kind":"dog","breed":"Mixed breed","breed_key":"mixed","second_breed":null,"cross_name":null,"fci":null,"size":"large","sex":"male","neutered":false,"birth_date":"2013-11-14","age":11,"colour":"brown","name":"Lucas","chip":{"code":"900221138117352","prefix":900,"prefix_kind":"shared","implanted":"2015-07-13","reserved":false},"evidence":"modelled","signature":{"seed":"980ec29c74c6e691","data":"81b3429863d13a1b"}}],"evidence":"modelled","signature":{"seed":"0000000000000001","data":"81b3429863d13a1b"}})";
-static constexpr std::uint64_t kat_pets_10000 = 0x8eecf9c33ce08c70ULL;
-static constexpr std::uint64_t kat_homes_10000 = 0x8ee0931222dfea1cULL;
+    R"({"country_code":"BR","area":"town","pets":[{"country_code":"BR","area":"town","species":"dog","kind":"dog","breed":"Mixed breed","breed_key":"mixed","second_breed":null,"cross_name":null,"fci":null,"size":"large","sex":"male","neutered":false,"birth_date":"2013-11-14","age":11,"colour":"brown","name":"Luca","chip":{"code":"900221138117352","prefix":900,"prefix_kind":"shared","implanted":"2015-07-13","reserved":false},"evidence":"modelled","signature":{"seed":"980ec29c74c6e691","data":"425615c8aa5e1ccb"}}],"evidence":"modelled","signature":{"seed":"0000000000000001","data":"425615c8aa5e1ccb"}})";
+static constexpr std::uint64_t kat_pets_10000 = 0x781ce9212ea6119eULL;
+static constexpr std::uint64_t kat_homes_10000 = 0x3b10a97ab852f0f4ULL;
 
 static std::uint64_t fnv(std::uint64_t h, const std::string& text)
 {
@@ -943,5 +943,5 @@ TEST_CASE("pet batch: known answer of 10,000 items", "[batch][kat]")
     gen.for_each_pet(request, {.count = 10000, .threads = 4}, 1,
                      [&](std::uint64_t, const dasmig::pet& item)
                      { hash = dasmig::core::hash_combine(hash, dasmig::core::fnv1a64(item.to_json())); });
-    REQUIRE(hash == 0x7133ce2579f88320ULL);
+    REQUIRE(hash == 0x2c02f5856f1ae2f8ULL);
 }
