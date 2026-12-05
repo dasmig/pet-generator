@@ -1,0 +1,201 @@
+# pet-generator countries: households, area mix, animals by group, the names' language and culture; see doc/data.md; sources in the full tier
+country_code	households	city	town	rural	dogs	cats	birds	small_mammals	fish	reptiles	name_language	name_culture	subregion	dog_evidence	cat_evidence	other_evidence
+AD	33173	0	0.889	0.111	14777	13621	6515	3564	2704	1352	en	spanish	Southern Europe	modelled	modelled	modelled
+AE	2310843	0.7	0.16	0.14	280048	624257	101328	50676	44953	26502	en	emirati	Western Asia	modelled	modelled	modelled
+AF	5307990	0.127	0.132	0.741	321634	1491272	203138	101592	90119	53130	en	afghan	Southern Asia	modelled	modelled	modelled
+AG	33035	0	0.243	0.757	26130	14397	3455	864	632	817	en	jamaican	Caribbean	modelled	modelled	modelled
+AL	716156	0.476	0.222	0.303	141913	371451	117766	64427	48872	24436	en	albanian	Southeast Europe	modelled	modelled	modelled
+AM	868983	0.349	0.31	0.341	392781	234749	70315	35166	31194	18391	en	x_armenian	Western Asia	modelled	modelled	modelled
+AO	7897590	0.607	0.108	0.285	4526814	3257108	872197	436198	386936	228119	pt	angolan	Middle Africa	modelled	modelled	modelled
+AR	15842374	0.69	0.234	0.076	13569129	7731997	1816017	453872	332341	429424	es	argentinian	South America	modelled	modelled	modelled
+AT	4201338	0.339	0.253	0.408	1032069	2194258	740120	404904	307146	153573	de	austrian	Central Europe	measured	measured	modelled
+AU	10798774	0.597	0.281	0.123	8665638	6612345	1711915	856152	759462	447744	en	british	Australia and New Zealand	measured	measured	modelled
+AZ	2709450	0.312	0.275	0.414	208549	731938	105383	52703	46751	27562	en	azerbaijani	Western Asia	modelled	modelled	modelled
+BA	977714	0.167	0.36	0.473	216160	507115	165919	90771	68856	34428	en	croatian	Southeast Europe	modelled	modelled	modelled
+BB	93965	0.374	0.223	0.403	74326	40953	9828	2456	1799	2324	en	jamaican	Caribbean	modelled	modelled	modelled
+BD	41021476	0.17	0.163	0.668	2955929	11524922	1622595	811482	719837	424383	en	bangladeshi	Southern Asia	modelled	modelled	modelled
+BE	5163996	0.331	0.457	0.213	2367958	2976035	1225912	670671	508748	254374	en	belgian	Western Europe	measured	measured	modelled
+BF	4065972	0.151	0.139	0.711	745783	1764751	281308	140686	124798	73575	fr	burkinabe	Western Africa	modelled	modelled	modelled
+BG	2939434	0.303	0.295	0.402	1280487	1424027	620415	339416	257470	128735	en	bulgarian	Southeast Europe	modelled	modelled	modelled
+BH	326272	0.919	0.081	0	39540	88140	14307	7155	6347	3742	en	bahraini	Western Asia	modelled	modelled	modelled
+BI	2553372	0.047	0.21	0.743	1371570	1282982	297445	148757	131957	77796	en	burundian	Eastern Africa	modelled	modelled	modelled
+BJ	2743747	0.293	0.24	0.466	952599	1190867	240178	120116	106551	62817	fr	x_francophone_africa	Western Africa	modelled	modelled	modelled
+BN	114736	0.282	0.468	0.25	12026	49179	6858	3430	3042	1794	en	bruneian	South-Eastern Asia	modelled	modelled	modelled
+BO	3247238	0.556	0.16	0.284	2781287	1573144	371235	92782	67938	87784	es	bolivian	South America	modelled	modelled	modelled
+BR	64477655	0.61	0.271	0.118	52450372	24820064	6587653	1646434	1205577	1557749	pt	brazilian	South America	measured	measured	measured
+BS	117107	0.615	0.199	0.187	92632	51039	12249	3061	2242	2896	en	jamaican	Caribbean	modelled	modelled	modelled
+BT	170815	0.148	0.286	0.566	66858	47990	12869	6436	5709	3366	en	indian	Southern Asia	modelled	modelled	modelled
+BW	670343	0.259	0.421	0.32	304094	162980	52336	26174	23218	13688	en	botswanan	Southern Africa	modelled	modelled	modelled
+BY	3892855	0.595	0.2	0.205	1670319	2082221	860833	470944	357242	178621	en	russian	Eastern Europe	modelled	modelled	modelled
+BZ	111369	0.134	0.282	0.584	97577	49741	12560	3139	2298	2970	en	jamaican	Central America	modelled	modelled	modelled
+CA	16863017	0.599	0.23	0.171	11156980	6377591	376972	373617	672043	353492	en	canadian	North America	modelled	measured	modelled
+CD	21369697	0.301	0.15	0.549	12038900	8813247	2336506	1168518	1036552	611103	fr	x_francophone_africa	Middle Africa	modelled	modelled	modelled
+CF	1157479	0.207	0.239	0.554	544033	477365	114449	57237	50773	29934	en	x_francophone_africa	Middle Africa	modelled	modelled	modelled
+CG	1455493	0.536	0.105	0.359	817587	600271	158873	79454	70481	41552	fr	x_francophone_africa	Middle Africa	modelled	modelled	modelled
+CH	4054843	0.322	0.446	0.232	796866	2263799	702117	384113	291375	145688	de	swiss	Western Europe	measured	measured	modelled
+CI	7241844	0.311	0.234	0.455	1921295	3312722	586477	293305	260181	153391	fr	x_francophone_africa	Western Africa	modelled	modelled	modelled
+CL	6647024	0.71	0.182	0.108	5475518	3471581	762781	190640	139593	180371	es	chilean	South America	modelled	modelled	modelled
+CM	5984213	0.405	0.152	0.443	2224656	2467997	525817	262968	233270	137525	fr	cameroonian	Middle Africa	modelled	modelled	modelled
+CN	416650888	0.357	0.306	0.337	104398376	109553757	23973573	11989510	10635472	6270182	en	chinese	Eastern Asia	modelled	modelled	modelled
+CO	15030372	0.605	0.183	0.212	12012117	7010865	1621795	405331	296797	383498	es	colombian	South America	modelled	modelled	modelled
+CR	1654089	0.531	0.266	0.203	1449248	765586	188825	47192	34556	44650	es	costarican	Central America	measured	measured	modelled
+CU	3597051	0.44	0.333	0.228	2827599	1567704	374719	93653	68576	88608	es	puertorican	Caribbean	modelled	modelled	modelled
+CV	83109	0.418	0.358	0.224	43418	36072	8907	4454	3951	2330	en	angolan	Western Africa	modelled	modelled	modelled
+CY	563521	0.572	0.2	0.229	243637	231391	108972	59616	45223	22611	en	cypriot	Southern Europe	modelled	modelled	modelled
+CZ	5061554	0.225	0.379	0.395	3481474	2096591	1279608	700047	531032	265516	en	czech	Central Europe	measured	measured	modelled
+DE	40927083	0.348	0.382	0.27	14075379	17689850	7286943	3986536	3024050	1512025	de	german	Western Europe	measured	measured	modelled
+DJ	181122	0.632	0.098	0.27	20170	91008	12458	6230	5527	3258	fr	djiboutian	Eastern Africa	modelled	modelled	modelled
+DK	2528491	0.306	0.345	0.349	869582	683054	356175	194856	147811	73905	en	danish	Northern Europe	measured	measured	modelled
+DM	21494	0	0.74	0.26	17001	9368	2248	562	411	532	en	jamaican	Caribbean	modelled	modelled	modelled
+DO	3485924	0.522	0.203	0.275	2757370	1519271	364603	91124	66724	86216	es	puertorican	Caribbean	modelled	modelled	modelled
+DZ	9595142	0.408	0.35	0.242	974256	4717546	637773	318959	282937	166807	en	algerian	Northern Africa	modelled	modelled	modelled
+EC	4789328	0.45	0.184	0.366	4031510	2328844	542249	135523	99235	128223	es	ecuadorian	South America	measured	measured	modelled
+EE	582977	0.393	0.263	0.344	221498	277177	114396	62584	47474	23737	en	estonian	Northern Europe	modelled	modelled	modelled
+EG	25973671	0.302	0.127	0.571	3147712	12770211	1783621	892013	791273	466498	en	egyptian	Northern Africa	modelled	modelled	modelled
+ER	789623	0.21	0.135	0.655	200439	396759	66917	33466	29686	17502	en	ethiopian	Eastern Africa	modelled	modelled	modelled
+ES	15127592	0.524	0.264	0.213	6689036	4631491	2596929	1420726	1077714	538857	es	spanish	Southern Europe	measured	measured	modelled
+ET	23605285	0.087	0.154	0.759	6321495	14284026	2308871	1154698	1024292	603875	en	ethiopian	Eastern Africa	modelled	modelled	modelled
+FI	2882819	0.262	0.345	0.393	1133075	1194118	533858	292063	221549	110774	en	finnish	Northern Europe	measured	measured	modelled
+FJ	213476	0.337	0.259	0.405	127257	94577	24857	12431	11027	6501	en	fijian	Melanesia	modelled	modelled	modelled
+FM	17362	0	0.225	0.775	12312	7692	2241	1121	994	586	en	fijian	Micronesia	modelled	modelled	modelled
+FR	30861376	0.357	0.261	0.382	10108234	17785553	6398835	3500670	2655489	1327744	fr	french	Western Europe	measured	measured	modelled
+GA	629922	0.706	0.215	0.079	310516	259791	63904	31959	28350	16714	fr	x_francophone_africa	Middle Africa	modelled	modelled	modelled
+GB	27936063	0.568	0.265	0.167	15555147	14087222	6799959	3720117	2821954	1410977	en	british	Northern Europe	measured	measured	modelled
+GD	34762	0	0.367	0.633	27497	15150	3636	909	665	860	en	jamaican	Caribbean	modelled	modelled	modelled
+GE	1169860	0.329	0.283	0.388	463638	520395	110262	55144	48916	28839	en	georgian	Western Asia	modelled	modelled	modelled
+GH	9504896	0.383	0.207	0.411	3735843	4125404	880861	440531	390779	230385	en	ghanaian	Western Africa	modelled	modelled	modelled
+GM	300212	0.471	0.179	0.35	29499	130301	17906	8955	7944	4683	en	ghanaian	Western Africa	modelled	modelled	modelled
+GN	2247877	0.256	0.129	0.615	272417	975645	139847	69939	62041	36576	fr	x_francophone_africa	Western Africa	modelled	modelled	modelled
+GQ	314862	0.67	0.045	0.284	175835	129855	34253	17130	15196	8959	es	cameroonian	Middle Africa	modelled	modelled	modelled
+GR	3714543	0.454	0.215	0.331	912487	936560	424171	232055	176029	88015	en	greek	Southern Europe	measured	measured	modelled
+GT	3758796	0.237	0.326	0.437	3293310	1678814	423896	105943	77575	100237	es	guatemalan	Central America	modelled	modelled	modelled
+GW	261572	0.302	0.165	0.533	65969	113530	20113	10059	8923	5260	pt	angolan	Western Africa	modelled	modelled	modelled
+GY	220850	0.103	0.162	0.735	189160	106992	25248	6310	4621	5970	en	jamaican	South America	modelled	modelled	modelled
+HK	2767463	1	0	0	620915	593104	136032	68032	60348	35579	en	hongkonger	Eastern Asia	modelled	modelled	modelled
+HN	2556236	0.393	0.2	0.407	2239673	1141707	288278	72048	52756	68168	es	honduran	Central America	modelled	modelled	modelled
+HR	1448027	0.281	0.269	0.45	718537	683251	321570	175924	133450	66725	en	croatian	Southeast Europe	modelled	modelled	modelled
+HT	2766208	0.246	0.31	0.444	2188074	1205597	289326	72310	52948	68415	en	haitian	Caribbean	modelled	modelled	modelled
+HU	4059363	0.281	0.345	0.374	2326783	2558751	1120741	613134	465103	232551	en	hungarian	Central Europe	measured	measured	modelled
+ID	73688804	0.365	0.229	0.406	6878700	44457847	5752317	2876812	2551919	1504493	en	indonesian	South-Eastern Asia	modelled	modelled	modelled
+IE	1942562	0.276	0.262	0.462	858952	664708	349527	191219	145052	72526	en	irish	Northern Europe	measured	measured	modelled
+IL	3025313	0.668	0.247	0.084	1000810	1116931	237295	118675	105272	62064	en	israeli	Western Asia	modelled	modelled	modelled
+IN	323628311	0.169	0.188	0.643	97520143	111905091	23466328	11735830	10410442	6137514	hi	indian	Southern Asia	modelled	modelled	modelled
+IQ	7262802	0.541	0.158	0.301	570920	1961994	283816	141940	125910	74231	en	iraqi	Western Asia	modelled	modelled	modelled
+IR	24630659	0.554	0.22	0.226	1532815	6919947	947141	473678	420183	247721	en	iranian	Southern Asia	modelled	modelled	modelled
+IS	147853	0.672	0.27	0.058	56418	59912	26686	14599	11075	5537	en	icelandic	Northern Europe	modelled	modelled	modelled
+IT	24553180	0.363	0.404	0.233	10052585	11054774	4842028	2648974	2009421	1004710	en	italian	Southern Europe	measured	measured	modelled
+JM	957812	0.379	0.215	0.406	757630	417443	100180	25038	18334	23689	en	jamaican	Caribbean	modelled	modelled	modelled
+JO	2465126	0.732	0.201	0.068	189744	665936	95880	47951	42535	25077	en	jordanian	Western Asia	modelled	modelled	modelled
+JP	55751131	0.7	0.223	0.077	8034639	8634839	1867833	934129	828633	488524	en	japanese	Eastern Asia	measured	measured	modelled
+KE	14221594	0.105	0.217	0.678	11010358	7145861	2034424	1017443	902538	532095	en	x_east_african	Eastern Africa	modelled	modelled	modelled
+KG	1733762	0.16	0.188	0.652	130610	624484	84609	42314	37535	22129	en	kazakh	Central Asia	modelled	modelled	modelled
+KH	4266447	0.14	0.271	0.589	1879527	1828712	415512	207803	184335	108675	en	cambodian	South-Eastern Asia	modelled	modelled	modelled
+KI	20464	0	0.634	0.366	14512	9066	2642	1321	1172	691	en	fijian	Micronesia	modelled	modelled	modelled
+KM	176226	0.181	0.158	0.661	18182	88548	11959	5981	5305	3128	en	djiboutian	Eastern Africa	modelled	modelled	modelled
+KN	16364	0	0.319	0.681	12944	7132	1712	428	313	405	en	jamaican	Caribbean	modelled	modelled	modelled
+KP	6603053	0.434	0.208	0.358	1611243	891884	280478	140271	124429	73358	en	korean	Eastern Asia	modelled	modelled	modelled
+KR	21863200	0.682	0.13	0.188	4153381	1338735	615398	307769	273011	160955	en	korean	Eastern Asia	measured	measured	modelled
+KW	998722	0.915	0.085	0	121034	269798	43793	21902	19428	11454	en	kuwaiti	Western Asia	modelled	modelled	modelled
+KZ	6741442	0.367	0.257	0.376	761784	2428202	357441	178761	158573	93487	ru	kazakh	Central Asia	modelled	modelled	modelled
+LA	1722297	0.074	0.329	0.597	781300	738222	170264	85151	75535	44532	en	cambodian	South-Eastern Asia	modelled	modelled	modelled
+LB	1123274	0.511	0.399	0.09	169240	303444	52965	26488	23497	13853	en	lebanese	Western Asia	modelled	modelled	modelled
+LC	63702	0	0.291	0.709	50389	27763	6663	1665	1219	1576	en	jamaican	Caribbean	modelled	modelled	modelled
+LI	18507	0	0.146	0.854	6334	8766	3464	1895	1438	719	de	austrian	Western Europe	modelled	modelled	modelled
+LK	4258937	0.082	0.122	0.795	1436807	951098	267567	133814	118702	69981	en	indian	Southern Asia	modelled	modelled	modelled
+LR	1045542	0.426	0.135	0.439	465737	453796	103035	51529	45710	26948	en	ghanaian	Western Africa	modelled	modelled	modelled
+LS	707835	0.144	0.302	0.553	321101	172095	55263	27638	24517	14454	en	southafrican	Southern Africa	modelled	modelled	modelled
+LT	1264142	0.291	0.284	0.425	501004	589655	250197	136878	103831	51915	en	lithuanian	Northern Europe	modelled	modelled	modelled
+LU	269555	0.239	0.462	0.299	98001	127675	51770	28322	21484	10742	fr	luxembourgish	Western Europe	modelled	modelled	modelled
+LV	809292	0.331	0.231	0.439	307485	365832	154459	84501	64100	32050	en	x_latvian	Northern Europe	modelled	modelled	modelled
+LY	1609625	0.54	0.339	0.121	171344	791388	107875	53950	47857	28214	en	libyan	Northern Africa	modelled	modelled	modelled
+MA	8041120	0.427	0.204	0.369	842804	4663098	616942	308541	273696	161359	en	moroccan	Northern Africa	modelled	modelled	modelled
+MC	18039	1	0	0	6795	8544	3519	1925	1460	730	fr	french	Western Europe	modelled	modelled	modelled
+MD	1082313	0.181	0.256	0.563	464392	578911	239334	130934	99322	49661	en	moldovan	Eastern Europe	modelled	modelled	modelled
+ME	189461	0.264	0.393	0.344	71984	98269	39056	21367	16208	8104	en	serbian	Southeast Europe	modelled	modelled	modelled
+MG	7344223	0.148	0.181	0.671	4281795	3690219	893273	446738	396286	233632	en	mauritian	Eastern Africa	modelled	modelled	modelled
+MH	6977	0	0.791	0.209	4947	3091	901	450	400	236	en	fijian	Micronesia	modelled	modelled	modelled
+MK	528293	0.366	0.364	0.27	161788	274012	99973	54693	41488	20744	en	serbian	Southeast Europe	modelled	modelled	modelled
+ML	2507894	0.182	0.14	0.678	258750	1088500	150961	75498	66971	39483	en	x_francophone_africa	Western Africa	modelled	modelled	modelled
+MM	12160369	0.169	0.137	0.694	5177857	5212257	1164224	582244	516488	304498	en	x_burmese	South-Eastern Asia	modelled	modelled	modelled
+MN	1033480	0.482	0.229	0.288	236952	139594	42192	21101	18718	11035	en	kazakh	Eastern Asia	modelled	modelled	modelled
+MO	223420	1	0	0	54518	30178	9490	4746	4210	2482	en	macanese	Eastern Asia	modelled	modelled	modelled
+MR	853992	0.403	0.212	0.385	78320	370658	50308	25160	22318	13158	en	moroccan	Western Africa	modelled	modelled	modelled
+MT	243326	0.683	0.269	0.048	108390	99914	47785	26142	19831	9915	en	maltese	Southern Europe	modelled	modelled	modelled
+MU	354342	0.183	0.207	0.61	154940	178045	37311	18660	16553	9759	en	mauritian	Eastern Africa	modelled	modelled	modelled
+MV	95395	0.339	0.086	0.575	5780	26801	3651	1826	1620	955	en	maldivian	Southern Asia	modelled	modelled	modelled
+MW	4901717	0.03	0.146	0.824	2311909	2462944	535028	267575	237356	139934	en	x_east_african	Eastern Africa	modelled	modelled	modelled
+MX	36372085	0.558	0.242	0.2	32999546	15917563	1051659	1042297	1874832	986154	es	mexican	North America	measured	measured	modelled
+MY	7506952	0.521	0.253	0.226	1143343	3839583	558342	279235	247699	146032	en	malaysian	South-Eastern Asia	modelled	modelled	modelled
+MZ	7362952	0.207	0.165	0.628	3123070	3699630	764491	382332	339154	199949	pt	angolan	Eastern Africa	modelled	modelled	modelled
+NA	712830	0.271	0.238	0.491	323367	173309	55653	27833	24690	14556	en	namibian	Southern Africa	modelled	modelled	modelled
+NE	4124143	0.083	0.101	0.816	411997	1789999	246736	123396	109460	64533	en	x_francophone_africa	Western Africa	modelled	modelled	modelled
+NG	49403974	0.386	0.252	0.362	10922590	21442777	3626575	1813700	1608869	948515	en	nigerian	Western Africa	modelled	modelled	modelled
+NI	1382904	0.321	0.273	0.406	1211646	617655	155956	38978	28541	36878	es	honduran	Central America	modelled	modelled	modelled
+NL	8116787	0.496	0.345	0.159	2791473	3654486	1478703	808968	613655	306828	en	dutch	Western Europe	measured	measured	modelled
+NO	2525650	0.274	0.378	0.348	703157	1410058	484772	265208	201178	100589	en	norwegian	Northern Europe	measured	measured	modelled
+NP	7830325	0.206	0.464	0.33	2821191	2199918	562621	281374	249597	147151	en	indian	Southern Asia	modelled	modelled	modelled
+NR	1866	0	1	0	1323	827	241	120	107	63	en	fijian	Micronesia	modelled	modelled	modelled
+NZ	2047962	0.544	0.296	0.16	1039713	1475312	281811	140938	125021	73707	en	british	Australia and New Zealand	measured	measured	modelled
+OM	666288	0.422	0.372	0.205	64379	179993	27382	13694	12148	7162	en	omani	Western Asia	modelled	modelled	modelled
+PA	1116698	0.481	0.181	0.339	978407	498758	125935	31475	23047	29779	es	panamanian	Central America	modelled	modelled	modelled
+PE	9927816	0.659	0.197	0.144	8405707	5900241	1219647	304823	223202	288404	es	peruvian	South America	measured	measured	modelled
+PG	2169716	0.037	0.121	0.842	1442643	961258	269360	134711	119497	70450	en	fijian	Melanesia	modelled	modelled	modelled
+PH	27237136	0.275	0.283	0.442	12578839	13636670	2937477	1469072	1303162	768284	en	filipino	South-Eastern Asia	modelled	modelled	modelled
+PK	35514622	0.203	0.192	0.605	2326469	7803135	1135033	567646	503538	296863	en	x_pakistani	Southern Asia	modelled	modelled	modelled
+PL	13166197	0.292	0.312	0.396	10565412	9484675	4599490	2516286	1908768	954384	en	polish	Central Europe	measured	measured	modelled
+PS	1083686	0.672	0.202	0.126	99385	292750	43939	21975	19493	11492	en	palestinian	Western Asia	modelled	modelled	modelled
+PT	4118634	0.375	0.332	0.293	2630558	2447762	1164967	637329	483456	241728	pt	portuguese	Southern Europe	measured	measured	modelled
+PW	2752	0	0.793	0.207	1839	1219	343	171	152	90	en	fijian	Micronesia	modelled	modelled	modelled
+PY	1578719	0.416	0.288	0.296	1328918	961001	195226	48792	35727	46164	en	uruguayan	South America	modelled	modelled	modelled
+QA	677997	0.856	0.138	0.006	98821	183156	31596	15801	14017	8264	en	qatari	Western Asia	modelled	modelled	modelled
+RO	6519189	0.312	0.236	0.452	4590838	5635558	2345935	1283413	973553	486776	en	x_romanian	Southeast Europe	measured	measured	modelled
+RS	2304485	0.355	0.306	0.339	1113335	1103971	508650	278272	211088	105544	en	serbian	Southeast Europe	modelled	modelled	modelled
+RU	56600126	0.456	0.296	0.247	27807930	34657595	14329591	7839423	5946718	2973359	ru	russian	Eastern Europe	measured	measured	modelled
+RW	3781493	0.049	0.261	0.691	2068425	1900070	444674	222388	197272	116303	en	x_east_african	Eastern Africa	modelled	modelled	modelled
+SA	7222564	0.675	0.171	0.154	603242	1951123	286219	143142	126976	74859	en	saudi	Western Asia	modelled	modelled	modelled
+SB	167360	0.235	0.078	0.687	111278	74146	20777	10391	9217	5434	en	fijian	Melanesia	modelled	modelled	modelled
+SC	32468	0	0.455	0.545	17866	16314	3830	1915	1699	1002	fr	mauritian	Eastern Africa	modelled	modelled	modelled
+SD	8771138	0.222	0.127	0.651	933683	4312416	587831	293982	260781	153745	en	sudanese	Northern Africa	modelled	modelled	modelled
+SE	4460609	0.336	0.357	0.307	1095760	1606668	619937	339155	257271	128636	en	swedish	Northern Europe	measured	measured	modelled
+SG	2071254	1	0	0	685196	503581	133204	66617	59094	34839	en	singaporean	South-Eastern Asia	modelled	modelled	modelled
+SI	884082	0.159	0.347	0.494	419876	433076	195667	107045	81201	40600	en	slovenian	Central Europe	modelled	modelled	modelled
+SK	1724144	0.151	0.39	0.459	818845	465765	294690	161219	122295	61147	en	x_slovak	Central Europe	measured	measured	modelled
+SL	1716010	0.308	0.152	0.541	244494	744799	110851	55438	49177	28993	en	ghanaian	Western Africa	modelled	modelled	modelled
+SM	12808	0	0.972	0.028	5705	5259	2515	1376	1044	522	en	italian	Southern Europe	modelled	modelled	modelled
+SN	2200386	0.386	0.172	0.442	212609	955032	130835	65433	58043	34219	en	x_francophone_africa	Western Africa	modelled	modelled	modelled
+SO	3297819	0.431	0.12	0.449	324047	1657040	221983	111017	98479	58059	en	djiboutian	Eastern Africa	modelled	modelled	modelled
+SR	159715	0.367	0.29	0.342	136797	77375	18259	4563	3342	4318	en	dutch	South America	modelled	modelled	modelled
+SS	2639949	0.11	0.107	0.783	1387812	1088763	277503	138783	123110	72580	en	sudanese	Middle Africa	modelled	modelled	modelled
+ST	51627	0.522	0.17	0.308	29592	21292	5702	2851	2529	1491	pt	angolan	Middle Africa	modelled	modelled	modelled
+SV	1538259	0.425	0.331	0.245	1347762	687042	173476	43356	31747	41021	es	salvadoran	Central America	modelled	modelled	modelled
+SY	4534513	0.427	0.294	0.279	430714	1224966	185521	92781	82303	48522	en	syrian	Western Asia	modelled	modelled	modelled
+SZ	337582	0.051	0.216	0.733	148717	82076	25861	12933	11473	6764	en	southafrican	Southern Africa	modelled	modelled	modelled
+TD	3239658	0.165	0.111	0.724	811747	1336093	240668	120361	106768	62946	en	sudanese	Middle Africa	modelled	modelled	modelled
+TG	1861034	0.288	0.156	0.556	804615	807743	180667	90354	80150	47253	fr	x_francophone_africa	Western Africa	modelled	modelled	modelled
+TH	24852694	0.37	0.258	0.372	10785725	13338035	2703094	1351854	1199182	706982	en	x_thai	South-Eastern Asia	modelled	modelled	modelled
+TJ	1861525	0.097	0.165	0.738	118895	670503	88453	44237	39241	23134	en	kazakh	Central Asia	modelled	modelled	modelled
+TL	263989	0.15	0.138	0.712	119755	113153	26098	13052	11578	6826	pt	indonesian	South-Eastern Asia	modelled	modelled	modelled
+TM	1437442	0.195	0.276	0.529	101225	517753	69357	34686	30769	18140	en	turkmen	Central Asia	modelled	modelled	modelled
+TN	3298118	0.454	0.253	0.293	334879	1621552	219220	109635	97253	57336	en	tunisian	Northern Africa	modelled	modelled	modelled
+TO	18902	0.099	0.113	0.788	15632	8374	2690	1345	1193	704	en	fijian	Polynesia	modelled	modelled	modelled
+TR	24545829	0.693	0.202	0.105	2009915	6630879	968210	484215	429530	253231	en	turkish	Western Asia	measured	measured	modelled
+TT	470022	0.291	0.248	0.46	351005	204850	47389	11844	8672	11206	en	jamaican	Caribbean	modelled	modelled	modelled
+TV	1759	0	0.654	0.345	1455	779	250	125	111	65	en	fijian	Polynesia	modelled	modelled	modelled
+TW	7742921	0.782	0.163	0.055	1749903	1450241	358580	179331	159078	93785	en	taiwanese	Eastern Asia	measured	measured	modelled
+TZ	15145112	0.159	0.21	0.631	6374578	7609897	1566976	783666	695162	409836	en	x_east_african	Eastern Africa	modelled	modelled	modelled
+UA	12988933	0.421	0.275	0.304	4041635	7017733	2537019	1387951	1052852	526426	en	x_ukrainian	Eastern Europe	measured	measured	modelled
+UG	9684687	0.069	0.251	0.681	3996834	4866222	993115	496670	440579	259745	en	x_east_african	Eastern Africa	modelled	modelled	modelled
+US	136590758	0.428	0.374	0.198	87304090	61958734	3208971	3180406	5720754	3009094	en	american	North America	measured	measured	measured
+UY	1158759	0.614	0.343	0.043	1138608	646929	152225	38045	27858	35996	es	uruguayan	South America	measured	measured	modelled
+UZ	7903904	0.251	0.26	0.49	621316	2846910	388619	194353	172404	101641	en	kazakh	Central Asia	modelled	modelled	modelled
+VA	331	1	0	0	147	136	65	36	27	13	en	italian	Southern Europe	modelled	modelled	modelled
+VC	35352	0	0.48	0.52	27964	15408	3698	924	677	874	en	jamaican	Caribbean	modelled	modelled	modelled
+VE	6585912	0.633	0.26	0.107	5328106	2324739	652440	163062	119400	154279	es	colombian	South America	modelled	modelled	modelled
+VN	29460407	0.177	0.211	0.612	13074890	9868560	2570839	1285711	1140509	672392	en	x_vietnamese	South-Eastern Asia	modelled	modelled	modelled
+VU	84581	0.143	0.08	0.777	56238	37472	10500	5251	4658	2746	en	fijian	Melanesia	modelled	modelled	modelled
+WS	31145	0.047	0.129	0.825	27237	13798	4598	2300	2040	1203	en	fijian	Polynesia	modelled	modelled	modelled
+XK	524796	0.314	0.274	0.412	48989	272198	73680	40309	30577	15288	en	albanian	Southeast Europe	modelled	modelled	modelled
+YE	4990000	0.196	0.174	0.63	375914	1348013	193168	96606	85696	50522	en	yemeni	Western Asia	modelled	modelled	modelled
+ZA	18780043	0.416	0.223	0.362	6458711	2164605	966252	483236	428662	252719	en	southafrican	Southern Africa	measured	measured	modelled
+ZM	4190090	0.324	0.135	0.541	4011760	2105376	685432	342794	304080	179272	en	x_east_african	Eastern Africa	modelled	modelled	modelled
+ZW	4247037	0.266	0.139	0.595	1926619	1032576	331581	165828	147100	86724	en	x_east_african	Southern Africa	modelled	modelled	modelled

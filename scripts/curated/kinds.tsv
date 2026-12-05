@@ -1,0 +1,19 @@
+# pet-generator kinds within the smaller groups (curated, Milestone 3, 2026-11-28): one table for the world (design 5.2). share: of the group's animals; lifespan: typical years in captivity, which gives the kind's age range (survival 1 - (age / 1.5 lifespan) squared, design 5.6); chipped: 1 where a country that chips the kind (kinds' chip rule in chips.tsv) applies. Shares are typed from the UK's PDSA and UK Pet Food population figures and FEDIAF's national breakdowns as the Milestone 1 survey read them, rounded. Read against the sources in Milestone 5 (2026-12-05): reptiles re-split from UK Pet Food 2022 (tortoises and turtles 0.6 million, snakes 0.5, lizards 0.4, the lizards split between bearded dragons and leopard geckos); small mammals kept: UK Pet Food has more guinea pigs and hamsters than rabbits (2026: rabbits 0.5 million, guinea pigs 0.7, hamsters 0.6 to 0.9 in 2022-23), FEDIAF's continental breakdowns are rabbit-led, and the world row weighs both.
+country_code	species	kind	share	lifespan	chipped	evidence	source
+world	small_mammal	rabbit	0.40	9	1	curated	UK Pet Food Pet Population 2024; FEDIAF 2022 national breakdowns
+world	small_mammal	guinea_pig	0.22	6	0	curated	UK Pet Food Pet Population 2024
+world	small_mammal	hamster	0.18	2.5	0	curated	UK Pet Food Pet Population 2024
+world	small_mammal	rat	0.06	2.5	0	curated	UK Pet Food Pet Population 2024
+world	small_mammal	ferret	0.06	7	1	curated	UK Pet Food Pet Population 2024
+world	small_mammal	chinchilla	0.08	15	0	curated	FEDIAF 2022 national breakdowns
+world	bird	budgerigar	0.40	8	0	curated	UK Pet Food Pet Population 2024; FEDIAF 2022 national breakdowns
+world	bird	canary	0.25	10	0	curated	FEDIAF 2022 national breakdowns (Italy, Spain)
+world	bird	cockatiel	0.15	15	0	curated	UK Pet Food Pet Population 2024
+world	bird	lovebird	0.10	12	0	curated	FEDIAF 2022 national breakdowns
+world	bird	parrot	0.10	30	0	curated	UK Pet Food Pet Population 2024
+world	fish	freshwater_aquarium	0.90	5	0	curated	FEDIAF counts aquaria, not fish; UK Pet Food indoor against marine tanks
+world	fish	marine_aquarium	0.10	5	0	curated	UK Pet Food Pet Population 2024
+world	reptile	tortoise	0.40	50	0	curated	UK Pet Food Pet Population 2022: tortoises and turtles 0.6 million, snakes 0.5, lizards 0.4 (checked)
+world	reptile	bearded_dragon	0.15	10	0	curated	UK Pet Food Pet Population 2022: tortoises and turtles 0.6 million, snakes 0.5, lizards 0.4 (checked)
+world	reptile	leopard_gecko	0.12	15	0	curated	UK Pet Food Pet Population 2022: tortoises and turtles 0.6 million, snakes 0.5, lizards 0.4 (checked)
+world	reptile	corn_snake	0.33	15	0	curated	UK Pet Food Pet Population 2022: tortoises and turtles 0.6 million, snakes 0.5, lizards 0.4 (checked)

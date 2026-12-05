@@ -1,0 +1,66 @@
+# pet-generator household odds: IBGE PNS 2019 (BR) and US Census AHS 2021 microdata, averaged, damped by 0.5; share: the sources' household mix the odds are centred on
+species	dimension	value	log_odds	share
+dog	age	16-29	0	0.0985
+dog	age	30-44	0.0497	0.2805
+dog	age	45-59	0.0823	0.2891
+dog	age	60-74	-0.0731	0.2368
+dog	age	75+	-0.3291	0.0951
+dog	children	0	0	0.6401
+dog	children	1	-0.0836	0.1845
+dog	children	2+	-0.2784	0.1754
+dog	dwelling	detached	0	0.5351
+dog	dwelling	flat_large	-0.6612	0.1037
+dog	dwelling	flat_small	-0.5834	0.0874
+dog	dwelling	informal	-0.6195	0.0006
+dog	dwelling	other	-0.2769	0.0261
+dog	dwelling	semi_detached	-0.1491	0.2471
+dog	size	1	0	0.2226
+dog	size	2	0.3027	0.3121
+dog	size	3	0.4518	0.2038
+dog	size	4	0.59	0.156
+dog	size	5	0.644	0.0662
+dog	size	6+	0.6776	0.0393
+cat	age	16-29	0	0.0985
+cat	age	30-44	-0.0349	0.2805
+cat	age	45-59	0.0214	0.2891
+cat	age	60-74	0.008	0.2368
+cat	age	75+	-0.0352	0.0951
+cat	children	0	0	0.6401
+cat	children	1	-0.0684	0.1845
+cat	children	2+	-0.1211	0.1754
+cat	dog	0	0	
+cat	dog	1	0.2877	
+cat	dwelling	detached	0	0.5351
+cat	dwelling	flat_large	-0.2424	0.1037
+cat	dwelling	flat_small	-0.2366	0.0874
+cat	dwelling	informal	0.0458	0.0006
+cat	dwelling	other	0.062	0.0261
+cat	dwelling	semi_detached	-0.0599	0.2471
+cat	size	1	0	0.2226
+cat	size	2	0.1731	0.3121
+cat	size	3	0.2529	0.2038
+cat	size	4	0.2397	0.156
+cat	size	5	0.3283	0.0662
+cat	size	6+	0.3297	0.0393
+other	age	16-29	0	0.0985
+other	age	30-44	0.0576	0.2805
+other	age	45-59	0.1149	0.2891
+other	age	60-74	0.0506	0.2368
+other	age	75+	-0.0575	0.0951
+other	children	0	0	0.6401
+other	children	1	0.0925	0.1845
+other	children	2+	0.0572	0.1754
+other	dog	0	0	
+other	dog	1	0.4205	
+other	dwelling	detached	0	0.5351
+other	dwelling	flat_large	-0.2498	0.1037
+other	dwelling	flat_small	-0.1912	0.0874
+other	dwelling	informal	0.1747	0.0006
+other	dwelling	other	0.1119	0.0261
+other	dwelling	semi_detached	-0.0585	0.2471
+other	size	1	0	0.2226
+other	size	2	0.2075	0.3121
+other	size	3	0.3369	0.2038
+other	size	4	0.4327	0.156
+other	size	5	0.4835	0.0662
+other	size	6+	0.5497	0.0393

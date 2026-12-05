@@ -1,0 +1,47 @@
+# pet-generator microchip rules (Milestone 3, 2026-11-28), typed from curated/sources.tsv's chip_rule column (Milestone 1: FOUR PAWS' EU overview, measured; the rest from the survey) for prepare_tables.py's chips.tsv. compulsory_dog, compulsory_cat: the first birth year the rule covers; 0: compulsory, the year not read (every living animal treated as covered); empty: no national rule. Regulation (EU) 2026/1818 makes chipping compulsory for all dogs and cats in the EU from 2028, which prepare_tables.py adds to every member state without an earlier rule. prefix: country (the ISO 3166 numeric code) or manufacturer (ICAR codes 900 to 998). rate_after: the share chipped among animals the rule covers (SA DACO's register for Australia, measured; else 0.9); rate_before: the share before the rule or without one (empty: the income-group default in prepare_tables.py). scope: born (the rule covers animals born from its year) or all (every animal from its year, as England's 2016 rule for dogs); empty: born. Milestone 5 (2026-12-05) read the rules of the 30 most populous countries outside the EU against their sources, marked checked; the EU rows are FOUR PAWS' (measured) with scope born unless read.
+country	compulsory_dog	compulsory_cat	prefix	scope	rate_after	rate_before	evidence	source
+AT	2010		country					FOUR PAWS EU overview (2025-04-29); breeding cats only
+BE	1998	2017	manufacturer					FOUR PAWS EU overview (2025-04-29)
+BG	0		country					FOUR PAWS EU overview (2025-04-29)
+CY	0							FOUR PAWS EU overview (2025-04-29)
+CZ	2020							FOUR PAWS EU overview (2025-04-29)
+DK	0		country					FOUR PAWS EU overview (2025-04-29)
+EE			manufacturer					FOUR PAWS EU overview (2025-04-29); national rule planned for 2027
+ES	0	0	manufacturer					FOUR PAWS EU overview (2025-04-29)
+FI	2023							FOUR PAWS EU overview (2025-04-29)
+FR	0	0	country					FOUR PAWS EU overview (2025-04-29)
+GR	0	0						FOUR PAWS EU overview (2025-04-29)
+HR	0		country					FOUR PAWS EU overview (2025-04-29)
+HU	2013		manufacturer					FOUR PAWS EU overview (2025-04-29)
+IE	2016		manufacturer					FOUR PAWS EU overview (2025-04-29)
+IT	0		country					FOUR PAWS EU overview (2025-04-29)
+LT	2024	2024						FOUR PAWS EU overview (2025-04-29); ferrets too
+LU			manufacturer					FOUR PAWS EU overview (2025-04-29); the Belgian database
+LV	0							FOUR PAWS EU overview (2025-04-29)
+MT	2011		manufacturer					FOUR PAWS EU overview (2025-04-29)
+NL	2013		country					FOUR PAWS EU overview (2025-04-29)
+PL								FOUR PAWS EU overview (2025-04-29); KROPiK act adopted 2026
+PT	2019	2019						FOUR PAWS EU overview (2025-04-29); ferrets too
+RO	0		country					FOUR PAWS EU overview (2025-04-29)
+SE	0	2022						FOUR PAWS EU overview (2025-04-29); SJVFS 2022:34
+SI	0		country					FOUR PAWS EU overview (2025-04-29)
+SK	2012							FOUR PAWS EU overview (2025-04-29)
+DE								FOUR PAWS EU overview (2025-04-29); dogs in 6 of 16 states only
+CH	2007		country	all			checked	Swiss FDFA residence guidance: all dogs chipped and registered in AMICUS from 2007-01-01 (a legible tattoo exempts); prefix 756 not confirmed
+GB	2016	2024		all			checked	Microchipping of Dogs (England) Regulations 2015 and Scottish and Welsh rules: dogs over 8 weeks from 2016-04-06 (Northern Ireland 2012); cats over 20 weeks in England from 2024-06-10, not yet Scotland or Wales; about 94% of dogs chipped (DEFRA)
+NO								voluntary DyreID (survey)
+AU	0	0	manufacturer		0.95			SA DACO register, dogs 95% and cats 97% chipped (measured); state rules from 1998 (survey)
+NZ	2006			born			checked	Dog Control (Microchip Transponder) Regulations: dogs registered for the first time from 2006-07-01, working farm dogs exempt (DIA)
+JP	2022	2022		born	0.5	0.245	checked	Act on Welfare and Management of Animals as revised: dogs and cats sold by breeders and pet shops from 2022-06-01 (Ministry of the Environment, municipal pages); other owners an effort duty; 24.5% of 433 current owners had chipped (nippon.com survey); rate_after 0.5 not measured
+KR	2014				0.5			dog registration from 2014, by chip or tag (survey)
+TW	1999	2017			0.72			registration with a chip (survey); rate_after: the Ministry of Agriculture registration rates for 2025, dogs 77.2% and cats 66.5%, averaged (checked)
+TR	2022	2022		all			checked	2018 regulation under Law 5199: owned dogs, cats and ferrets aged 6 months and over chipped and registered in PETVET by 2022-12-31 (registration from 2021-01-01); nearly 2.4 million registered (Daily Sabah)
+US			manufacturer					no national rule (survey)
+CA			manufacturer					no national rule (survey)
+UA							checked	no national rule: the 2026 pet register recommends a chip and does not require one (Ministry of Economy, SUD.UA 2026-07)
+CN							checked	no national rule; city rules (Shenzhen, dogs, from 2019)
+RU							checked	no national rule; registration in some regions (Moscow region since 2023)
+BR							checked	no national rule
+MX							checked	no national rule
+IN							checked	no national rule
+ZA							checked	no national rule

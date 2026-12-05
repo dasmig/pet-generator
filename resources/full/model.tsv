@@ -1,0 +1,27 @@
+# pet-generator country model (fit_model.py, decision 17); the runtime does not read it
+target	term	coefficient	se	loo_error
+dog_households	bias:gfk	0.4218		
+dog_households	bias:other_person	0.5404		
+dog_households	bias:rakuten	0.6632		
+dog_households	bias:site	0.7061		
+dog_households	bias:win_online	0.209		
+dog_households	bias:win_persons	0.2974		
+dog_households	intercept	-1.1052		7.693
+dog_households	muslim_share	-0.7733		
+dog_households	variance:country	0.04		
+dog_households	variance:noise	0.1		
+dog_households	variance:region	0.22		
+dog_households	variance:subregion	0.1		
+dog_households	settlement:rural	0.5538		
+cat_households	bias:gfk	0.5958		
+cat_households	bias:other_person	-0.3772		
+cat_households	bias:rakuten	0.4001		
+cat_households	bias:site	0.5047		
+cat_households	bias:win_online	0.3777		
+cat_households	bias:win_persons	-0.0426		
+cat_households	intercept	-1.1916		6.701
+cat_households	variance:country	0.15		
+cat_households	variance:noise	0.04		
+cat_households	variance:region	0.04		
+cat_households	variance:subregion	0.15		
+cat_households	settlement:rural	0.7196		

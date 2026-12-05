@@ -1,0 +1,132 @@
+# pet-generator register breed labels read by hand (Milestone 3, 2026-11-28): the labels of each register's top 200 that a breed's name or aliases in breeds.tsv, the cross rule or the variety rules (breed_labels.py) do not place. kind: breed, cross (breed_key x breed_b; breed_b "mixed" when the other parent is not named), mixed (no breed named; size: the register's size hint), unknown (missing; left out of the shares). country: the label means this in that country's registers only. Labels are matched after normalising (lower case, ASCII letters).
+species	label	country	kind	breed_key	breed_b	size	note
+dog	Cross Breed		mixed				SA DACO, Townsville
+dog	Crossbreed		mixed
+dog	Cross Breed Unknown		mixed				Adelaide
+dog	Mix		mixed				Seattle
+dog	Mixed		mixed
+dog	Mixed Breed		mixed
+dog	Mixed Breed, Small (under 24 lbs fully grown)		mixed			small	Seattle's size hint
+dog	Mixed Breed, Medium (up to 44 lbs fully grown)		mixed			medium	Seattle's size hint
+dog	Mixed Breed, Large (over 44 lbs fully grown)		mixed			large	Seattle's size hint
+dog	Mischling		mixed				Zürich
+dog	Unbestimmt		mixed				Zürich: breed undetermined, counted with the mixed dogs (design 5.4)
+dog	Unknown		unknown				NYC, Townsville: not recorded
+dog	Breed Unknown		unknown				Adelaide
+dog	Terrier		mixed			small	a terrier type, no breed
+dog	Terrier mix		mixed			small
+dog	Terrier Crossbreed		mixed			small
+dog	Terrier Cross		mixed			small
+dog	Terrier - Unknown		mixed			small
+dog	Terrier klein		mixed			small	Zürich
+dog	Terrier mittel		mixed			medium	Zürich
+dog	Retriever		mixed			large	a retriever type, no breed
+dog	Retriever Cross		mixed			large
+dog	Spaniel		mixed			medium
+dog	Hound		mixed			medium
+dog	Hound Crossbreed		mixed			medium
+dog	Coonhound		mixed			large
+dog	Bracke		mixed			medium	Zürich
+dog	Podenco		mixed			medium	Zürich: an Iberian hunting type, no breed
+dog	Shepherd		mixed			large
+dog	Shepard Crossbreed		mixed			large	NYC
+dog	Belgian Shepherd Cross		cross	belgian_malinois	mixed
+dog	Schäferhund		mixed			large	Zürich: a shepherd type (the German Shepherd is its own label)
+dog	Schäferhund, gross		mixed			large	Zürich: a shepherd type
+dog	Schäferhund, mittelgross		mixed			medium	Zürich: a shepherd type
+dog	Bandog		mixed			large	a mastiff-type cross
+dog	Bandog Cross		mixed			large
+dog	Lurcher		mixed			large	a sighthound cross
+dog	Feist		mixed			small	a type
+dog	Alaskan Husky		mixed			medium	a working type
+dog	Cattlecross		cross	australian_cattle_dog	mixed		Townsville
+dog	Cocker Spaniel	US	breed	american_cocker_spaniel			in the US the American Cocker
+dog	Cocker Spaniel		breed	english_cocker_spaniel			elsewhere the English Cocker
+dog	Akita	US	breed	american_akita			the AKC's Akita is the American type
+dog	Bulldog		breed	bulldog
+dog	Pinscher	AU	breed	miniature_pinscher
+dog	Pinscher		breed	german_pinscher
+dog	Fox Terrier		breed	fox_terrier_smooth
+dog	Goldendoodle		cross	golden_retriever	poodle_standard
+dog	Goldendoodle Miniature		cross	golden_retriever	poodle_miniature
+dog	Groodle		cross	golden_retriever	poodle_standard
+dog	Labradoodle		cross	labrador_retriever	poodle_standard
+dog	Labradoodle Cross		cross	labrador_retriever	poodle_standard
+dog	Maltipoo		cross	maltese	poodle_toy
+dog	Moodle		cross	maltese	poodle_toy
+dog	Cockapoo	US	cross	american_cocker_spaniel	poodle_miniature
+dog	Cockapoo		cross	english_cocker_spaniel	poodle_miniature
+dog	Spoodle		cross	english_cocker_spaniel	poodle_miniature
+dog	Cavoodle		cross	cavalier_king_charles_spaniel	poodle_toy
+dog	Cavapoo		cross	cavalier_king_charles_spaniel	poodle_toy
+dog	Cavalier Poodle Cross		cross	cavalier_king_charles_spaniel	poodle_toy		Townsville
+dog	Cavachon		cross	cavalier_king_charles_spaniel	bichon_frise
+dog	Bernedoodle		cross	bernese_mountain_dog	poodle_standard
+dog	Shih Poo		cross	shih_tzu	poodle_toy
+dog	Schnoodle		cross	miniature_schnauzer	poodle_miniature
+dog	Yorkipoo		cross	yorkshire_terrier	poodle_toy
+dog	Morkie		cross	maltese	yorkshire_terrier
+dog	Pomsky		cross	pomeranian	siberian_husky
+dog	Puggle		cross	pug	beagle
+dog	Jug		cross	jack_russell_terrier	pug
+dog	American Pit Bull Mix / Pit Bull Mix		cross	american_pit_bull_terrier	mixed		NYC
+dog	Kangal Hirtenhund/Anatolischer Hirtenhund		breed	anatolian_shepherd
+dog	Miniature Poodle		breed	poodle_miniature
+dog	Miniature Dachshund		breed	dachshund_miniature
+dog	Poodle Minature Cross		cross	poodle_miniature	mixed		Adelaide
+dog	Dachshund (Miniture)		breed	dachshund_miniature			Adelaide
+dog	Collie (Rough) Cross		cross	collie_rough	mixed		Adelaide
+cat	Domestic		domestic_shorthair				SA DACO: coat not given; the short coat is most domestic cats
+cat	Mix		domestic_shorthair				Seattle: a domestic cat
+cat	Cross Breed		domestic_shorthair				SA DACO
+cat	Crossbreed		domestic_shorthair
+cat	Companion		domestic_shorthair				SA DACO
+cat	Feral		domestic_shorthair				SA DACO
+cat	Chinese Domestic		domestic_shorthair				Seattle
+cat	Domestic Medium hair		domestic_longhair				a medium coat counted with the long
+cat	Tabby		domestic_shorthair				a colour written as the breed
+cat	Tortoiseshell		domestic_shorthair				a colour written as the breed
+cat	Black		domestic_shorthair				a colour written as the breed
+cat	Tuxedo		domestic_shorthair				a colour written as the breed
+cat	Seal Point		domestic_shorthair				a colour written as the breed
+cat	Blond		domestic_shorthair				a colour written as the breed
+cat	Unknown - Cat		unknown				Townsville
+cat	Ragdoll Cross		cross	ragdoll	mixed
+cat	Siamese Cross		cross	siamese	mixed
+cat	Burmese Cross		cross	burmese	mixed
+cat	Maine Coon Cross		cross	maine_coon	mixed
+cat	Russian Blue Cross		cross	russian_blue	mixed
+cat	Persian Cross		cross	persian	mixed
+cat	Tonkinese Cross		cross	tonkinese	mixed
+cat	Bengal Cross		cross	bengal	mixed
+cat	Australian Mist Cross		cross	australian_mist	mixed
+cat	Manx Cross		cross	manx	mixed
+cat	Oriental Cross		cross	oriental	mixed
+cat	Abyssinian Cross		cross	abyssinian	mixed
+cat	Scottish Fold Cross		cross	scottish_fold	mixed
+cat	Bombay Cross		cross	bombay	mixed
+cat	Himalayan Cross		cross	persian	mixed
+cat	Snowshoe Cross		cross	snowshoe	mixed
+cat	Turkish Van Cross		cross	turkish_van	mixed
+cat	Tiffany		unknown				fewer than 15 cats: left out
+cat	Pixie-Bob		unknown				fewer than 15 cats: left out
+cat	Pixiebob		unknown				fewer than 15 cats: left out
+cat	Asian Shorthair		unknown				fewer than 15 cats: left out
+cat	Chartreux		unknown				fewer than 15 cats: left out
+cat	American Wirehair		unknown				fewer than 15 cats: left out
+cat	American Bobtail		unknown				fewer than 15 cats: left out
+cat	Korat		unknown				fewer than 15 cats: left out
+cat	Singapura		unknown				fewer than 15 cats: left out
+cat	Aphrodite		unknown				fewer than 15 cats: left out
+cat	Mandalay		unknown				fewer than 15 cats: left out
+cat	Desert Lynx		unknown				fewer than 15 cats: left out
+cat	American Ringtail		unknown				fewer than 15 cats: left out
+cat	Chausie		unknown				fewer than 15 cats: left out
+cat	Savannah		unknown				fewer than 15 cats: left out
+cat	York Chocolate		unknown				fewer than 15 cats: left out
+cat	Sokoke		unknown				fewer than 15 cats: left out
+cat	Napoleon		unknown				fewer than 15 cats: left out
+cat	German Rex		unknown				fewer than 15 cats: left out
+cat	California Spangled		unknown				fewer than 15 cats: left out
+cat	Havana Brown		unknown				fewer than 15 cats: left out
+cat	Peterbald		unknown				fewer than 15 cats: left out

@@ -1,0 +1,52 @@
+# pet-generator life tables: survival to each age (VetCompass)
+species	size	age	survival	source
+dog	all	0	1	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	1	0.9832	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	2	0.9674	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	3	0.9517	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	4	0.9357	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	5	0.9174	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	6	0.8952	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	7	0.866	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	8	0.825	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	9	0.7684	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	10	0.6943	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	11	0.601	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	12	0.4881	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	13	0.3689	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	14	0.245	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	15	0.1428	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	16	0.0692	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	17	0.0282	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	18	0.0104	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	19	0.0033	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	20	0.0008	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+dog	all	21	0	VetCompass, Teng et al. 2022 (Sci Rep 12:6415), Table 2; 30,563 dogs
+cat	all	0	1	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	1	0.9617	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	2	0.9168	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	3	0.8782	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	4	0.8506	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	5	0.8206	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	6	0.7879	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	7	0.7567	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	8	0.7256	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	9	0.6904	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	10	0.6467	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	11	0.6013	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	12	0.5488	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	13	0.4897	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	14	0.4255	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	15	0.3531	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	16	0.2786	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	17	0.2103	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	18	0.1395	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	19	0.083	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	20	0.0422	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	21	0.02	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	22	0.0084	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	23	0.0039	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	24	0.0024	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	25	0.0008	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	26	0.0005	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats
+cat	all	27	0	VetCompass, Teng et al. 2024 (JFMS), open data; 7,936 cats

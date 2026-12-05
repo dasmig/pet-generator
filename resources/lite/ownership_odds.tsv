@@ -1,0 +1,66 @@
+# pet-generator household odds: IBGE PNS 2019 (BR) and US Census AHS 2021 microdata, averaged, damped by 0.5; share: the sources' household mix the odds are centred on; sources in the full tier
+species	dimension	value	log_odds	share
+dog	age	16-29	0	0.099
+dog	age	30-44	0.05	0.281
+dog	age	45-59	0.082	0.289
+dog	age	60-74	-0.073	0.237
+dog	age	75+	-0.329	0.095
+dog	children	0	0	0.64
+dog	children	1	-0.084	0.184
+dog	children	2+	-0.278	0.175
+dog	dwelling	detached	0	0.535
+dog	dwelling	flat_large	-0.661	0.104
+dog	dwelling	flat_small	-0.583	0.087
+dog	dwelling	informal	-0.62	0.001
+dog	dwelling	other	-0.277	0.026
+dog	dwelling	semi_detached	-0.149	0.247
+dog	size	1	0	0.223
+dog	size	2	0.303	0.312
+dog	size	3	0.452	0.204
+dog	size	4	0.59	0.156
+dog	size	5	0.644	0.066
+dog	size	6+	0.678	0.039
+cat	age	16-29	0	0.099
+cat	age	30-44	-0.035	0.281
+cat	age	45-59	0.021	0.289
+cat	age	60-74	0.008	0.237
+cat	age	75+	-0.035	0.095
+cat	children	0	0	0.64
+cat	children	1	-0.068	0.184
+cat	children	2+	-0.121	0.175
+cat	dog	0	0	
+cat	dog	1	0.288	
+cat	dwelling	detached	0	0.535
+cat	dwelling	flat_large	-0.242	0.104
+cat	dwelling	flat_small	-0.237	0.087
+cat	dwelling	informal	0.046	0.001
+cat	dwelling	other	0.062	0.026
+cat	dwelling	semi_detached	-0.06	0.247
+cat	size	1	0	0.223
+cat	size	2	0.173	0.312
+cat	size	3	0.253	0.204
+cat	size	4	0.24	0.156
+cat	size	5	0.328	0.066
+cat	size	6+	0.33	0.039
+other	age	16-29	0	0.099
+other	age	30-44	0.058	0.281
+other	age	45-59	0.115	0.289
+other	age	60-74	0.051	0.237
+other	age	75+	-0.057	0.095
+other	children	0	0	0.64
+other	children	1	0.092	0.184
+other	children	2+	0.057	0.175
+other	dog	0	0	
+other	dog	1	0.42	
+other	dwelling	detached	0	0.535
+other	dwelling	flat_large	-0.25	0.104
+other	dwelling	flat_small	-0.191	0.087
+other	dwelling	informal	0.175	0.001
+other	dwelling	other	0.112	0.026
+other	dwelling	semi_detached	-0.058	0.247
+other	size	1	0	0.223
+other	size	2	0.208	0.312
+other	size	3	0.337	0.204
+other	size	4	0.433	0.156
+other	size	5	0.484	0.066
+other	size	6+	0.55	0.039

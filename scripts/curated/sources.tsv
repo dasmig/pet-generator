@@ -1,0 +1,201 @@
+# pet-generator source survey, 2026-11-24 (Milestone 1). ownership_evidence: national (a statistics office census or survey, weight 1), association (an association or industry survey with a method, 0.5), online_or_person (an online panel or a person-level survey, 0.25), study (local dog-ecology sites only, 0.25 at their setting), modelled (no observation; section 5.1 predicts it). Household rates are shares of households with at least one dog or cat. Observations: designs/pet-generator-observations.tsv; sites: designs/pet-generator-studies.tsv. See designs/pet-generator.md sections 4, 5.1 and 14. Updated 2026-11-28 for the countries added then.
+country	subregion	region	population	ownership_evidence	dog_households	cat_households	ownership_weight	ownership_source	area_split	studies	breed_evidence	breed_source	name_source	chip_rule	neuter_source
+AD	Southern Europe	Europe	88406	modelled							modelled				
+AE	Western Asia	Asia	11294243	modelled							modelled				
+AF	Southern Asia	Asia	43844000	modelled							modelled				
+AG	Caribbean	Latin America	103603	modelled							modelled				
+AL	Southeast Europe	Europe	2363314	modelled							modelled				
+AM	Western Asia	Asia	3076200	modelled							modelled				
+AO	Middle Africa	Africa	36170961	modelled							modelled				
+AR	South America	Latin America	46735004	online_or_person	0.7	0.44	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+AT	Central Europe	Europe	9200931	association	0.15	0.29	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs 2010, breeding cats; country code (040); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+AU	Australia and New Zealand	Oceania	27536874	association	0.49	0.34	0.5	Animal Medicines Australia, Pets in Australia 2025 (online, Cint, n=2,450): dogs 49%, cats 34%, any 73%			register	Adelaide, Prospect, Greater Geelong, Greater Dandenong (CC BY); ANKC	Australian councils (English)	dogs and cats in most states (NSW 1998 onwards); manufacturer codes	AMA: dogs about 81% (to confirm)
+AZ	Western Asia	Asia	10241722	modelled							modelled				
+BA	Southeast Europe	Europe	3422000	modelled							modelled				
+BB	Caribbean	Latin America	267800	modelled							modelled				
+BD	Southern Asia	Asia	169828911	modelled							modelled				
+BE	Western Europe	Europe	11825551	association	0.28	0.32	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs 1998, cats 2017; manufacturer code; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+BF	Western Africa	Africa	24070553	modelled							modelled				
+BG	Southeast Europe	Europe	6437360	online_or_person	0.24	0.25	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)			modelled			dogs; country code (100); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+BH	Western Asia	Asia	1594654	modelled							modelled				
+BI	Eastern Africa	Africa	12332788	modelled							modelled				
+BJ	Western Africa	Africa	13224860	modelled							modelled				
+BN	South-Eastern Asia	Asia	455500	modelled							modelled				
+BO	South America	Latin America	11365333	modelled							modelled				
+BR	South America	Latin America	213421037	national	0.461	0.193	1.0	IBGE PNS 2019, SIDRA tables 4930 and 4931	place:rest of RIDE, place:rest of metropolitan regions, place:rest of state, place:state capitals, rural, urban		modelled			none national	
+BS	Caribbean	Latin America	398165	modelled							modelled				
+BT	Southern Asia	Asia	784043	modelled							modelled				
+BW	Southern Africa	Africa	2359609	modelled							modelled				
+BY	Eastern Europe	Europe	9109280	modelled							modelled				
+BZ	Central America	Latin America	417634	modelled							modelled				
+CA	North America	Northern America	41651653	national		0.21	1.0	Statistics Canada, Households and the Environment Survey 2023 ("Cats in the stats")	city, place:Saint John, place:Sherbrooke, place:Toronto, place:Vancouver, town+rural		register	Toronto (open data); CKC (ranks only)	Toronto (English)	none national; manufacturer codes	
+CD	Middle Africa	Africa	112832000	modelled							modelled				
+CF	Middle Africa	Africa	6470307	modelled							modelled				
+CG	Middle Africa	Africa	6142180	modelled							modelled				
+CH	Western Europe	Europe	9082848	association	0.12	0.31	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			register	Zurich register (CC0); AMICUS (national, download moved)	Zurich register (German)	dogs (AMICUS), country code 756	
+CI	Western Africa	Africa	31719275	online_or_person	0.19	0.26	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+CL	South America	Latin America	20206953	online_or_person	0.53	0.4	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+CM	Middle Africa	Africa	29442327	study			0.25			Household survey 2013-14 (site in the paper) (0.46)	modelled				
+CN	Eastern Asia	Asia	1408280000	online_or_person	0.31	0.22	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")			modelled			some cities only	
+CO	South America	Latin America	53057212	online_or_person	0.39	0.24	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+CR	Central America	Latin America	5309625	national	0.535	0.257	1.0	INEC Costa Rica, ENAHO 2024 pet module, per Observador CR, Estrategia y Negocios and La Teja (inec.cr refused the fetch)	urban, rural (dog or cat)		modelled				INEC ENAHO 2024 per La Teja: dogs 956185 of 1783871 neutered, cats 544614 of 775693
+CU	Caribbean	Latin America	9748007	modelled							modelled				
+CV	Western Africa	Africa	491233	modelled							modelled				
+CY	Southern Europe	Europe	1442614	modelled							modelled			dogs; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+CZ	Central Europe	Europe	10882341	association	0.42	0.23	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs 2020 (before 12 weeks); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+DE	Western Europe	Europe	83491249	association	0.21	0.24	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	VDH		dogs in 6 of 16 states; none national; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+DJ	Eastern Africa	Africa	1066809	modelled							modelled				
+DK	Northern Europe	Europe	6011488	association	0.21	0.15	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	DKK		dogs; country code (208); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+DM	Caribbean	Latin America	67408	modelled							modelled				
+DO	Caribbean	Latin America	10771504	modelled							modelled				
+DZ	Northern Africa	Africa	47400000	modelled							modelled				
+EC	South America	Latin America	18103660	national	0.514	0.27	1.0	INEC Ecuador, Censo 2022 (dogs only 31.3%, cats only 6.9%, both 20.1%), per El Comercio / INEC	rural, urban		modelled				
+EE	Northern Europe	Europe	1369995	online_or_person	0.22	0.31	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)			modelled			none national (planned 2027); manufacturer codes; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+EG	Northern Africa	Africa	107271260	modelled							modelled				
+ER	Eastern Africa	Africa	3607000	modelled							modelled				
+ES	Southern Europe	Europe	49315949	association	0.27	0.17	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	RSCE		dogs and cats; manufacturer code; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+ET	Eastern Africa	Africa	111652998	study			0.25			Ambo, Gojo and Bako towns, West Shoa, Oromia (0.651); Amhara region, 6 rural and 6 urban districts (0.059)	modelled				Amhara: 91% of owners do not neuter (study)
+FI	Northern Europe	Europe	5650325	association	0.24	0.23	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	Finnish Kennel Club		dogs born from 2023; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+FJ	Melanesia	Oceania	900869	study			0.25			Tavakubu ward, Lautoka (0.37)	modelled				
+FM	Micronesia	Oceania	105564	modelled							modelled				
+FR	Western Europe	Europe	66351959	association	0.2	0.32	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	SCC/LOF		dogs, cats, ferrets; country code (250); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+GA	Middle Africa	Africa	2469296	modelled							modelled				
+GB	Northern Europe	Europe	69281437	association	0.34	0.28	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	Kennel Club		dogs 2016 (England, Wales, Scotland; NI 2012), cats 2024 (England)	PDSA PAW 2022: dogs 70%; cats male 91%, female 87% (2020)
+GD	Caribbean	Latin America	109021	modelled							modelled				
+GE	Western Asia	Asia	4000921	online_or_person	0.41	0.29	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+GH	Western Africa	Africa	33742380	modelled							modelled				
+GM	Western Africa	Africa	2422712	modelled							modelled				
+GN	Western Africa	Africa	14363931	modelled							modelled				
+GQ	Middle Africa	Africa	1668768	modelled							modelled				
+GR	Southern Europe	Europe	10400720	association	0.15	0.14	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs and cats; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+GT	Central America	Latin America	18079810	modelled							modelled				
+GW	Western Africa	Africa	1781308	modelled							modelled				
+GY	South America	Latin America	772975	modelled							modelled				
+HK	Eastern Asia	Asia	7527500	online_or_person	0.16	0.14	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")			modelled				
+HN	Central America	Latin America	9892632	modelled							modelled				
+HR	Southeast Europe	Europe	3866233	online_or_person	0.32	0.31	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled			dogs; country code; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+HT	Caribbean	Latin America	11867032	modelled							modelled				
+HU	Central Europe	Europe	9539502	association	0.35	0.35	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs 2013; manufacturer code; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+ID	South-Eastern Asia	Asia	284438782	online_or_person	0.1	0.47	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")			modelled				
+IE	Northern Europe	Europe	5458600	association	0.27	0.19	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs 2016; manufacturer code; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+IL	Western Asia	Asia	10134800	online_or_person	0.24	0.15	0.25	Israel: Royal Canin / Rushinek survey, per Jerusalem Post (24% raise a dog, 15% a cat; persons)			modelled				
+IN	Southern Asia	Asia	1417492000	online_or_person	0.34	0.2	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")		Dilshad Garden colony, East Delhi (0.054)	modelled			none national	
+IQ	Western Asia	Asia	46118793	modelled							modelled				
+IR	Southern Asia	Asia	85961000	modelled							modelled				
+IS	Northern Europe	Europe	391810	modelled							modelled				
+IT	Southern Europe	Europe	58927633	association	0.25	0.25	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	ENCI		dogs; country code (380); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+JM	Caribbean	Latin America	2825544	modelled							modelled				
+JO	Western Asia	Asia	11734000	modelled							modelled				
+JP	Eastern Asia	Asia	123210000	association	0.0876	0.0861	0.5	JPFA national dog and cat survey 2024 (petfood.or.jp/pdf/data/2024/1.pdf): household rates dogs 8.76%, cats 8.61%			kennel	JKC		dogs and cats sold by breeders from 2022-06	
+KE	Eastern Africa	Africa	53330978	study			0.25			Sites near Nairobi on a human-density gradient (0.65)	modelled				
+KG	Central Asia	Asia	7281800	modelled							modelled				
+KH	South-Eastern Asia	Asia	17577760	modelled							modelled				
+KI	Micronesia	Oceania	120740	modelled							modelled				
+KM	Eastern Africa	Africa	919901	modelled							modelled				
+KN	Caribbean	Latin America	51320	modelled							modelled				
+KP	Eastern Asia	Asia	25950000	modelled							modelled				
+KR	Eastern Asia	Asia	51159889	national	0.116	0.034	1.0	Statistics Korea, 2020 Population and Housing Census (sample), per DailyVet: 2,423k dog households (11.6%), 717k cat (3.4%)			register	municipal registers (KOGL type 1, to list)		dog registration from 2014 (chip or tag)	
+KW	Western Asia	Asia	4881254	modelled							modelled				
+KZ	Central Asia	Asia	20426568	modelled							modelled				
+LA	South-Eastern Asia	Asia	7647000	modelled							modelled				
+LB	Western Asia	Asia	5490000	modelled							modelled				
+LC	Caribbean	Latin America	184100	modelled							modelled				
+LI	Western Europe	Europe	40900	modelled							modelled				
+LK	Southern Asia	Asia	21763170	study						Anuradhapura district (0.41)	modelled				
+LR	Western Africa	Africa	5248621	modelled							modelled				
+LS	Southern Africa	Africa	2116427	modelled							modelled				
+LT	Northern Europe	Europe	2894886	online_or_person	0.34	0.3	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)			modelled			dogs, cats, ferrets (2024 order); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+LU	Western Europe	Europe	681973	modelled							modelled			manufacturer code (Belgian ID Chips database); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+LV	Northern Europe	Europe	1829000	online_or_person	0.27	0.21	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)			modelled			dogs (by 4 months); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+LY	Northern Africa	Africa	7459000	modelled							modelled				
+MA	Northern Africa	Africa	36828330	online_or_person	0.1	0.47	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+MC	Western Europe	Europe	38423	modelled							modelled				
+MD	Eastern Europe	Europe	2749076	modelled							modelled				
+ME	Southeast Europe	Europe	623327	modelled							modelled				
+MG	Eastern Africa	Africa	31727042	study			0.25			Antananarivo, six arrondissements (0.648)	modelled				
+MH	Micronesia	Oceania	42418	modelled							modelled				
+MK	Southeast Europe	Europe	1822612	modelled							modelled				
+ML	Western Africa	Africa	22395489	modelled							modelled				
+MM	South-Eastern Asia	Asia	51316756	modelled							modelled				
+MN	Eastern Asia	Asia	3544835	modelled							modelled				
+MO	Eastern Asia	Asia	685900	modelled							modelled				
+MR	Western Africa	Africa	4927532	modelled							modelled				
+MT	Southern Europe	Europe	574250	modelled							modelled			dogs 2011; manufacturer code; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+MU	Eastern Africa	Africa	1243741	modelled							modelled				
+MV	Southern Asia	Asia	515132	modelled							modelled				
+MW	Eastern Africa	Africa	20734262	study						Blantyre, Zomba and Chiradzulu districts (0.526)	modelled				
+MX	North America	Northern America	130575786	national	0.554	0.243	1.0	INEGI ENBIARE 2025, presentacion de resultados (dwellings with pets 66.4%; of them dog-and-others 58.7, dog-cat-others 24.8, cat-and-others 11.8, only others 4.6)	place:Ciudad de Mexico, place:Hidalgo		modelled			none national	
+MY	South-Eastern Asia	Asia	34231700	online_or_person	0.2	0.34	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")			modelled				
+MZ	Eastern Africa	Africa	34090466	modelled							modelled				
+NA	Southern Africa	Africa	3022401	modelled							modelled				
+NE	Western Africa	Africa	26312034	modelled							modelled				
+NG	Western Africa	Africa	223800000	modelled							modelled				
+NI	Central America	Latin America	6803886	modelled							modelled				
+NL	Western Europe	Europe	18100436	association	0.21	0.25	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	Raad van Beheer		dogs 2013 (country code 528); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+NO	Northern Europe	Europe	5606944	association	0.17	0.31	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	NKK		dogs (voluntary DyreID)	
+NP	Southern Asia	Asia	29911840	modelled							modelled				
+NR	Micronesia	Oceania	11680	modelled							modelled				
+NZ	Australia and New Zealand	Oceania	5324700	association	0.31	0.4	0.5	Companion Animals New Zealand, NZ Pet Data Report 2024 (Insights HQ): cats 40%, dogs 31%			kennel	Dogs NZ		dogs registered from 2006	CANZ 2024: dogs 85%, cats 96%
+OM	Western Asia	Asia	5343630	modelled							modelled				
+PA	Central America	Latin America	4064780	modelled							modelled				
+PE	South America	Latin America	34350244	national	0.517	0.33	1.0	INEI ENAPRES 2024, per La Republica / Forbes Peru 2025-06 | INEI 2025 per Andina (cats 33.0%; base households, to confirm in the informe tecnico)	place:Lima Metropolitana, rural, urban		modelled				
+PG	Melanesia	Oceania	11781559	modelled							modelled				
+PH	South-Eastern Asia	Asia	114123600	online_or_person	0.67	0.43	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")		Bulacan province (0.541); Rural, semi-rural and urban barangays ()	modelled				
+PK	Southern Asia	Asia	241499431	online_or_person	0.06	0.09	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+PL	Central Europe	Europe	37392000	association	0.49	0.4	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			none national in 2025 (KROPiK act adopted 2026); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+PS	Western Asia	Asia	5483450	modelled							modelled				
+PT	Southern Europe	Europe	10749635	association	0.39	0.33	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs, cats, ferrets 2019; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+PW	Micronesia	Oceania	16733	modelled							modelled				
+PY	South America	Latin America	6109644	online_or_person	0.67	0.41	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+QA	Western Asia	Asia	3173024	modelled							modelled				
+RO	Southeast Europe	Europe	19036031	association	0.43	0.48	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs; country code (642); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+RS	Southeast Europe	Europe	6567783	online_or_person	0.37	0.32	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+RU	Eastern Europe	Europe	146028325	association	0.3	0.34	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			none national	
+RW	Eastern Africa	Africa	14104969	modelled							modelled				
+SA	Western Asia	Asia	35300280	modelled							modelled				
+SB	Melanesia	Oceania	750325	modelled							modelled				
+SC	Eastern Africa	Africa	122729	modelled							modelled				
+SD	Northern Africa	Africa	51662000	modelled							modelled				
+SE	Northern Europe	Europe	10605098	association	0.15	0.2	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			kennel	SKK		dogs and cats (SJVFS 2022:34); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	dogs about 20-24% (paper)
+SG	South-Eastern Asia	Asia	6110200	online_or_person	0.17	0.1	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")			modelled				
+SI	Central Europe	Europe	2130638	online_or_person	0.3	0.33	0.25	FEDIAF Facts & Figures 2022 (published 2023), p. 9 (marked * : consultancy estimate)			modelled			dogs; country code (705); EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+SK	Central Europe	Europe	5413813	association	0.29	0.15	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs 2012; EU Regulation 2026/1818: all dogs and cats identifiable (phased from 2028)	
+SL	Western Africa	Africa	9077691	modelled							modelled				
+SM	Southern Europe	Europe	34132	modelled							modelled				
+SN	Western Africa	Africa	18593258	modelled							modelled				
+SO	Eastern Africa	Africa	19655000	modelled							modelled				
+SR	South America	Latin America	616500	modelled							modelled				
+SS	Middle Africa	Africa	15786898	modelled							modelled				
+ST	Middle Africa	Africa	209607	modelled							modelled				
+SV	Central America	Latin America	6029976	modelled							modelled				
+SY	Western Asia	Asia	25620000	modelled							modelled				
+SZ	Southern Africa	Africa	1235549	modelled							modelled				
+TD	Middle Africa	Africa	19340757	modelled							modelled				
+TG	Western Africa	Africa	8095498	modelled							modelled				
+TH	South-Eastern Asia	Asia	65859640	online_or_person	0.47	0.42	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")		Rural Northern Thailand villages (0.5)	modelled				
+TJ	Central Asia	Asia	10499000	modelled							modelled				
+TL	South-Eastern Asia	Asia	1391221	modelled							modelled				
+TM	Central Asia	Asia	7057841	modelled							modelled				
+TN	Northern Africa	Africa	11972169	modelled							modelled				
+TO	Polynesia	Oceania	100179	modelled							modelled				
+TR	Western Asia	Asia	85664944	association	0.05	0.15	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			dogs and cats (2021 law)	
+TT	Caribbean	Latin America	1367764	modelled							modelled				
+TV	Polynesia	Oceania	10643	modelled							modelled				
+TW	Eastern Asia	Asia	23317031	national	0.138	0.104	1.0	Taiwan Ministry of Agriculture 2023 dog and cat telephone survey, per Taiwan News (dog households 13.8%, cat 10.4%, any pet 28.3%)			modelled			dogs 1999, cats 2017 (registration with chip)	
+TZ	Eastern Africa	Africa	68153004	study			0.25			Mara region household census (0.47); Inland rural sites (0.24); Coastal urban site (0.07)	modelled				
+UA	Eastern Europe	Europe	32862000	association	0.19	0.3	0.5	FEDIAF Facts & Figures 2022 (published 2023), p. 9			modelled			none national	
+UG	Eastern Africa	Africa	45905417	study			0.25			24 villages, national two-stage sample (0.129)	modelled				
+US	North America	Northern America	340110988	association	0.455	0.321	0.5	AVMA Pet Ownership and Demographic Sourcebook 2024, per Petfood Industry: dogs 45.5%, cats 32.1%			register	New York (NYC Open Data), Seattle (Socrata); AKC (ranks only)	New York, Seattle (English)	none national; manufacturer codes (and older 9/10-digit chips, left out)	
+UY	South America	Latin America	3499451	national	0.6	0.31	1.0	INE Uruguay, Censo 2023: Entre perros y gatos (2024-12-30): dogs only 37%, cats only 8%, both 23%			modelled				
+UZ	Central Asia	Asia	37859698	modelled							modelled				
+VA	Southern Europe	Europe	882	modelled							modelled				
+VC	Caribbean	Latin America	110872	modelled							modelled				
+VE	South America	Latin America	28517000	online_or_person	0.45	0.13	0.25	WIN World Survey 2026, report for World Animal Day, pets in the household, share of adults; fieldwork 2025-11 to 2026-02			modelled				
+VN	South-Eastern Asia	Asia	101343800	online_or_person	0.53	0.35	0.25	Rakuten Insight, Pet ownership in Asia, Jan 2021, online panel, 97,000 respondents in 12 markets ("Which pets do you raise at home?")			modelled				
+VU	Melanesia	Oceania	321409	modelled							modelled				
+WS	Polynesia	Oceania	205557	study			0.25			Samoa, national questionnaire (0.88)	modelled				Samoa: 19% sterilised (study)
+XK	Southeast Europe	Europe	1585566	modelled							modelled				
+YE	Western Asia	Asia	32684503	modelled							modelled				
+ZA	Southern Africa	Africa	63100945	national	0.21	0.064	1.0	Stats SA, General Household Survey 2025 (first with pets), per Stats SA International Dog Day and FOUR PAWS	rural, urban	KwaZulu-Natal (0.38)	modelled			none national	
+ZM	Eastern Africa	Africa	19693423	study						Nyimba district, Eastern Province (0.853)	modelled				
+ZW	Southern Africa	Africa	17073087	modelled							modelled				
